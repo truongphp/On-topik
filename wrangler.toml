@@ -5,3 +5,11 @@ compatibility_date = "2026-12-01"
 [assets]
 directory = "."
 binding = "ASSETS"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "Ôn Topik"
+database_id = "a69a0ae2-f8ae-49c4-96e1-e3378feddc2e"
