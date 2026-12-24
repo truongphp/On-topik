@@ -1,0 +1,51 @@
+{
+  "id": "pack_writing_53_54",
+  "title": "Khuôn Writing câu 53 & 54",
+  "tier": 2,
+  "questions": [
+    {
+      "id": "w53_01", "stage": "s5", "type": "mcq", "trap": true,
+      "prompt": "Câu 53 mở bài chuẩn: 20대 성인 500명을 ___ 조사한 결과...",
+      "hint": "Dùng khung N을/를 대상으로 조사한 결과.",
+      "options": ["대상으로", "덕분에", "바람에", "대신에"],
+      "answer": 0,
+      "why": "<strong>N을/를 대상으로 조사한 결과</strong> là mẫu mở bài an toàn và chuẩn mực nhất cho câu 53 (30 điểm).",
+      "tip": "Mẹo câu 53: Luôn mở bằng N을/를 대상으로 조사한 결과."
+    },
+    {
+      "id": "w53_02", "stage": "s5", "type": "mcq", "trap": true,
+      "prompt": "Để nói 'tăng mạnh từ 20% lên 65%' ở câu 53, đuôi câu văn viết ĐÚNG là:",
+      "hint": "Cấm dùng đuôi -습니다 hoặc -아요/어요 trong câu 53–54!",
+      "options": ["크게 증가했다", "크게 증가했어요", "크게 증가했습니다", "크게 증가해"],
+      "answer": 0,
+      "why": "Câu 53–54 bắt buộc dùng văn phong viết <strong>-다/-았다/-었다</strong>. Dùng <code>-아요/어요</code> hoặc <code>-ㅂ/습니다</code> sẽ bị trừ điểm trực tiếp!",
+      "tip": "Mẹo câu 53–54: Chỉ dùng đuôi -다 / -았다 / -었다 / -(으)ㄴ 것으로 나타났다."
+    },
+    {
+      "id": "w54_01", "stage": "s6", "type": "mcq", "trap": true,
+      "prompt": "Kết nối 2 luận điểm cùng chiều trong câu 54: 첫째, 시간 절약에 도움이 된다. ___ 비용도 줄일 수 있다.",
+      "hint": "'Ngoài ra / Hơn nữa...'",
+      "options": ["또한", "그러나", "반면에", "오히려"],
+      "answer": 0,
+      "why": "<strong>또한 / 게다가 / 뿐만 아니라</strong> dùng để bổ sung thêm ý cùng chiều trong đoạn thân bài câu 54.",
+      "tip": "Mẹo câu 54: Cùng chiều = 또한 / 게다가. Ngược chiều = 그러나 / 반면에."
+    },
+    {
+      "id": "w54_02", "stage": "s6", "type": "mcq", "trap": true,
+      "prompt": "Kết bài chuẩn câu 54: 따라서 정부와 시민이 함께 노력할 ___.",
+      "hint": "'Cần phải / nên...' trang trọng văn viết.",
+      "options": ["필요가 있다", "거예요", "래요", "나요"],
+      "answer": 0,
+      "why": "<strong>-(으)ㄹ 필요가 있다</strong> hoặc <strong>-아/어야 할 것이다</strong> là đuôi câu kết bài đề xuất giải pháp đắt giá nhất trong TOPIK 5.",
+      "tip": "Mẹo câu 54: Kết bài luôn chốt bằng 따라서 ... -아/어야 할 것이다 / -(으)ㄹ 필요가 있다."
+    }
+  ],
+  "flashcards": [
+    { "id": "fc_w53_1", "tier": 2, "topic": "Câu 53", "kr": "N을/를 대상으로 조사한 결과", "vi": "Kết quả khảo sát với đối tượng N", "note": "Khung mở bài ăn điểm ngay câu đầu." },
+    { "id": "fc_w53_2", "tier": 2, "topic": "Câu 53", "kr": "에 비해(서)", "vi": "So với...", "note": "So sánh 2 mốc năm hoặc 2 nhóm." },
+    { "id": "fc_w53_3", "tier": 2, "topic": "Câu 53", "kr": "급증했다 ↔ 급감했다", "vi": "Tăng vọt ↔ Giảm mạnh", "note": "Dùng khi đồ thị dốc đứng." },
+    { "id": "fc_w53_4", "tier": 2, "topic": "Câu 53", "kr": "차지했다 / 그 뒤를 이었다", "vi": "Chiếm (%) / xếp ngay sau đó", "note": "Nêu hạng 1 rồi nối hạng 2." },
+    { "id": "fc_w54_1", "tier": 3, "topic": "Câu 54", "kr": "첫째 ... 둘째 ...", "vi": "Thứ nhất ... Thứ hai ...", "note": "Giúp bài rõ bố cục 3 phần, ăn điểm tổ chức." },
+    { "id": "fc_w54_2", "tier": 3, "topic": "Câu 54", "kr": "-(으)ㄹ 필요가 있다", "vi": "Cần thiết phải...", "note": "Câu kết nêu giải pháp chuẩn TOPIK 5." }
+  ]
+}

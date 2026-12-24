@@ -1,0 +1,197 @@
+{
+  "id": "pack_grammar_pdf1",
+  "title": "Ngữ pháp PDF 200 câu (Đợt 1)",
+  "tier": 1,
+  "questions": [
+    {
+      "id": "pdf_001", "stage": "s3", "type": "mcq", "trap": true,
+      "prompt": "동생이 설거지를 ( ) 저는 청소를 했어요.",
+      "hint": "Hai hành động xảy ra song song cùng lúc (PDF #1).",
+      "options": ["하는 동안", "하자마자", "하면서", "한다면"],
+      "answer": 0,
+      "why": "Chủ ngữ hai vế <strong>KHÁC nhau</strong> (<code>동생이</code> vs <code>저는</code>) → dùng <strong>-는 동안</strong>. <code>-(으)면서</code> bắt buộc cùng 1 chủ ngữ!",
+      "tip": "Mẹo: Khác chủ ngữ song song = -는 동안. Cùng chủ ngữ = -(으)면서."
+    },
+    {
+      "id": "pdf_002", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "가: 오늘 정말 예쁘네요.\n나: ( ). 머리도 엉망인데요.",
+      "hint": "Phủ nhận khéo lời khen của đối phương (PDF #2).",
+      "options": ["예쁜 셈이죠", "예쁜 편이죠", "예쁘고말고요", "예쁘기는요"],
+      "answer": 3,
+      "why": "<strong>-기는요</strong> dùng để khiêm tốn phủ nhận lời khen ('Đẹp gì đâu ạ'). <code>-고말고요</code> lại mang nghĩa khẳng định mạnh ('Đương nhiên rồi!').",
+      "tip": "Mẹo: Nghe khen + khiêm tốn → -기는요."
+    },
+    {
+      "id": "pdf_003", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "감기가 심해지면 목이 부을 지도 몰라요. (tìm nghĩa gần nhất)",
+      "hint": "Phỏng đoán có khả năng xảy ra (PDF #3).",
+      "options": ["붓는 체해요", "붓는 수가 있어요", "부를 뻔했어요", "부를 지경이에요"],
+      "answer": 1,
+      "why": "<strong>-(으)ㄹ지도 모르다</strong> = 'có lẽ / có khả năng sẽ...' ≈ <strong>-(으)ㄹ/는 수가 있다</strong> (có thể xảy ra). <code>-뻔했다</code> = suýt nữa.",
+      "tip": "Mẹo: -(으)ㄹ지도 모르다 ≈ -(으)ㄹ/는 수가 있다."
+    },
+    {
+      "id": "pdf_004", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "어제까지만 해도 따뜻하더니 오늘은 갑자기 기온이 내려갔다.",
+      "hint": "Ngữ pháp -더니 chuyển ý tương phản quá khứ → hiện tại (PDF #4).",
+      "options": ["따뜻했는데", "따뜻하니까", "따뜻한 데다가", "따뜻했던 탓에"],
+      "answer": 0,
+      "why": "Ở đây <strong>-더니</strong> diễn tả sự tương phản giữa thời tiết hôm qua (đã thấy ấm) và hôm nay (đột ngột lạnh) → đồng nghĩa gần nhất với <strong>-았는데/었는데</strong>.",
+      "tip": "Mẹo: Hôm qua A더니 hôm nay B = tương phản thời điểm (-는데)."
+    },
+    {
+      "id": "pdf_005", "stage": "s3", "type": "mcq", "trap": true,
+      "prompt": "날이 갈수록 공장과 자동차가 ( ) 도시의 공기가 나빠지고 있다.",
+      "hint": "Hai biến đổi song song cùng lúc (PDF #5).",
+      "options": ["늘면서", "늘다가", "늘도록", "늘어도"],
+      "answer": 0,
+      "why": "<strong>-(으)면서</strong> diễn tả hai xu hướng/hành động tăng giảm song song theo thời gian (nhà máy tăng → không khí xấu đi).",
+      "tip": "Mẹo: 날이 갈수록 ... -(으)면서 = càng ngày càng... đồng thời..."
+    },
+    {
+      "id": "pdf_006", "stage": "s3", "type": "mcq", "trap": true,
+      "prompt": "가: 내일이 시험이 있는데 일찍 ( ).\n나: 네. 곧 갈 거예요.",
+      "hint": "Lời khuyên/nhắc nhở nhẹ nhàng 'hãy đi về sớm' (PDF #6).",
+      "options": ["들어갈까 봐요", "들어갈 만해요", "들어가면 안 돼요", "들어가도록 하세요"],
+      "answer": 3,
+      "why": "<strong>-도록 하세요</strong> dùng để khuyên hoặc nhắc nhở người nghe thực hiện việc gì đó một cách lịch sự.",
+      "tip": "Mẹo: Đáp lại bằng '네. 곧 갈 거예요' → vế trước là lời khuyên -도록 하세요."
+    },
+    {
+      "id": "pdf_007", "stage": "s3", "type": "mcq", "trap": true,
+      "prompt": "기다리는 동안 달고나 사탕이 다 팔려 버렸어요. (tìm nghĩa gần nhất)",
+      "hint": "'Trong lúc / trong khoảng thời gian chờ đợi...' (PDF #7).",
+      "options": ["기다리는 대로", "기다리는 사이에", "기다리는 길에", "기다리는 김에"],
+      "answer": 1,
+      "why": "<strong>-는 동안</strong> = <strong>-는 사이에</strong> ('trong lúc / khoảng thời gian'). <code>-는 대로</code> = ngay khi, <code>-는 길에</code> = trên đường đi, <code>-는 김에</code> = nhân tiện.",
+      "tip": "Mẹo: -는 동안 ≈ -는 사이에."
+    },
+    {
+      "id": "pdf_008", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "가전제품 수명은 사용하기에 달려 있다. (tìm nghĩa gần nhất)",
+      "hint": "Tuổi thọ đồ gia dụng phụ thuộc vào cách dùng (PDF #8 — đã bỏ chữ thừa '스').",
+      "options": ["사용할 따름이다", "사용할 모양이다", "사용하기 나름이다", "사용하기 십상이다"],
+      "answer": 2,
+      "why": "<strong>-기에 달려 있다</strong> = 'phụ thuộc vào...' ≈ <strong>-기 나름이다</strong> ('tùy thuộc vào cách...').",
+      "tip": "Mẹo: -기에 달려 있다 ≈ -기 나름이다."
+    },
+    {
+      "id": "pdf_009", "stage": "s1", "type": "mcq", "trap": true,
+      "prompt": "좋은 음식을 ( ) 건강해졌다.",
+      "hint": "Kết quả tích cực 'nhờ ăn đồ ăn tốt' (PDF #9).",
+      "options": ["먹는 대신에", "먹는 김에", "먹은 덕분에", "먹느라고"],
+      "answer": 2,
+      "why": "Kết quả tốt (<code>건강해졌다</code>) → dùng <strong>-(으)ㄴ 덕분에</strong> ('nhờ có...'). <code>-느라고</code> chỉ dùng cho kết quả xấu/bận rộn.",
+      "tip": "Mẹo: Kết quả TỐT = -덕분에. Kết quả XẤU = -느라고 / -는 바람에 / -탓에."
+    },
+    {
+      "id": "pdf_010", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "어제 지하철에서 졸다가 내려야 할 곳을 ( ).",
+      "hint": "'Suýt nữa đã đi quá bến cần xuống' (PDF #10).",
+      "options": ["지나칠 뻔했다", "지나쳐 놓았어요", "지나치곤 했다", "지나치려던 참이었어요"],
+      "answer": 0,
+      "why": "<strong>-(으)ㄹ 뻔했다</strong> diễn tả tình huống nguy hiểm/đáng tiếc <strong>suýt xảy ra</strong> nhưng may mắn chưa xảy ra.",
+      "tip": "Mẹo: Suýt nữa thì... = -(으)ㄹ 뻔했다."
+    },
+    {
+      "id": "pdf_011", "stage": "s3", "type": "mcq", "trap": true,
+      "prompt": "약속을 잊어버리지 않게 수첩에 메모 해 두었다. (tìm nghĩa gần nhất)",
+      "hint": "Chỉ mục đích 'để không quên cuộc hẹn' (PDF #11).",
+      "options": ["잊어버리지 않도록", "잊어버리지 않기로", "잊어버리지 않거나", "잊어버리지 않아도"],
+      "answer": 0,
+      "why": "<strong>-게</strong> (để cho) đồng nghĩa với <strong>-도록</strong> ('để / sao cho không bị quên').",
+      "tip": "Mẹo: Mục đích không quên = -지 않게 ≈ -지 않도록."
+    },
+    {
+      "id": "pdf_012", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "어려운 일을 겪을 때마다 항상 도와줘서 고마울 따름이다. (tìm nghĩa gần nhất)",
+      "hint": "'Chỉ biết cảm ơn thôi' (PDF #12).",
+      "options": ["고마운 셈이다", "고마운 척한다", "고맙기 마련이다", "고마울 뿐이다"],
+      "answer": 3,
+      "why": "<strong>-(으)ㄹ 따름이다</strong> = 'chỉ biết... mà thôi' ≈ <strong>-(으)ㄹ 뿐이다</strong>. Đây là cặp đồng nghĩa rất hay gặp ở câu 3–4 Đọc.",
+      "tip": "Mẹo: -(으)ㄹ 따름이다 ≈ -(으)ㄹ 뿐이다."
+    },
+    {
+      "id": "pdf_013", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "가: 어제 간 한국관광박람회가 어땠어요?\n나: 생각보다 저렴한 여행 상품이 정말 ( ).",
+      "hint": "Kể lại điều chính mắt mình thấy hôm qua (PDF #13).",
+      "options": ["많기는요", "많더라고요", "많은 모양이에요", "많아야겠어요"],
+      "answer": 1,
+      "why": "<strong>-더라고요</strong> dùng để tường thuật lại cảm nhận/sự việc mình <strong>trực tiếp trải nghiệm trong quá khứ</strong> (đi hội chợ hôm qua).",
+      "tip": "Mẹo: Trực tiếp thấy/nghe trong quá khứ rồi kể lại → -더라고요."
+    },
+    {
+      "id": "pdf_014", "stage": "s3", "type": "mcq", "trap": true,
+      "prompt": "다음 해에는 독일에 유학을 ( ) 결정했다.",
+      "hint": "Cấu trúc đi kèm '결정하다' (quyết định) (PDF #14).",
+      "options": ["가기로", "가다가", "거나", "고도"],
+      "answer": 0,
+      "why": "<strong>-기로 결정하다 / 약속하다 / 하다</strong> = 'quyết định / hứa sẽ làm gì'.",
+      "tip": "Mẹo: Thấy 결정하다 / 약속하다 → đi ngay với -기로."
+    },
+    {
+      "id": "pdf_015", "stage": "s1", "type": "mcq", "trap": true,
+      "prompt": "코로나 상황이 심각해져 가지고 외출할 때는 마스크를 써야 한다. (tìm nghĩa gần nhất)",
+      "hint": "Ngữ pháp khẩu ngữ -아/어 가지고 = nguyên nhân (PDF #15).",
+      "options": ["심각해지기 때문에", "심각해지기 위해서", "심각해지는 반면에", "심각해지느라고"],
+      "answer": 0,
+      "why": "Trong ngữ cảnh nêu nguyên nhân này, <strong>-아/어 가지고</strong> ≈ <strong>-아서/어서 ≈ -기 때문에</strong> ('vì tình hình nghiêm trọng nên...').",
+      "tip": "Mẹo: -아/어 가지고 (khẩu ngữ) = -아서/어서 hoặc -기 때문에."
+    },
+    {
+      "id": "pdf_016", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "요즘 다이어트를 하고 있으니까 밥을 안 먹을 게 틀림없다. (tìm nghĩa gần nhất)",
+      "hint": "'Chắc chắn / rõ ràng là...' (PDF #16).",
+      "options": ["먹곤 한다", "먹을 만하다", "먹을 게 뻔하다", "먹을걸 그랬다"],
+      "answer": 2,
+      "why": "<strong>-(으)ㄹ 게 틀림없다</strong> = 'chắc chắn không sai' ≈ <strong>-(으)ㄹ 게 뻔하다</strong> ('rõ ràng là sẽ...').",
+      "tip": "Mẹo: -(으)ㄹ 게 틀림없다 ≈ -(으)ㄹ 게 뻔하다."
+    },
+    {
+      "id": "pdf_017", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "아침에는 비가 ( ) 지금은 바람이 심하게 분다.",
+      "hint": "Sự thay đổi trạng thái thời tiết từ sáng → bây giờ (PDF #17).",
+      "options": ["내리더니", "내리기에", "내리면서", "내리다가"],
+      "answer": 0,
+      "why": "<strong>-더니</strong> nêu sự việc đã chứng kiến ở quá khứ (sáng mưa) dẫn sang sự đối lập/thay đổi ở hiện tại (bây giờ gió mạnh). <code>-다가</code> thường dùng khi cùng chủ ngữ hành động bị gián đoạn.",
+      "tip": "Mẹo: Sáng A더니 bây giờ B (thời tiết/người khác thay đổi)."
+    },
+    {
+      "id": "pdf_018", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "그렇게 공부도 안 하는데 1등을 ( ).",
+      "hint": "'Không đời nào / không thể nào có chuyện...' (PDF #18).",
+      "options": ["했을지도 몰라요", "했을 따름이에요", "하는 수밖에 없어요", "했을 리가 없어요"],
+      "answer": 3,
+      "why": "<strong>-(으)ㄹ 리가 없다</strong> = 'không đời nào / vô lý' — phù hợp trực tiếp với <code>믿을 수 없네요</code> (không thể tin nổi).",
+      "tip": "Mẹo: Phủ định chắc chắn 'không thể nào' = -(으)ㄹ 리가 없다."
+    },
+    {
+      "id": "pdf_019", "stage": "s3", "type": "mcq", "trap": true,
+      "prompt": "다음 달의 용돈을 받는 대로 예쁜 옷을 한 벌 살 생각이다. (tìm nghĩa gần nhất)",
+      "hint": "'Ngay sau khi nhận được...' (PDF #19).",
+      "options": ["받자마자", "받지만", "받으니까", "받으러다가"],
+      "answer": 0,
+      "why": "<strong>-는 대로</strong> khi gắn sau động từ thời gian = 'ngay khi...' ≈ <strong>-자마자</strong>.",
+      "tip": "Mẹo: V-는 대로 ≈ V-자마자 (ngay khi)."
+    },
+    {
+      "id": "pdf_020", "stage": "s4", "type": "mcq", "trap": true,
+      "prompt": "대학을 포기하고 사업을 시작한 것이 잘했다 싶다. (tìm nghĩa gần nhất)",
+      "hint": "'Có vẻ như / cảm thấy như là...' (PDF #20).",
+      "options": ["잘하기 십상이다", "잘한 듯하다", "잘했으면 좋겠다", "잘할지 모르겠다"],
+      "answer": 1,
+      "why": "<strong>-다 싶다</strong> diễn tả phỏng đoán/cảm nhận nhẹ ≈ <strong>-(으)ㄴ/는 듯하다</strong> ('hình như / có vẻ là...').",
+      "tip": "Mẹo: -다 싶다 ≈ -(으)ㄴ/는 듯하다 ≈ -(으)ㄴ/는 것 같다."
+    }
+  ],
+  "flashcards": [
+    { "id": "fc_pdf_01", "tier": 1, "topic": "Thời gian", "kr": "-는 동안 vs -(으)면서", "vi": "Khác chủ ngữ song song vs Cùng chủ ngữ", "note": "PDF #1: 동생이 설거지를 하는 동안 저는 청소했다." },
+    { "id": "fc_pdf_02", "tier": 2, "topic": "Phản hồi", "kr": "-기는요", "vi": "Đâu có / Khiêm tốn phủ nhận lời khen", "note": "PDF #2: 예쁘기는요. 머리도 엉망인데요." },
+    { "id": "fc_pdf_03", "tier": 2, "topic": "Phỏng đoán", "kr": "-(으)ㄹ지도 모르다 ≈ -(으)ㄹ 수가 있다", "vi": "Có lẽ / có khả năng sẽ", "note": "PDF #3: 목이 부을지도 몰라요 = 붓는 수가 있어요." },
+    { "id": "fc_pdf_04", "tier": 2, "topic": "So sánh", "kr": "-기에 달려 있다 ≈ -기 나름이다", "vi": "Phụ thuộc vào / tùy cách làm", "note": "PDF #8: 사용하기에 달려 있다 = 사용하기 나름이다." },
+    { "id": "fc_pdf_05", "tier": 2, "topic": "Giới hạn", "kr": "-(으)ㄹ 따름이다 ≈ -(으)ㄹ 뿐이다", "vi": "Chỉ biết... mà thôi", "note": "PDF #12: 고마울 따름이다 = 고마울 뿐이다." },
+    { "id": "fc_pdf_06", "tier": 2, "topic": "Phỏng đoán", "kr": "-(으)ㄹ 게 틀림없다 ≈ -(으)ㄹ 게 뻔하다", "vi": "Chắc chắn / rõ ràng là sẽ", "note": "PDF #16: ăn kiêng nên chắc chắn không ăn cơm." },
+    { "id": "fc_pdf_07", "tier": 2, "topic": "Phủ định mạnh", "kr": "-(으)ㄹ 리가 없다", "vi": "Không đời nào / không thể nào", "note": "PDF #18: 공부도 안 하는데 1등을 했을 리가 없다." },
+    { "id": "fc_pdf_08", "tier": 1, "topic": "Thời gian", "kr": "-는 대로 ≈ -자마자", "vi": "Ngay khi...", "note": "PDF #19: 용돈을 받는 대로 = 받자마자." }
+  ]
+}

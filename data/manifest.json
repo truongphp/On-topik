@@ -1,0 +1,30 @@
+{
+  "version": "3.0.0",
+  "updatedAt": "2026-12-24",
+  "packs": [
+    {
+      "id": "pack_grammar_pdf1",
+      "title": "Ngữ pháp PDF 200 câu (Đợt 1)",
+      "file": "data/grammar_tier1.json",
+      "kind": "grammar",
+      "tier": 1,
+      "description": "20 câu chuẩn format Đọc 1–4 từ PDF 200 câu (đã sửa typo & kèm giải thích từng bẫy)."
+    },
+    {
+      "id": "pack_vocab_hanja",
+      "title": "Gốc Hán–Hàn & Collocation lõi",
+      "file": "data/vocab_hanja_core.json",
+      "kind": "vocab",
+      "tier": 2,
+      "description": "32 gốc Hán–Hàn và collocation tần suất cao để suy nghĩa nhanh trong TOPIK II."
+    },
+    {
+      "id": "pack_writing_53_54",
+      "title": "Khuôn Writing câu 53 & 54",
+      "file": "data/writing_53_54.json",
+      "kind": "writing",
+      "tier": 2,
+      "description": "Mẫu câu ăn điểm biểu đồ (30đ) và nghị luận (50đ) cho mục tiêu TOPIK 4–5."
+    }
+  ]
+}
