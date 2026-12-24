@@ -1,0 +1,1608 @@
+{
+  "id": "pack_vocab_mega_200",
+  "title": "200 Từ Vựng TOPIK II Lõi (6 chủ đề)",
+  "tier": 2,
+  "questions": [],
+  "flashcards": [
+    {
+      "id": "mega_001",
+      "tier": 1,
+      "topic": "Xã hội",
+      "kr": "사회 (社會)",
+      "vi": "Xã hội",
+      "note": "현대 사회 (xã hội hiện đại)."
+    },
+    {
+      "id": "mega_002",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "세대 (世代)",
+      "vi": "Thế hệ",
+      "note": "젊은 세대 / 기성세대 (thế hệ trẻ / lớn tuổi)."
+    },
+    {
+      "id": "mega_003",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "갈등 (葛藤)",
+      "vi": "Mâu thuẫn / xung đột",
+      "note": "세대 갈등, 갈등을 해결하다."
+    },
+    {
+      "id": "mega_004",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "차별 (差別)",
+      "vi": "Phân biệt đối xử",
+      "note": "성차별, 차별을 없애다."
+    },
+    {
+      "id": "mega_005",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "평등 (平等)",
+      "vi": "Bình đẳng",
+      "note": "기회 평등 (bình đẳng cơ hội)."
+    },
+    {
+      "id": "mega_006",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "복지 (福祉)",
+      "vi": "Phúc lợi",
+      "note": "사회 복지 제도 (chế độ phúc lợi xã hội)."
+    },
+    {
+      "id": "mega_007",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "격차 (格差)",
+      "vi": "Khoảng cách / chênh lệch",
+      "note": "소득 격차, 빈부 격차."
+    },
+    {
+      "id": "mega_008",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "범죄 (犯罪)",
+      "vi": "Tội phạm",
+      "note": "범죄율, 범죄를 예방하다."
+    },
+    {
+      "id": "mega_009",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "피해 (被害)",
+      "vi": "Thiệt hại",
+      "note": "피해를 입다 ↔ 피해를 주다."
+    },
+    {
+      "id": "mega_010",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "보상 (補償)",
+      "vi": "Bồi thường / đền bù",
+      "note": "피해 보상 (bồi thường thiệt hại)."
+    },
+    {
+      "id": "mega_011",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "규칙 (規則)",
+      "vi": "Quy tắc",
+      "note": "규칙을 지키다 / 어기다."
+    },
+    {
+      "id": "mega_012",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "질서 (秩序)",
+      "vi": "Trật tự",
+      "note": "공공 질서 (trật tự công cộng)."
+    },
+    {
+      "id": "mega_013",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "의무 (義務)",
+      "vi": "Nghĩa vụ",
+      "note": "의무를 다하다 ↔ 권리 (quyền lợi)."
+    },
+    {
+      "id": "mega_014",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "권리 (權利)",
+      "vi": "Quyền lợi",
+      "note": "권리를 주장하다 / 보호하다."
+    },
+    {
+      "id": "mega_015",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "책임 (責任)",
+      "vi": "Trách nhiệm",
+      "note": "책임을 지다 (chịu trách nhiệm)."
+    },
+    {
+      "id": "mega_016",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "봉사 (봉사)",
+      "vi": "Tình nguyện / phục vụ",
+      "note": "자원봉사 (hoạt động tình nguyện)."
+    },
+    {
+      "id": "mega_017",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "기부 (寄附)",
+      "vi": "Quyên góp / từ thiện",
+      "note": "기부 문화 (văn hóa quyên góp)."
+    },
+    {
+      "id": "mega_018",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "다문화 (多文化)",
+      "vi": "Đa văn hóa",
+      "note": "다문화 가정 (gia đình đa văn hóa)."
+    },
+    {
+      "id": "mega_019",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "이민 (移民)",
+      "vi": "Di cư / nhập cư",
+      "note": "이민자 (người nhập cư)."
+    },
+    {
+      "id": "mega_020",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "정착 (定着)",
+      "vi": "Định cư / ổn định chỗ ở",
+      "note": "한국 생활에 정착하다."
+    },
+    {
+      "id": "mega_021",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "고립 (孤立)",
+      "vi": "Cô lập",
+      "note": "사회적 고립 (cô lập xã hội)."
+    },
+    {
+      "id": "mega_022",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "소통 (疏通)",
+      "vi": "Giao tiếp / thấu hiểu",
+      "note": "원활한 소통 (giao tiếp suôn sẻ)."
+    },
+    {
+      "id": "mega_023",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "존중 (尊重)",
+      "vi": "Tôn trọng",
+      "note": "서로 존중하다."
+    },
+    {
+      "id": "mega_024",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "배려 (配慮)",
+      "vi": "Quan tâm / nghĩ cho người khác",
+      "note": "상대방을 배려하다."
+    },
+    {
+      "id": "mega_025",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "인식 (認識)",
+      "vi": "Nhận thức",
+      "note": "인식이 바뀌다 / 개선되다."
+    },
+    {
+      "id": "mega_026",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "가치관 (價値觀)",
+      "vi": "Hệ giá trị / quan niệm sống",
+      "note": "가치관의 차이."
+    },
+    {
+      "id": "mega_027",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "여론 (輿論)",
+      "vi": "Dư luận",
+      "note": "여론 조사 (khảo sát dư luận)."
+    },
+    {
+      "id": "mega_028",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "언론 (言論)",
+      "vi": "Báo chí / truyền thông",
+      "note": "언론 보도 (đưa tin báo chí)."
+    },
+    {
+      "id": "mega_029",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "사생활 (私生活)",
+      "vi": "Đời tư",
+      "note": "사생활 침해 (xâm phạm đời tư)."
+    },
+    {
+      "id": "mega_030",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "익명 (匿名)",
+      "vi": "Ẩn danh",
+      "note": "익명 댓글 (bình luận ẩn danh)."
+    },
+    {
+      "id": "mega_031",
+      "tier": 3,
+      "topic": "Xã hội",
+      "kr": "규제 (規制)",
+      "vi": "Quy định / kiểm soát",
+      "note": "규제를 강화하다 ↔ 완화하다."
+    },
+    {
+      "id": "mega_032",
+      "tier": 3,
+      "topic": "Xã hội",
+      "kr": "완화 (緩和)",
+      "vi": "Nới lỏng / giảm nhẹ",
+      "note": "규제 완화, 스트레스 완화."
+    },
+    {
+      "id": "mega_033",
+      "tier": 3,
+      "topic": "Xã hội",
+      "kr": "도입 (導入)",
+      "vi": "Áp dụng / đưa vào",
+      "note": "제도를 도입하다."
+    },
+    {
+      "id": "mega_034",
+      "tier": 3,
+      "topic": "Xã hội",
+      "kr": "시행 (施行)",
+      "vi": "Thi hành / thực thi",
+      "note": "새 법을 시행하다."
+    },
+    {
+      "id": "mega_035",
+      "tier": 3,
+      "topic": "Xã hội",
+      "kr": "개선 (改善)",
+      "vi": "Cải thiện",
+      "note": "환경/조건을 개선하다."
+    },
+    {
+      "id": "mega_036",
+      "tier": 1,
+      "topic": "Kinh tế",
+      "kr": "경제 (經濟)",
+      "vi": "Kinh tế",
+      "note": "경제가 성장하다 / 침체되다."
+    },
+    {
+      "id": "mega_037",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "소득 (所得)",
+      "vi": "Thu nhập",
+      "note": "가구 소득, 저소득층."
+    },
+    {
+      "id": "mega_038",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "임금 (賃金)",
+      "vi": "Tiền lương / tiền công",
+      "note": "최저 임금 (lương tối thiểu)."
+    },
+    {
+      "id": "mega_039",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "저축 (貯蓄)",
+      "vi": "Tiết kiệm (gửi tiền)",
+      "note": "저축을 늘리다."
+    },
+    {
+      "id": "mega_040",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "투자 (投資)",
+      "vi": "Đầu tư",
+      "note": "부동산/주식 투자."
+    },
+    {
+      "id": "mega_041",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "대출 (貸出)",
+      "vi": "Vay vốn / cho vay",
+      "note": "은행에서 대출을 받다."
+    },
+    {
+      "id": "mega_042",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "이자 (利子)",
+      "vi": "Tiền lãi",
+      "note": "이자가 붙다 / 금리 (lãi suất)."
+    },
+    {
+      "id": "mega_043",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "세금 (稅金)",
+      "vi": "Thuế",
+      "note": "세금을 내다 / 납부하다."
+    },
+    {
+      "id": "mega_044",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "예산 (豫算)",
+      "vi": "Ngân sách",
+      "note": "예산을 세우다 / 줄이다."
+    },
+    {
+      "id": "mega_045",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "이익 (利益)",
+      "vi": "Lợi ích / lợi nhuận",
+      "note": "이익을 얻다 ↔ 손해."
+    },
+    {
+      "id": "mega_046",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "손해 (損害)",
+      "vi": "Thiệt hại / lỗ",
+      "note": "손해를 보다."
+    },
+    {
+      "id": "mega_047",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "수요 (수요)",
+      "vi": "Nhu cầu",
+      "note": "수요가 증가하다 ↔ 공급."
+    },
+    {
+      "id": "mega_048",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "공급 (供給)",
+      "vi": "Nguồn cung",
+      "note": "공급이 부족하다."
+    },
+    {
+      "id": "mega_049",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "유통 (流通)",
+      "vi": "Phân phối / lưu thông",
+      "note": "유통 과정 (quá trình phân phối)."
+    },
+    {
+      "id": "mega_050",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "경쟁 (競爭)",
+      "vi": "Cạnh tranh",
+      "note": "치열한 경쟁 (cạnh tranh khốc liệt)."
+    },
+    {
+      "id": "mega_051",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "홍보 (弘報)",
+      "vi": "Quảng bá / PR",
+      "note": "제품을 홍보하다."
+    },
+    {
+      "id": "mega_052",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "광고 (廣告)",
+      "vi": "Quảng cáo",
+      "note": "광고 효과 (hiệu quả quảng cáo)."
+    },
+    {
+      "id": "mega_053",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "할인 (割引)",
+      "vi": "Giảm giá",
+      "note": "대폭 할인 (giảm giá mạnh)."
+    },
+    {
+      "id": "mega_054",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "환불 (還拂)",
+      "vi": "Hoàn tiền",
+      "note": "교환 및 환불 (đổi và hoàn tiền)."
+    },
+    {
+      "id": "mega_055",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "보증 (保證)",
+      "vi": "Bảo hành / bảo đảm",
+      "note": "보증 기간 (thời hạn bảo hành)."
+    },
+    {
+      "id": "mega_056",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "구매 (購買)",
+      "vi": "Mua sắm",
+      "note": "온라인 구매 (mua online)."
+    },
+    {
+      "id": "mega_057",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "결제 (決濟)",
+      "vi": "Thanh toán",
+      "note": "카드/모바일 결제."
+    },
+    {
+      "id": "mega_058",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "배송 (配送)",
+      "vi": "Giao hàng",
+      "note": "무료 배송 / 빠른 배송."
+    },
+    {
+      "id": "mega_059",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "무역 (貿易)",
+      "vi": "Thương mại / xuất nhập khẩu",
+      "note": "무역 흑자 ↔ 적자."
+    },
+    {
+      "id": "mega_060",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "수출 (輸出)",
+      "vi": "Xuất khẩu",
+      "note": "수출량 ↔ 수입 (nhập khẩu)."
+    },
+    {
+      "id": "mega_061",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "산업 (産業)",
+      "vi": "Ngành công nghiệp",
+      "note": "제조 산업 (ngành chế tạo)."
+    },
+    {
+      "id": "mega_062",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "기업 (企業)",
+      "vi": "Doanh nghiệp",
+      "note": "대기업 / 중소기업."
+    },
+    {
+      "id": "mega_063",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "창업 (創業)",
+      "vi": "Khởi nghiệp",
+      "note": "창업을 준비하다."
+    },
+    {
+      "id": "mega_064",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "부담 (負擔)",
+      "vi": "Gánh nặng",
+      "note": "경제적 부담 (gánh nặng tài chính)."
+    },
+    {
+      "id": "mega_065",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "절약 (節約)",
+      "vi": "Tiết kiệm (dùng ít lại)",
+      "note": "전기/시간을 절약하다."
+    },
+    {
+      "id": "mega_066",
+      "tier": 3,
+      "topic": "Kinh tế",
+      "kr": "침체 (沈滯)",
+      "vi": "Suy thoái / đình trệ",
+      "note": "경기 침체 (suy thoái kinh tế)."
+    },
+    {
+      "id": "mega_067",
+      "tier": 3,
+      "topic": "Kinh tế",
+      "kr": "상승 (上昇)",
+      "vi": "Tăng lên / leo thang",
+      "note": "물가 상승 ↔ 하락."
+    },
+    {
+      "id": "mega_068",
+      "tier": 3,
+      "topic": "Kinh tế",
+      "kr": "하락 (下落)",
+      "vi": "Sụt giảm / đi xuống",
+      "note": "가격 하락, 지지율 하락."
+    },
+    {
+      "id": "mega_069",
+      "tier": 3,
+      "topic": "Kinh tế",
+      "kr": "비율 (比率)",
+      "vi": "Tỷ lệ",
+      "note": "비율을 차지하다 (chiếm tỷ lệ)."
+    },
+    {
+      "id": "mega_070",
+      "tier": 3,
+      "topic": "Kinh tế",
+      "kr": "전망 (展望)",
+      "vi": "Triển vọng / dự báo",
+      "note": "전망이 밝다 / 어둡다."
+    },
+    {
+      "id": "mega_071",
+      "tier": 1,
+      "topic": "Công việc",
+      "kr": "취업 (就業)",
+      "vi": "Xin việc / có việc làm",
+      "note": "취업률 (tỷ lệ có việc làm)."
+    },
+    {
+      "id": "mega_072",
+      "tier": 1,
+      "topic": "Công việc",
+      "kr": "직장 (職場)",
+      "vi": "Nơi làm việc",
+      "note": "직장 생활, 직장인."
+    },
+    {
+      "id": "mega_073",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "경력 (經歷)",
+      "vi": "Kinh nghiệm làm việc",
+      "note": "경력을 쌓다."
+    },
+    {
+      "id": "mega_074",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "자격증 (資格證)",
+      "vi": "Chứng chỉ / bằng nghề",
+      "note": "자격증을 취득하다."
+    },
+    {
+      "id": "mega_075",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "면접 (面接)",
+      "vi": "Phỏng vấn",
+      "note": "면접을 보다."
+    },
+    {
+      "id": "mega_076",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "채용 (採用)",
+      "vi": "Tuyển dụng",
+      "note": "신입 사원 채용."
+    },
+    {
+      "id": "mega_077",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "승진 (昇進)",
+      "vi": "Thăng chức",
+      "note": "승진 기회가 많다."
+    },
+    {
+      "id": "mega_078",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "이직 (移職)",
+      "vi": "Chuyển việc",
+      "note": "이직률이 높다."
+    },
+    {
+      "id": "mega_079",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "퇴직 (退職)",
+      "vi": "Nghỉ việc / về hưu",
+      "note": "퇴직금 (tiền trợ cấp thôi việc)."
+    },
+    {
+      "id": "mega_080",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "근무 (勤務)",
+      "vi": "Làm việc / trực ca",
+      "note": "야간 근무, 교대 근무."
+    },
+    {
+      "id": "mega_081",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "휴직 (休職)",
+      "vi": "Nghỉ phép dài hạn",
+      "note": "육아 휴직 (nghỉ chăm con)."
+    },
+    {
+      "id": "mega_082",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "재택근무 (在宅勤務)",
+      "vi": "Làm việc tại nhà",
+      "note": "Từ khóa nóng sau 2020."
+    },
+    {
+      "id": "mega_083",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "업무 (業務)",
+      "vi": "Công việc / nghiệp vụ",
+      "note": "업무 효율을 높이다."
+    },
+    {
+      "id": "mega_084",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "협력 (協力)",
+      "vi": "Hợp tác",
+      "note": "상호 협력 (hợp tác lẫn nhau)."
+    },
+    {
+      "id": "mega_085",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "성과 (成果)",
+      "vi": "Thành quả / kết quả",
+      "note": "성과를 내다."
+    },
+    {
+      "id": "mega_086",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "보람",
+      "vi": "Ý nghĩa / cảm giác xứng đáng",
+      "note": "보람을 느끼다."
+    },
+    {
+      "id": "mega_087",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "성취감 (成就感)",
+      "vi": "Cảm giác đạt thành tựu",
+      "note": "성취감이 크다."
+    },
+    {
+      "id": "mega_088",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "능력 (能力)",
+      "vi": "Năng lực",
+      "note": "능력을 기르다 / 발휘하다."
+    },
+    {
+      "id": "mega_089",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "학습 (學習)",
+      "vi": "Học tập",
+      "note": "자기 주도 학습 (tự học)."
+    },
+    {
+      "id": "mega_090",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "성적 (成績)",
+      "vi": "Điểm số / thành tích",
+      "note": "성적이 오르다 / 떨어지다."
+    },
+    {
+      "id": "mega_091",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "집중력 (集中力)",
+      "vi": "Khả năng tập trung",
+      "note": "집중력을 높이다."
+    },
+    {
+      "id": "mega_092",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "창의력 (創意力)",
+      "vi": "Sức sáng tạo",
+      "note": "창의력을 키우다."
+    },
+    {
+      "id": "mega_093",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "진로 (進路)",
+      "vi": "Định hướng nghề nghiệp",
+      "note": "진로를 결정하다."
+    },
+    {
+      "id": "mega_094",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "전공 (專攻)",
+      "vi": "Chuyên ngành",
+      "note": "전공을 살리다."
+    },
+    {
+      "id": "mega_095",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "학위 (學位)",
+      "vi": "Học vị / bằng cấp",
+      "note": "학위를 취득하다."
+    },
+    {
+      "id": "mega_096",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "장학금 (獎學金)",
+      "vi": "Học bổng",
+      "note": "장학금을 받다."
+    },
+    {
+      "id": "mega_097",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "사교육 (私敎育)",
+      "vi": "Giáo dục tư / học thêm",
+      "note": "사교육비 (chi phí học thêm)."
+    },
+    {
+      "id": "mega_098",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "조기 교육 (早期敎育)",
+      "vi": "Giáo dục sớm",
+      "note": "Hay gặp trong Writing 54."
+    },
+    {
+      "id": "mega_099",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "교사 (敎師)",
+      "vi": "Giáo viên",
+      "note": "교사와 학생."
+    },
+    {
+      "id": "mega_100",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "이론 (理論)",
+      "vi": "Lý thuyết",
+      "note": "이론과 실습 (lý thuyết và thực hành)."
+    },
+    {
+      "id": "mega_101",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "실습 (實習)",
+      "vi": "Thực hành",
+      "note": "현장 실습 (thực tập thực tế)."
+    },
+    {
+      "id": "mega_102",
+      "tier": 2,
+      "topic": "Giáo dục",
+      "kr": "자신감 (自信感)",
+      "vi": "Sự tự tin",
+      "note": "자신감을 얻다 / 잃다."
+    },
+    {
+      "id": "mega_103",
+      "tier": 3,
+      "topic": "Giáo dục",
+      "kr": "역량 (力量)",
+      "vi": "Năng lực chuyên môn",
+      "note": "핵심 역량 (năng lực cốt lõi)."
+    },
+    {
+      "id": "mega_104",
+      "tier": 3,
+      "topic": "Giáo dục",
+      "kr": "소양 (素養)",
+      "vi": "Tố chất / nền tảng",
+      "note": "기본 소양."
+    },
+    {
+      "id": "mega_105",
+      "tier": 3,
+      "topic": "Công việc",
+      "kr": "전문성 (專門性)",
+      "vi": "Tính chuyên môn",
+      "note": "전문성을 갖추다."
+    },
+    {
+      "id": "mega_106",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "기후 (氣候)",
+      "vi": "Khí hậu",
+      "note": "기후 변화 (biến đổi khí hậu)."
+    },
+    {
+      "id": "mega_107",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "온난화 (溫暖化)",
+      "vi": "Sự nóng lên",
+      "note": "지구 온난화 (ấm lên toàn cầu)."
+    },
+    {
+      "id": "mega_108",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "대기 (大氣)",
+      "vi": "Không khí / khí quyển",
+      "note": "대기 오염 (ô nhiễm không khí)."
+    },
+    {
+      "id": "mega_109",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "수질 (水質)",
+      "vi": "Chất lượng nước",
+      "note": "수질 오염."
+    },
+    {
+      "id": "mega_110",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "미세먼지",
+      "vi": "Bụi mịn",
+      "note": "미세먼지가 심하다."
+    },
+    {
+      "id": "mega_111",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "쓰레기 배출",
+      "vi": "Xả rác / thải rác",
+      "note": "배출량을 줄이다."
+    },
+    {
+      "id": "mega_112",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "분리수거",
+      "vi": "Phân loại rác",
+      "note": "분리수거를 철저히 하다."
+    },
+    {
+      "id": "mega_113",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "친환경 (親環境)",
+      "vi": "Thân thiện môi trường",
+      "note": "친환경 제품 / 에너지."
+    },
+    {
+      "id": "mega_114",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "에너지 (Energy)",
+      "vi": "Năng lượng",
+      "note": "재생 에너지 (năng lượng tái tạo)."
+    },
+    {
+      "id": "mega_115",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "자원 (資源)",
+      "vi": "Tài nguyên",
+      "note": "자원을 아끼다 / 낭비하다."
+    },
+    {
+      "id": "mega_116",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "낭비 (浪費)",
+      "vi": "Lãng phí",
+      "note": "시간/돈 낭비."
+    },
+    {
+      "id": "mega_117",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "보존 (保存)",
+      "vi": "Bảo tồn",
+      "note": "자연 보존 (bảo tồn thiên nhiên)."
+    },
+    {
+      "id": "mega_118",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "파괴 (破壞)",
+      "vi": "Phá hủy",
+      "note": "환경 파괴."
+    },
+    {
+      "id": "mega_119",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "생태계 (生態系)",
+      "vi": "Hệ sinh thái",
+      "note": "생태계가 무너지다."
+    },
+    {
+      "id": "mega_120",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "멸종 (滅種)",
+      "vi": "Tuyệt chủng",
+      "note": "멸종 위기 동물."
+    },
+    {
+      "id": "mega_121",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "재해 (災害)",
+      "vi": "Thiên tai / thảm họa",
+      "note": "자연 재해."
+    },
+    {
+      "id": "mega_122",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "가뭄",
+      "vi": "Hạn hán",
+      "note": "가뭄이 들다 ↔ 홍수 (lũ lụt)."
+    },
+    {
+      "id": "mega_123",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "홍수 (洪水)",
+      "vi": "Lũ lụt",
+      "note": "홍수 피해."
+    },
+    {
+      "id": "mega_124",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "인공지능 (人工知能)",
+      "vi": "Trí tuệ nhân tạo (AI)",
+      "note": "Từ khóa rất nóng ở TOPIK II mới."
+    },
+    {
+      "id": "mega_125",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "자동화 (自動化)",
+      "vi": "Tự động hóa",
+      "note": "자동화 시스템."
+    },
+    {
+      "id": "mega_126",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "기술 (技術)",
+      "vi": "Công nghệ / kỹ thuật",
+      "note": "첨단 기술 (công nghệ cao)."
+    },
+    {
+      "id": "mega_127",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "발달 (發達)",
+      "vi": "Phát triển (khoa học/kỹ thuật)",
+      "note": "과학 기술의 발달."
+    },
+    {
+      "id": "mega_128",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "편리하다 (便利)",
+      "vi": "Tiện lợi",
+      "note": "일상이 편리해지다."
+    },
+    {
+      "id": "mega_129",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "정보 (情報)",
+      "vi": "Thông tin",
+      "note": "정보 검색 / 정보화 사회."
+    },
+    {
+      "id": "mega_130",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "보안 (保安)",
+      "vi": "Bảo mật",
+      "note": "개인 정보 보안."
+    },
+    {
+      "id": "mega_131",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "유출 (流出)",
+      "vi": "Rò rỉ",
+      "note": "정보 유출 (rò rỉ thông tin)."
+    },
+    {
+      "id": "mega_132",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "중독 (中毒)",
+      "vi": "Nghiện",
+      "note": "스마트폰 중독."
+    },
+    {
+      "id": "mega_133",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "가짜 뉴스",
+      "vi": "Tin giả",
+      "note": "가짜 뉴스를 구별하다."
+    },
+    {
+      "id": "mega_134",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "디지털",
+      "vi": "Kỹ thuật số",
+      "note": "디지털 격차 (khoảng cách số)."
+    },
+    {
+      "id": "mega_135",
+      "tier": 2,
+      "topic": "Công nghệ",
+      "kr": "비대면 (非對面)",
+      "vi": "Không tiếp xúc trực tiếp",
+      "note": "비대면 수업 / 진료."
+    },
+    {
+      "id": "mega_136",
+      "tier": 3,
+      "topic": "Công nghệ",
+      "kr": "효율성 (效率性)",
+      "vi": "Tính hiệu quả",
+      "note": "효율성이 높다 / 떨어지다."
+    },
+    {
+      "id": "mega_137",
+      "tier": 3,
+      "topic": "Công nghệ",
+      "kr": "의존도 (依存度)",
+      "vi": "Mức độ phụ thuộc",
+      "note": "스마트폰 의존도가 높다."
+    },
+    {
+      "id": "mega_138",
+      "tier": 3,
+      "topic": "Môi trường",
+      "kr": "지속 가능 (持續可能)",
+      "vi": "Bền vững",
+      "note": "지속 가능한 발전."
+    },
+    {
+      "id": "mega_139",
+      "tier": 3,
+      "topic": "Môi trường",
+      "kr": "탄소 배출 (炭素排出)",
+      "vi": "Phát thải carbon",
+      "note": "탄소 배출을 줄이다."
+    },
+    {
+      "id": "mega_140",
+      "tier": 3,
+      "topic": "Môi trường",
+      "kr": "실천 (實踐)",
+      "vi": "Thực hiện / hành động",
+      "note": "생활 속에서 실천하다."
+    },
+    {
+      "id": "mega_141",
+      "tier": 1,
+      "topic": "Sức khỏe",
+      "kr": "건강 (健康)",
+      "vi": "Sức khỏe",
+      "note": "건강을 유지하다 / 해치다."
+    },
+    {
+      "id": "mega_142",
+      "tier": 2,
+      "topic": "Sức khỏe",
+      "kr": "예방 (豫防)",
+      "vi": "Phòng ngừa",
+      "note": "질병 예방, 사고 예방."
+    },
+    {
+      "id": "mega_143",
+      "tier": 2,
+      "topic": "Sức khỏe",
+      "kr": "치료 (治療)",
+      "vi": "Điều trị",
+      "note": "치료를 받다."
+    },
+    {
+      "id": "mega_144",
+      "tier": 2,
+      "topic": "Sức khỏe",
+      "kr": "증상 (症狀)",
+      "vi": "Triệu chứng",
+      "note": "증상이 나타나다."
+    },
+    {
+      "id": "mega_145",
+      "tier": 2,
+      "topic": "Sức khỏe",
+      "kr": "면역력 (免疫力)",
+      "vi": "Sức đề kháng / miễn dịch",
+      "note": "면역력을 키우다."
+    },
+    {
+      "id": "mega_146",
+      "tier": 2,
+      "topic": "Sức khỏe",
+      "kr": "수면 (睡眠)",
+      "vi": "Giấc ngủ",
+      "note": "수면 부족 (thiếu ngủ)."
+    },
+    {
+      "id": "mega_147",
+      "tier": 2,
+      "topic": "Sức khỏe",
+      "kr": "피로 (疲勞)",
+      "vi": "Mệt mỏi",
+      "note": "피로가 쌓이다 / 풀리다."
+    },
+    {
+      "id": "mega_148",
+      "tier": 2,
+      "topic": "Sức khỏe",
+      "kr": "비만 (肥滿)",
+      "vi": "Béo phì",
+      "note": "비만율이 증가하다."
+    },
+    {
+      "id": "mega_149",
+      "tier": 2,
+      "topic": "Sức khỏe",
+      "kr": "식습관 (食習慣)",
+      "vi": "Thói quen ăn uống",
+      "note": "규칙적인 식습관."
+    },
+    {
+      "id": "mega_150",
+      "tier": 2,
+      "topic": "Sức khỏe",
+      "kr": "정신 건강",
+      "vi": "Sức khỏe tinh thần",
+      "note": "우울감, 불안감."
+    },
+    {
+      "id": "mega_151",
+      "tier": 2,
+      "topic": "Văn hóa",
+      "kr": "전통 (傳統)",
+      "vi": "Truyền thống",
+      "note": "전통을 계승하다."
+    },
+    {
+      "id": "mega_152",
+      "tier": 2,
+      "topic": "Văn hóa",
+      "kr": "유산 (遺産)",
+      "vi": "Di sản",
+      "note": "문화 유산 (di sản văn hóa)."
+    },
+    {
+      "id": "mega_153",
+      "tier": 2,
+      "topic": "Văn hóa",
+      "kr": "체험 (體驗)",
+      "vi": "Trải nghiệm",
+      "note": "문화 체험."
+    },
+    {
+      "id": "mega_154",
+      "tier": 2,
+      "topic": "Văn hóa",
+      "kr": "관광 (觀光)",
+      "vi": "Du lịch tham quan",
+      "note": "관광객, 관광 명소."
+    },
+    {
+      "id": "mega_155",
+      "tier": 2,
+      "topic": "Văn hóa",
+      "kr": "예절 (禮節)",
+      "vi": "Lễ nghi / phép tắc",
+      "note": "예절을 지키다."
+    },
+    {
+      "id": "mega_156",
+      "tier": 2,
+      "topic": "Văn hóa",
+      "kr": "공연 (公演)",
+      "vi": "Biểu diễn",
+      "note": "공연을 관람하다."
+    },
+    {
+      "id": "mega_157",
+      "tier": 2,
+      "topic": "Văn hóa",
+      "kr": "전시회 (展示會)",
+      "vi": "Triển lãm",
+      "note": "전시회에 가다."
+    },
+    {
+      "id": "mega_158",
+      "tier": 2,
+      "topic": "Văn hóa",
+      "kr": "대중문화 (大衆文化)",
+      "vi": "Văn hóa đại chúng",
+      "note": "한류 (làn sóng Hàn Quốc)."
+    },
+    {
+      "id": "mega_159",
+      "tier": 2,
+      "topic": "Văn hóa",
+      "kr": "여가 (餘暇)",
+      "vi": "Thời gian rảnh / giải trí",
+      "note": "여가 생활을 즐기다."
+    },
+    {
+      "id": "mega_160",
+      "tier": 2,
+      "topic": "Văn hóa",
+      "kr": "만족감 (滿足感)",
+      "vi": "Cảm giác hài lòng",
+      "note": "만족감이 높다."
+    },
+    {
+      "id": "mega_161",
+      "tier": 2,
+      "topic": "Giao tiếp",
+      "kr": "오해 (誤解)",
+      "vi": "Hiểu lầm",
+      "note": "오해를 풀다 / 사다."
+    },
+    {
+      "id": "mega_162",
+      "tier": 2,
+      "topic": "Giao tiếp",
+      "kr": "사과 (謝過)",
+      "vi": "Xin lỗi",
+      "note": "진심으로 사과하다."
+    },
+    {
+      "id": "mega_163",
+      "tier": 2,
+      "topic": "Giao tiếp",
+      "kr": "설득 (說得)",
+      "vi": "Thuyết phục",
+      "note": "상대방을 설득하다."
+    },
+    {
+      "id": "mega_164",
+      "tier": 2,
+      "topic": "Giao tiếp",
+      "kr": "양보 (讓步)",
+      "vi": "Nhường nhịn",
+      "note": "서로 양보하다."
+    },
+    {
+      "id": "mega_165",
+      "tier": 2,
+      "topic": "Giao tiếp",
+      "kr": "타협 (妥協)",
+      "vi": "Thỏa hiệp",
+      "note": "타협점을 찾다."
+    },
+    {
+      "id": "mega_166",
+      "tier": 2,
+      "topic": "Giao tiếp",
+      "kr": "비판 (批判)",
+      "vi": "Phê bình / phản biện",
+      "note": "건설적인 비판."
+    },
+    {
+      "id": "mega_167",
+      "tier": 2,
+      "topic": "Giao tiếp",
+      "kr": "칭찬 (稱讚)",
+      "vi": "Khen ngợi",
+      "note": "칭찬을 받다."
+    },
+    {
+      "id": "mega_168",
+      "tier": 2,
+      "topic": "Giao tiếp",
+      "kr": "거절 (拒絶)",
+      "vi": "Từ chối",
+      "note": "부탁을 거절하다."
+    },
+    {
+      "id": "mega_169",
+      "tier": 2,
+      "topic": "Giao tiếp",
+      "kr": "동의 (同意)",
+      "vi": "Đồng ý",
+      "note": "의견에 동의하다 ↔ 반대."
+    },
+    {
+      "id": "mega_170",
+      "tier": 2,
+      "topic": "Giao tiếp",
+      "kr": "제안 (提案)",
+      "vi": "Đề xuất",
+      "note": "대안을 제안하다."
+    },
+    {
+      "id": "mega_171",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "꾸준히",
+      "vi": "Đều đặn / bền bỉ",
+      "note": "꾸준히 증가하였다 (Câu 53)."
+    },
+    {
+      "id": "mega_172",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "급격히",
+      "vi": "Đột ngột / nhanh chóng",
+      "note": "급격히 감소하였다 (Câu 53)."
+    },
+    {
+      "id": "mega_173",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "서서히",
+      "vi": "Dần dần / chậm rãi",
+      "note": "서서히 변화하다."
+    },
+    {
+      "id": "mega_174",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "점점",
+      "vi": "Ngày càng",
+      "note": "점점 심해지다."
+    },
+    {
+      "id": "mega_175",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "오히려",
+      "vi": "Ngược lại / trái lại",
+      "note": "Từ nối bẫy hay gặp ở câu 16–20."
+    },
+    {
+      "id": "mega_176",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "결국",
+      "vi": "Cuối cùng / kết cục",
+      "note": "결국 실패하고 말았다."
+    },
+    {
+      "id": "mega_177",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "비록",
+      "vi": "Dù / mặc dù",
+      "note": "Luôn đi kèm -지만 / -더라도."
+    },
+    {
+      "id": "mega_178",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "만약",
+      "vi": "Nếu như",
+      "note": "Luôn đi kèm -(으)면 / -다면."
+    },
+    {
+      "id": "mega_179",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "게다가",
+      "vi": "Hơn nữa / thêm vào đó",
+      "note": "Bổ sung ý cùng chiều."
+    },
+    {
+      "id": "mega_180",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "반면 (反面)",
+      "vi": "Mặt khác / ngược lại",
+      "note": "반면에 (so sánh 2 vế đối lập)."
+    },
+    {
+      "id": "mega_181",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "따라서",
+      "vi": "Do đó / vì vậy",
+      "note": "Kết luận ở cuối đoạn."
+    },
+    {
+      "id": "mega_182",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "즉",
+      "vi": "Tức là / nói cách khác",
+      "note": "Giải thích lại vế trước."
+    },
+    {
+      "id": "mega_183",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "불과하다",
+      "vi": "Chỉ vẻn vẹn / chỉ là",
+      "note": "10%에 불과하다 (Câu 53)."
+    },
+    {
+      "id": "mega_184",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "차지하다",
+      "vi": "Chiếm (tỷ lệ/vị trí)",
+      "note": "45%를 차지하다 (Câu 53)."
+    },
+    {
+      "id": "mega_185",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "미치다",
+      "vi": "Ảnh hưởng tới / gây ra",
+      "note": "영향을 미치다."
+    },
+    {
+      "id": "mega_186",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "초래하다",
+      "vi": "Gây ra (hậu quả xấu)",
+      "note": "부작용을 초래하다."
+    },
+    {
+      "id": "mega_187",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "유발하다",
+      "vi": "Gây nên / kích phát",
+      "note": "스트레스를 유발하다."
+    },
+    {
+      "id": "mega_188",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "향상되다",
+      "vi": "Được nâng cao",
+      "note": "실력이 향상되다."
+    },
+    {
+      "id": "mega_189",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "심화되다",
+      "vi": "Trở nên nghiêm trọng hơn",
+      "note": "양극화가 심화되다."
+    },
+    {
+      "id": "mega_190",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "확대되다",
+      "vi": "Được mở rộng",
+      "note": "규모가 확대되다."
+    },
+    {
+      "id": "mega_191",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "축소되다",
+      "vi": "Bị thu hẹp",
+      "note": "예산이 축소되다."
+    },
+    {
+      "id": "mega_192",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "유지하다",
+      "vi": "Duy trì",
+      "note": "균형을 유지하다."
+    },
+    {
+      "id": "mega_193",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "강조하다",
+      "vi": "Nhấn mạnh",
+      "note": "중요성을 강조하다."
+    },
+    {
+      "id": "mega_194",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "지적하다",
+      "vi": "Chỉ ra (vấn đề/lỗi)",
+      "note": "문제점을 지적하다."
+    },
+    {
+      "id": "mega_195",
+      "tier": 2,
+      "topic": "Văn viết",
+      "kr": "요구하다",
+      "vi": "Yêu cầu / đòi hỏi",
+      "note": "노력이 요구되다."
+    },
+    {
+      "id": "mega_196",
+      "tier": 3,
+      "topic": "Văn viết",
+      "kr": "불가피하다",
+      "vi": "Không thể tránh khỏi",
+      "note": "변화가 불가피하다."
+    },
+    {
+      "id": "mega_197",
+      "tier": 3,
+      "topic": "Văn viết",
+      "kr": "시급하다",
+      "vi": "Cấp bách",
+      "note": "대책 마련이 시급하다."
+    },
+    {
+      "id": "mega_198",
+      "tier": 3,
+      "topic": "Văn viết",
+      "kr": "뚜렷하다",
+      "vi": "Rõ rệt",
+      "note": "뚜렷한 차이를 보이다."
+    },
+    {
+      "id": "mega_199",
+      "tier": 3,
+      "topic": "Văn viết",
+      "kr": "당연하다",
+      "vi": "Đương nhiên",
+      "note": "당연한 결과이다."
+    },
+    {
+      "id": "mega_200",
+      "tier": 3,
+      "topic": "Văn viết",
+      "kr": "바람직하다",
+      "vi": "Đáng mong muốn / nên có",
+      "note": "바람직한 태도 (Câu 54)."
+    }
+  ]
+}

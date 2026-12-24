@@ -1,0 +1,688 @@
+{
+  "id": "pack_modern_exam_style",
+  "title": "40 Câu Đề Mới TOPIK II (83–102) & EPS",
+  "tier": 2,
+  "questions": [
+    {
+      "id": "mod_01",
+      "stage": "s3",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "밤을 새워 공부한 ( ) 시험에 합격할 수 있었다.",
+      "hint": "Nguyên nhân tích cực đưa đến kết quả tốt.",
+      "options": [
+        "덕분에",
+        "바람에",
+        "탓에",
+        "까닭에"
+      ],
+      "answer": 0,
+      "why": "Kết quả tốt (<code>합격</code>) nên dùng <strong>-(으)ㄴ/는 덕분에</strong> ('nhờ vào'). <code>-탓에</code> và <code>-바람에</code> dùng cho kết quả tiêu cực.",
+      "tip": "Kết quả tốt = 덕분에 | Xấu = 탓에 / 바람에."
+    },
+    {
+      "id": "mod_02",
+      "stage": "s3",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "출근 시간에 늦을 ( ) 택시를 탔다.",
+      "hint": "Hành động phòng bị trước khả năng xấu.",
+      "options": [
+        "까 봐",
+        "도록",
+        "듯이",
+        "는 길에"
+      ],
+      "answer": 0,
+      "why": "<strong>-(으)ㄹ까 봐</strong> = 'sợ/lo rằng sẽ... nên làm gì'. Câu sau là hành động đối phó (<code>택시를 탔다</code>).",
+      "tip": "Lo sẽ X nên làm Y → -(으)ㄹ까 봐."
+    },
+    {
+      "id": "mod_03",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "아무리 바쁘( ) 식사는 꼭 챙겨 드세요.",
+      "hint": "Nhượng bộ: 'dù ... thế nào đi nữa'.",
+      "options": [
+        "더라도",
+        "자마자",
+        "곤 하다",
+        "기 마련이다"
+      ],
+      "answer": 0,
+      "why": "Cặp cố định <strong>아무리 + -아/어도 / -더라도</strong> ('dù có... đến đâu đi nữa').",
+      "tip": "Thấy 아무리 nghĩ ngay đến -더라도 / -아도."
+    },
+    {
+      "id": "mod_04",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "스마트폰을 너무 오래 보면 시력이 나빠지기 ( ).",
+      "hint": "Quy luật hiển nhiên xảy ra.",
+      "options": [
+        "마련이다",
+        "커녕",
+        "나름이다",
+        "셈이다"
+      ],
+      "answer": 0,
+      "why": "<strong>-기 마련이다</strong> diễn tả kết quả tất yếu theo quy luật tự nhiên ('chắc chắn / dễ bị').",
+      "tip": "Quy luật hiển nhiên → -기 마련이다."
+    },
+    {
+      "id": "mod_05",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "도와주기는( ) 오히려 방해만 했다.",
+      "hint": "Phủ định vế 1, nhấn mạnh vế 2 tệ hơn.",
+      "options": [
+        "커녕",
+        "대로",
+        "뿐",
+        "마저"
+      ],
+      "answer": 0,
+      "why": "<strong>-기는커녕</strong> = 'đừng nói đến... mà ngược lại còn...'. Đi kèm rất hay với <code>오히려</code>.",
+      "tip": "Không những không A mà còn B → -기는커녕."
+    },
+    {
+      "id": "mod_06",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "그는 약속을 어긴 적이 한 번도 없는 ( ) 신용이 좋다. (nghĩa gần nhất)",
+      "hint": "Cấu trúc lý do/trình tự dẫn đến đánh giá.",
+      "options": [
+        "만큼",
+        "김에",
+        "채로",
+        "척하고"
+      ],
+      "answer": 0,
+      "why": "<strong>-(으)ㄴ/는 만큼</strong> = 'bởi vì / tương xứng với mức độ đó'.",
+      "tip": "Vế 2 xứng với vế 1 → -(으)ㄴ/는 만큼."
+    },
+    {
+      "id": "mod_07",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "열심히 노력한 ( ) 좋은 결과를 얻었다.",
+      "hint": "Kết quả đạt được sau quá trình nỗ lực.",
+      "options": [
+        "끝에",
+        "반면에",
+        "대신에",
+        "나머지"
+      ],
+      "answer": 0,
+      "why": "<strong>-(으)ㄴ 끝에</strong> = 'sau bao nhiêu ... cuối cùng cũng...'. (Khác <code>-는 나머지</code> thường đi với cảm xúc quá mức dẫn tới kết quả xấu.)",
+      "tip": "Nỗ lực rồi thành công → -ㄴ 끝에."
+    },
+    {
+      "id": "mod_08",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "이 일은 하기 ( ) 결과가 달라진다.",
+      "hint": "'Tùy thuộc vào' cách làm.",
+      "options": [
+        "나름이다",
+        "따름이다",
+        "법이다",
+        "참이다"
+      ],
+      "answer": 0,
+      "why": "<strong>-기 나름이다</strong> = 'tùy vào cách làm'. <code>-기 따름이다</code> = 'chỉ còn biết...'.",
+      "tip": "Tùy vào... → -기 나름이다."
+    },
+    {
+      "id": "mod_09",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "불이 켜져 있는 걸 보니 아직 사무실에 있을 법도 하다. (nghĩa gần nhất)",
+      "hint": "Phỏng đoán có căn cứ.",
+      "options": [
+        "있을 것 같다",
+        "있곤 한다",
+        "있을 뻔했다",
+        "있는 체한다"
+      ],
+      "answer": 0,
+      "why": "<strong>-(으)ㄹ 법하다</strong> = 'chắc hẳn là / có vẻ là' (có lý do suy đoán).",
+      "tip": "-ㄹ 법하다 ≈ -(으)ㄹ 것 같다 (suy đoán có lý)."
+    },
+    {
+      "id": "mod_10",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "비가 그치는 ( ) 출발합시다.",
+      "hint": "Ngay sau khi sự việc trước vừa xong.",
+      "options": [
+        "대로",
+        "채로",
+        "듯이",
+        "뿐더러"
+      ],
+      "answer": 0,
+      "why": "<strong>-는 대로</strong> (sau động từ hành động) = 'ngay khi / hễ mà'.",
+      "tip": "Ngay khi X xảy ra thì Y → -는 대로."
+    },
+    {
+      "id": "mod_11",
+      "stage": "s3",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "지하철을 타( ) 버스를 타( ) 빨리 도착하는 쪽으로 갑시다.",
+      "hint": "Lựa chọn 1 trong 2 không quan trọng cái nào.",
+      "options": [
+        "든지 / 든지",
+        "고 / 고",
+        "다가 / 다가",
+        "면 / 면"
+      ],
+      "answer": 0,
+      "why": "<strong>-든지 -든지</strong> = 'dù A hay B (cái nào cũng được)'.",
+      "tip": "Chọn cái nào cũng được → -든지 -든지."
+    },
+    {
+      "id": "mod_12",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "갑자기 큰 소리가 나는 ( ) 깜짝 놀랐다.",
+      "hint": "Nguyên nhân bất ngờ gây kết quả ngoài ý muốn.",
+      "options": [
+        "바람에",
+        "덕분에",
+        "김에",
+        "터에"
+      ],
+      "answer": 0,
+      "why": "<strong>-는 바람에</strong> = 'tự dưng vì... nên...' (nguyên nhân khách quan bất ngờ, kết quả xấu/bị động).",
+      "tip": "Bất ngờ, ngoài ý muốn → -는 바람에."
+    },
+    {
+      "id": "mod_13",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "온라인 쇼핑은 편리하다. ( ) 직접 물건을 보고 살 수 없다는 단점이 있다.",
+      "hint": "Chuyển ý sang mặt trái.",
+      "options": [
+        "반면에",
+        "따라서",
+        "게다가",
+        "즉"
+      ],
+      "answer": 0,
+      "why": "Trước nói ưu điểm (<code>편리하다</code>), sau nói nhược điểm (<code>단점</code>) → dùng <strong>반면에</strong>.",
+      "tip": "Ưu vs Nhược → 반면에 / 그러나."
+    },
+    {
+      "id": "mod_14",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "미세먼지가 심해지고 있다. ( ) 외출할 때는 마스크를 착용해야 한다.",
+      "hint": "Dẫn ra kết luận / giải pháp.",
+      "options": [
+        "따라서",
+        "오히려",
+        "비록",
+        "혹시"
+      ],
+      "answer": 0,
+      "why": "<strong>따라서</strong> = 'do đó / vì vậy', nối từ hiện trạng sang khuyến nghị/kết luận.",
+      "tip": "Hiện trạng → lời khuyên/kết luận: 따라서."
+    },
+    {
+      "id": "mod_15",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "그는 한국어뿐만 아니라 영어( ) 잘한다.",
+      "hint": "Nhấn mạnh thêm 'cả ... nữa'.",
+      "options": [
+        "도",
+        "만",
+        "조차",
+        "마저"
+      ],
+      "answer": 0,
+      "why": "Cặp cố định: <strong>-뿐만 아니라 N+도</strong> ('không những A mà cả B cũng...').",
+      "tip": "-뿐만 아니라 đi đôi với trợ từ -도."
+    },
+    {
+      "id": "mod_16",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "인공지능 기술이 발전하면서 업무 효율이 크게 ( ).",
+      "hint": "Cụm từ tự nhiên đi với 효율 (hiệu quả).",
+      "options": [
+        "향상되었다",
+        "초래되었다",
+        "감소되었다",
+        "방지되었다"
+      ],
+      "answer": 0,
+      "why": "<strong>효율이 향상되다</strong> (hiệu quả được nâng cao) là collocation chuẩn đề thi TOPIK II.",
+      "tip": "Nhớ cặp: 효율 ↔ 향상되다 / 높아지다."
+    },
+    {
+      "id": "mod_17",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "일회용품 사용 증가로 인해 환경 오염이 ( ) 있다.",
+      "hint": "Mức độ nghiêm trọng tăng dần.",
+      "options": [
+        "심화되고",
+        "해소되고",
+        "절약되고",
+        "마련되고"
+      ],
+      "answer": 0,
+      "why": "<strong>오염/문제가 심화되다</strong> = 'ngày càng trở nên nghiêm trọng hơn'.",
+      "tip": "Vấn đề xấu tăng → 심화되다."
+    },
+    {
+      "id": "mod_18",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "정부는 청년 실업 문제를 해결하기 위해 새로운 ( )을 마련했다.",
+      "hint": "Cụm từ chốt giải pháp.",
+      "options": [
+        "대책",
+        "피해",
+        "갈등",
+        "격차"
+      ],
+      "answer": 0,
+      "why": "<strong>대책을 마련하다</strong> = 'đề ra biện pháp/giải pháp'. Hay dùng ở câu 54!",
+      "tip": "해결하다 đi cặp 대책 / 해결책을 마련하다."
+    },
+    {
+      "id": "mod_19",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "광고문: '30% 할인 행사 — 재고 소진 시 조기 마감'. Nghĩa là gì?",
+      "hint": "Đọc kỹ điều kiện kết thúc khuyến mãi.",
+      "options": [
+        "Hết hàng sớm thì kết thúc sớm",
+        "Mua 30 cái mới giảm giá",
+        "Chỉ bán online",
+        "Không áp dụng đổi trả"
+      ],
+      "answer": 0,
+      "why": "<code>재고 소진 시</code> = khi hết tồn kho; <code>조기 마감</code> = đóng/kết thúc sớm.",
+      "tip": "Từ khóa thông báo Hàn: 소진 (hết), 마감 (đóng/chốt)."
+    },
+    {
+      "id": "mod_20",
+      "stage": "s4",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "안내문: '신분증 미지참 시 응시 불가'. Nghĩa là gì?",
+      "hint": "Chú ý gốc Hán 미(未) và 불(不).",
+      "options": [
+        "Không mang giấy tờ tùy thân thì không được thi",
+        "Thi xong mới nộp giấy tờ",
+        "Chỉ nhận hộ chiếu bản sao",
+        "Được phép vào trễ 10 phút"
+      ],
+      "answer": 0,
+      "why": "<code>미지참</code> (chưa/không mang theo), <code>응시 불가</code> (không thể dự thi).",
+      "tip": "Gốc 未(미) = chưa/không, 不可(불가) = cấm/không thể."
+    },
+    {
+      "id": "mod_21",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[Câu 51] 급한 일이 생겨서 오늘 모임에 ( ). 죄송합니다.",
+      "hint": "Thông báo lịch sự không thể tham gia.",
+      "options": [
+        "참석하지 못하게 되었습니다",
+        "참석하고 싶었습니다",
+        "참석해 주시기 바랍니다",
+        "참석할 뻔했습니다"
+      ],
+      "answer": 0,
+      "why": "Câu 51 lịch sự khi hủy hẹn thường dùng <strong>-지 못하게 되었습니다</strong> ('trở nên không thể...').",
+      "tip": "Hủy hẹn lịch sự → -지 못하게 되었습니다."
+    },
+    {
+      "id": "mod_22",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[Câu 51] 잃어버린 우산을 ( ) 주인을 찾고 있습니다.",
+      "hint": "Ghi chú tìm chủ nhân đồ nhặt được.",
+      "options": [
+        "보관하고 있으니",
+        "버릴 뻔했으니",
+        "빌려주었으니",
+        "포장했으니"
+      ],
+      "answer": 0,
+      "why": "Thông báo đồ thất lạc dùng <strong>보관하고 있다</strong> ('đang giữ/bảo quản').",
+      "tip": "Tìm chủ đồ thất lạc → 보관하고 있다."
+    },
+    {
+      "id": "mod_23",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[Câu 52] 운동을 규칙적으로 하면 건강을 유지할 수 있을 뿐만 아니라 ( ).",
+      "hint": "Đuôi câu 52 luôn dùng văn viết -다.",
+      "options": [
+        "스트레스도 해소할 수 있다",
+        "스트레스도 해소하세요",
+        "스트레스도 풀었어요",
+        "스트레스도 해소할까?"
+      ],
+      "answer": 0,
+      "why": "Câu 52 bắt buộc dùng đuôi trần thuật văn viết <strong>-다</strong> (<code>해소할 수 있다</code>).",
+      "tip": "Câu 52/53/54 tuyệt đối KHÔNG dùng -요 / -세요!"
+    },
+    {
+      "id": "mod_24",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[Câu 52] 아무리 좋은 약이라도 너무 많이 먹으면 오히려 건강에 ( ).",
+      "hint": "Tác động xấu ngược lại.",
+      "options": [
+        "해로울 수 있다",
+        "도움이 된다",
+        "감사해야 한다",
+        "필요할 뿐이다"
+      ],
+      "answer": 0,
+      "why": "Sau <code>오히려</code> là ý ngược lại: thuốc tốt nhưng uống quá nhiều lại <strong>có hại cho sức khỏe</strong> (<code>해롭다</code>).",
+      "tip": "Cặp đối: 이롭다 (có lợi) ↔ 해롭다 (có hại)."
+    },
+    {
+      "id": "mod_25",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[Câu 53] 2020년 30% → 2025년 60% (tăng gấp đôi). Cách viết chuẩn nhất là?",
+      "hint": "Văn viết biểu đồ -다.",
+      "options": [
+        "2020년 30%에서 2025년 60%로 2배 증가하였다.",
+        "2020년 30%에서 60%로 2배 올랐어요.",
+        "2020년보다 2025년에 많이 올라요.",
+        "30%에서 60%로 줄어들었다."
+      ],
+      "answer": 0,
+      "why": "Công thức vàng câu 53: <strong>A년 X%에서 B년 Y%로 Z배 증가하였다</strong>.",
+      "tip": "Tăng gấp N lần → N배 증가하였다."
+    },
+    {
+      "id": "mod_26",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[Câu 53] Biểu đồ giữ nguyên 5 năm. Cụm nào chuẩn nhất?",
+      "hint": "Không tăng không giảm.",
+      "options": [
+        "큰 변화가 없이 유지되었다.",
+        "급격히 감소하였다.",
+        "꾸준히 상승하였다.",
+        "절반으로 줄어들었다."
+      ],
+      "answer": 0,
+      "why": "Giữ nguyên ổn định → <strong>큰 변화가 없이 유지되었다</strong> hoặc <code>변동이 없었다</code>.",
+      "tip": "Đi ngang → 유지되었다 / 변동이 없었다."
+    },
+    {
+      "id": "mod_27",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[Câu 53] Trình bày nguyên nhân: 'Nguyên nhân là do giá cả tăng'. Viết chuẩn là?",
+      "hint": "Mẫu câu nêu nguyên nhân biểu đồ.",
+      "options": [
+        "이러한 변화의 원인은 물가 상승 때문인 것으로 나타났다.",
+        "이유는 물가가 올라서 그래요.",
+        "물가가 올라서 큰일 났다.",
+        "원인은 물가가 오를 것이다."
+      ],
+      "answer": 0,
+      "why": "Mẫu câu ăn điểm tối đa câu 53: <strong>이러한 변화의 원인은 ~ 때문인 것으로 나타났다</strong>.",
+      "tip": "Học thuộc nguyên khung để tiết kiệm thời gian."
+    },
+    {
+      "id": "mod_28",
+      "stage": "s5",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[Câu 53] Tỷ lệ 15% chiếm mức nhỏ. Từ phù hợp là?",
+      "hint": "'Chỉ vẻn vẹn 15%'.",
+      "options": [
+        "15%에 불과하였다",
+        "15%나 급증하였다",
+        "15%로 회복하였다",
+        "15%를 초과하였다"
+      ],
+      "answer": 0,
+      "why": "<strong>N에 불과하다</strong> = 'chỉ vẻn vẹn có N'. Rất chuẩn khi mô tả phần nhỏ trong biểu đồ tròn.",
+      "tip": "Số nhỏ → 에 불과하다 | Số lớn → 에 달하다."
+    },
+    {
+      "id": "mod_29",
+      "stage": "s6",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[Câu 54] Câu mở kết luận: 'Để giải quyết vấn đề này, cần nỗ lực từ cả cá nhân lẫn xã hội.'",
+      "hint": "Dạng văn nghị luận trang trọng.",
+      "options": [
+        "이 문제를 해결하기 위해서는 개인과 사회의 노력이 함께 이루어져야 한다.",
+        "이 문제를 해결하려면 다 같이 노력해요.",
+        "문제를 해결하는 게 좋을 것 같아요.",
+        "노력을 안 하면 안 됩니다."
+      ],
+      "answer": 0,
+      "why": "Câu 54 ưu tiên cấu trúc khách quan trang trọng: <strong>~기 위해서는 ... -아/어야 한다</strong>.",
+      "tip": "Kết bài 54 dùng -아/어야 한다 hoặc -ㄹ 필요가 있다."
+    },
+    {
+      "id": "mod_30",
+      "stage": "s6",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[Câu 54] Khi nêu ý kiến đối lập của người khác để phản biện, dùng mẫu nào?",
+      "hint": "'Tuy có ý kiến cho rằng... nhưng...'",
+      "options": [
+        "~라는 의견도 있지만",
+        "~하기 때문에 좋습니다",
+        "~해서 행복합니다",
+        "~할지도 모릅니다"
+      ],
+      "answer": 0,
+      "why": "<strong>~라는 의견도 있지만 / 반면에</strong> giúp bài 54 mạch lạc, đủ 2 chiều lập luận.",
+      "tip": "Tăng điểm tổ chức câu 54 nhờ lập luận 2 chiều."
+    },
+    {
+      "id": "eps_01",
+      "stage": "s1",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "[EPS] Biển báo xưởng ghi '금연 (禁煙)'. Nghĩa là gì?",
+      "hint": "Gốc 禁(금) = cấm.",
+      "options": [
+        "Cấm hút thuốc",
+        "Cấm quay phim",
+        "Cấm đi vào",
+        "Cấm chạm vào"
+      ],
+      "answer": 0,
+      "why": "<strong>금연</strong> = cấm hút thuốc (<code>연</code> = khói).",
+      "tip": "Gặp 금 = cấm: 금연, 출입금지, 사용금지."
+    },
+    {
+      "id": "eps_02",
+      "stage": "s1",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "[EPS] Biển '출입 금지 (出入禁止)'. Nghĩa là gì?",
+      "hint": "Xuất nhập = ra vào.",
+      "options": [
+        "Cấm ra vào",
+        "Lối thoát hiểm",
+        "Đeo mũ bảo hộ",
+        "Chú ý trơn trượt"
+      ],
+      "answer": 0,
+      "why": "<strong>출입 금지</strong> = cấm người không phận sự ra vào.",
+      "tip": "Đọc nhanh: 출(xuất/ra) + 입(nhập/vào) + 금지(cấm)."
+    },
+    {
+      "id": "eps_03",
+      "stage": "s1",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "[EPS] Biển '미끄럼 주의'. Bạn cần làm gì?",
+      "hint": "주의 = chú ý / cẩn thận.",
+      "options": [
+        "Cẩn thận trơn trượt",
+        "Cẩn thận điện giật",
+        "Cấm ăn uống",
+        "Đội găng tay"
+      ],
+      "answer": 0,
+      "why": "<strong>미끄럽다</strong> = trơn trượt; <code>주의</code> = chú ý cẩn thận.",
+      "tip": "Thấy 주의 = biển cảnh báo màu vàng."
+    },
+    {
+      "id": "eps_04",
+      "stage": "s1",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "[EPS] Biển '화기 엄금 (火氣嚴禁)'. Nghĩa là gì?",
+      "hint": "화기 = lửa / nguồn nhiệt.",
+      "options": [
+        "Nghiêm cấm lửa",
+        "Khu vực ăn uống",
+        "Kho chứa nước",
+        "Cấm đỗ xe"
+      ],
+      "answer": 0,
+      "why": "<strong>화기 엄금</strong> = tuyệt đối cấm lửa / chất dễ cháy.",
+      "tip": "火(화) = lửa (như 화재 = hỏa hoạn)."
+    },
+    {
+      "id": "eps_05",
+      "stage": "s1",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "[EPS] Trong xưởng, '안전모' và '안전화' là gì?",
+      "hint": "안전 = an toàn.",
+      "options": [
+        "Mũ bảo hộ và giày bảo hộ",
+        "Áo mưa và găng tay",
+        "Kính mắt và khẩu trang",
+        "Nút tai và dây đai"
+      ],
+      "answer": 0,
+      "why": "<code>모</code> (mũ) → <strong>안전모</strong> (mũ bảo hộ); <code>화</code> (giày) → <strong>안전화</strong> (giày bảo hộ).",
+      "tip": "Học nhóm từ bảo hộ: 안전모, 안전화, 안전장갑, 보안경."
+    },
+    {
+      "id": "eps_06",
+      "stage": "s1",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "[EPS] Khẩu lệnh Vòng 2: '뒤로 돌아서세요!' Nghĩa là gì?",
+      "hint": "뒤 = phía sau.",
+      "options": [
+        "Hãy quay về phía sau",
+        "Hãy giơ hai tay lên",
+        "Hãy ngồi xuống",
+        "Hãy bước lên trước"
+      ],
+      "answer": 0,
+      "why": "<strong>뒤로 돌아서다</strong> = quay lưng lại phía sau.",
+      "tip": "Khẩu lệnh vòng 2: 앞으로(trước), 뒤로(sau), 앉으세요(ngồi), 일어서세요(đứng)."
+    },
+    {
+      "id": "eps_07",
+      "stage": "s1",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "[EPS] Dụng cụ '핸드카' (hand car) và '드라이버' là gì?",
+      "hint": "Từ mượn tiếng Anh phổ biến trong xưởng SXCT.",
+      "options": [
+        "Xe đẩy tay và tua-vít",
+        "Kìm cắt và búa",
+        "Máy hàn và máy khoan",
+        "Thước đo và cờ-lê"
+      ],
+      "answer": 0,
+      "why": "<strong>핸드카</strong> = xe đẩy tay kéo hàng; <strong>드라이버</strong> = tua-vít.",
+      "tip": "Từ khóa 60 từ dụng cụ SXCT vòng 2."
+    },
+    {
+      "id": "eps_08",
+      "stage": "s1",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "[EPS] Khi nói '야간 근무' và '연장 근무', nghĩa là gì?",
+      "hint": "Làm ca đêm / tăng ca.",
+      "options": [
+        "Làm ca đêm và tăng ca",
+        "Nghỉ phép và nghỉ ốm",
+        "Thử việc và ký hợp đồng",
+        "Chuyển xưởng và về nước"
+      ],
+      "answer": 0,
+      "why": "<strong>야간 근무</strong> = làm ca đêm; <strong>연장 근무</strong> = làm thêm giờ (tăng ca).",
+      "tip": "Tiền lương: 기본급(cơ bản), 연장수당(tăng ca), 야간수당(ca đêm)."
+    },
+    {
+      "id": "eps_09",
+      "stage": "s1",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[EPS] Chọn câu đúng đếm số người: 'Có 3 công nhân'.",
+      "hint": "Ôn lại số thuần Hàn + lượng từ 명.",
+      "options": [
+        "근로자가 세 명 있습니다.",
+        "근로자가 삼 명 있습니다.",
+        "근로자가 세 과목 있습니다.",
+        "근로자가 셋 명 있습니다."
+      ],
+      "answer": 0,
+      "why": "Đếm người dùng <strong>số thuần Hàn</strong> rút gọn trước <code>명</code>: <strong>한, 두, 세, 네 명</strong>.",
+      "tip": "Bẫy hay gặp: 셋 → 세 khi đứng trước 명/개/권!"
+    },
+    {
+      "id": "eps_10",
+      "stage": "s1",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "[EPS] Chọn câu đúng với '밖에': 'Tôi chỉ còn 5.000 won'.",
+      "hint": "Nhớ quy tắc bắt buộc đi kèm 밖에.",
+      "options": [
+        "오천 원밖에 안 남았습니다.",
+        "오천 원밖에 남았습니다.",
+        "오천 원만 안 남았습니다.",
+        "오천 원밖에 있습니다."
+      ],
+      "answer": 0,
+      "why": "<strong>밖에</strong> BẮT BUỘC đi với câu <strong>phủ định</strong> (<code>안/못/없다</code>).",
+      "tip": "Chỉ + phủ định = 밖에 + 안/못/없다."
+    }
+  ],
+  "flashcards": []
+}
