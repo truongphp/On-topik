@@ -1,6 +1,6 @@
 // POST /api/grade
-// Chấm bài viết / câu tư duy tiếng Hàn bằng AI (ưu tiên GEMINI_API_KEY, fallback Cloudflare Workers AI)
-// Lưu tự động vào ai_submissions để theo dõi ai đã dùng AI & chia sẻ nhóm.
+// Chấm bài viết / câu tư duy tiếng Hàn bằng AI
+// Tự động ưu tiên Gemini API (timeout 12s) -> lỗi/429/timeout tự xoay sang Cloudflare Workers AI.
 
 import { jsonResp, verifyUser } from "./auth_helper.js";
 
@@ -79,32 +79,40 @@ function normalizeFeedback(parsed, maxScore) {
   };
 }
 
-async function callGemini(env, prompt) {
+async function callGemini(env, prompt, timeoutMs = 12000) {
   const model = env.GEMINI_MODEL || "gemini-3.5-flash-lite";
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY)}`;
-  const res = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents: [{ role: "user", parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.3,
-        responseMimeType: "application/json"
-      }
-    })
-  });
-  if (res.status === 429) {
-    const err = new Error("AI đang chạm giới hạn lượt gọi miễn phí, thử lại sau ít phút nhé.");
-    err.status = 429;
-    throw err;
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      signal: ctrl.signal,
+      body: JSON.stringify({
+        contents: [{ role: "user", parts: [{ text: prompt }] }],
+        generationConfig: {
+          temperature: 0.3,
+          responseMimeType: "application/json"
+        }
+      })
+    });
+    if (res.status === 429) {
+      const err = new Error("Gemini chạm giới hạn lượt gọi (429).");
+      err.status = 429;
+      throw err;
+    }
+    if (!res.ok) {
+      const txt = await res.text().catch(() => "");
+      throw new Error(`Gemini lỗi (${res.status}): ${txt.slice(0, 120)}`);
+    }
+    const data = await res.json();
+    const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+    const parsed = extractJson(text);
+    return { parsed, provider: `gemini:${model}` };
+  } finally {
+    clearTimeout(timer);
   }
-  if (!res.ok) {
-    const txt = await res.text().catch(() => "");
-    throw new Error(`Gemini API lỗi (${res.status}): ${txt.slice(0, 120)}`);
-  }
-  const data = await res.json();
-  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-  return { rawText: text, provider: `gemini:${model}` };
 }
 
 async function callWorkersAI(env, prompt) {
@@ -118,7 +126,8 @@ async function callWorkersAI(env, prompt) {
     temperature: 0.3
   });
   const text = out?.response || out?.result?.response || JSON.stringify(out);
-  return { rawText: text, provider: `cf-ai:${model}` };
+  const parsed = extractJson(text);
+  return { parsed, provider: `cf-ai:${model}` };
 }
 
 export async function onRequestPost(context) {
@@ -161,15 +170,34 @@ export async function onRequestPost(context) {
     }
 
     const prompt = buildPrompt(examType, promptTitle, userText);
-    let raw;
+    let outcome = null;
+    let firstErr = null;
+
     if (hasGemini) {
-      raw = await callGemini(env, prompt);
-    } else {
-      raw = await callWorkersAI(env, prompt);
+      try {
+        outcome = await callGemini(env, prompt, 12000);
+      } catch (e) {
+        firstErr = e;
+      }
     }
 
-    const parsed = extractJson(raw.rawText);
-    const result = normalizeFeedback(parsed, meta.maxScore);
+    if (!outcome && hasWorkersAI) {
+      try {
+        const fb = await callWorkersAI(env, prompt);
+        outcome = {
+          parsed: fb.parsed,
+          provider: firstErr ? `${fb.provider} (fallback)` : fb.provider
+        };
+      } catch (e2) {
+        throw firstErr ? new Error(`Cả Gemini và Workers AI đều lỗi: ${e2?.message || "unknown"}`) : e2;
+      }
+    }
+
+    if (!outcome) {
+      throw firstErr || new Error("Không thể chấm bài lúc này.");
+    }
+
+    const result = normalizeFeedback(outcome.parsed, meta.maxScore);
     const now = Date.now();
     const charCount = userText.length;
 
@@ -186,7 +214,7 @@ export async function onRequestPost(context) {
       charCount,
       result.score,
       result.maxScore,
-      raw.provider,
+      outcome.provider,
       JSON.stringify(result),
       now
     ).run();
@@ -197,7 +225,8 @@ export async function onRequestPost(context) {
       ok: true,
       id: subId,
       examType,
-      provider: raw.provider,
+      provider: outcome.provider,
+      fallbackUsed: Boolean(firstErr),
       charCount,
       result,
       createdAt: now
