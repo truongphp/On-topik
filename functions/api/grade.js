@@ -42,16 +42,35 @@ function buildPrompt(examType, promptTitle, userText) {
 function extractJson(rawText) {
   const s = String(rawText || "").trim();
   const stripped = s.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();
+  const start = stripped.indexOf("{");
+  const end = stripped.lastIndexOf("}");
+  const candidate = (start >= 0 && end > start) ? stripped.slice(start, end + 1) : stripped;
+
+  // Attempt 1: strict JSON
+  try { return JSON.parse(candidate); } catch {}
+
+  // Attempt 2: strip trailing commas and smart quotes
   try {
-    return JSON.parse(stripped);
-  } catch {
-    const start = stripped.indexOf("{");
-    const end = stripped.lastIndexOf("}");
-    if (start >= 0 && end > start) {
-      return JSON.parse(stripped.slice(start, end + 1));
-    }
-    throw new Error("AI không trả về JSON hợp lệ.");
+    const cleaned = candidate
+      .replace(/,\s*([}\]])/g, "$1")
+      .replace(/[\u201C\u201D]/g, "'");
+    return JSON.parse(cleaned);
+  } catch {}
+
+  // Attempt 3: regex salvage when LLM puts unescaped ASCII quotes inside strings
+  const scoreM = candidate.match(/"score"\s*:\s*(\d+)/);
+  const sumM = candidate.match(/"summary"\s*:\s*"([\s\S]*?)"\s*,\s*"(?:fixes|improved|criteria)"/);
+  const impM = candidate.match(/"improved"\s*:\s*"([\s\S]*?)"\s*\}/);
+  if (scoreM || sumM || impM) {
+    return {
+      score: scoreM ? Number(scoreM[1]) : 0,
+      criteria: [],
+      summary: sumM ? sumM[1].replace(/\n/g, " ").trim() : "AI đã chấm bài (phản hồi rút gọn).",
+      fixes: [],
+      improved: impM ? impM[1].replace(/\n/g, " ").trim() : ""
+    };
   }
+  throw new Error("AI không trả về JSON hợp lệ.");
 }
 
 function normalizeFeedback(parsed, maxScore) {
@@ -203,7 +222,7 @@ export async function onRequestPost(context) {
           provider: firstErr ? `${fb.provider} (fallback: ${String(firstErr.message || "err").slice(0, 60)})` : fb.provider
         };
       } catch (e2) {
-        throw firstErr ? new Error(`Cả Gemini và Workers AI đều lỗi: ${e2?.message || "unknown"}`) : e2;
+        throw firstErr ? new Error(`Gemini: ${firstErr?.message || "err"} | Workers AI: ${e2?.message || "err"}`) : e2;
       }
     }
 
