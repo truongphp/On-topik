@@ -1170,9 +1170,11 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: safe center;
     text-align: center;
     gap: 12px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
   }
   .srs-back {
     transform: rotateY(180deg);
@@ -1414,6 +1416,51 @@
     padding: 2px 8px;
     border-radius: 999px;
   }
+  .pack-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .pack-btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    font-size: 11.5px;
+    font-weight: 800;
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .pack-btn.primary {
+    border-color: var(--blue);
+    background: rgba(28,176,246,0.16);
+    color: #fff;
+  }
+  .pack-btn.danger {
+    border-color: rgba(255,75,75,0.45);
+    color: var(--red);
+    background: transparent;
+  }
+  .pack-btn:disabled { opacity: 0.55; cursor: wait; }
+  .vocab-drawer summary {
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 900;
+    padding: 10px 12px;
+    background: var(--bg);
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    color: var(--teal);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+  }
+  .vocab-drawer summary::-webkit-details-marker { display: none; }
+  .vocab-drawer[open] summary { margin-bottom: 8px; border-color: var(--teal); }
   .group-row {
     background: var(--bg);
     border: 2px solid var(--border);
@@ -1773,6 +1820,302 @@
   .char-meter.warn { color: var(--orange); }
   img[src=""], img:not([src]) { visibility: hidden; }
 
+  /* =========================================================================
+     v5: TOPIC/CHUNK FILTERING, PACK PICKER & MOCK TOPIK SCORECARD
+     ========================================================================= */
+  .chunk-panel {
+    width: 100%;
+    text-align: left;
+    background: var(--card);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .chunk-label {
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.4px;
+    color: var(--muted);
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .topic-chips {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .topic-chips::-webkit-scrollbar { display: none; }
+  .topic-chip {
+    flex: 0 0 auto;
+    border: 1.5px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    border-radius: 99px;
+    padding: 6px 11px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+    font-family: inherit;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .topic-chip.active {
+    background: rgba(28,176,246,0.18);
+    border-color: var(--blue);
+    color: #fff;
+  }
+  .topic-chip small {
+    color: var(--muted);
+    font-weight: 700;
+    margin-left: 3px;
+  }
+  .topic-chip.active small { color: #b7e8ff; }
+  .batch-pills {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .batch-pill {
+    flex: 1;
+    min-width: 58px;
+    border: 1.5px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    border-radius: 10px;
+    padding: 6px 8px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    text-align: center;
+    font-family: inherit;
+  }
+  .batch-pill.active {
+    background: rgba(88,204,2,0.18);
+    border-color: var(--green);
+    color: #fff;
+  }
+  .chunk-progress-bar {
+    height: 7px;
+    border-radius: 99px;
+    background: var(--bg);
+    overflow: hidden;
+  }
+  .chunk-progress-bar > span {
+    display: block;
+    height: 100%;
+    background: var(--green);
+    border-radius: 99px;
+    transition: width 0.25s;
+  }
+  .pack-pick-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .pack-pick-btn {
+    width: 100%;
+    text-align: left;
+    border: 1.5px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    border-radius: 12px;
+    padding: 10px 12px;
+    cursor: pointer;
+    font-family: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pack-pick-btn:active { transform: scale(0.99); }
+  .pack-pick-btn strong {
+    display: block;
+    font-size: 13.5px;
+    color: #fff;
+    margin-bottom: 2px;
+  }
+  .pack-pick-btn span {
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .pack-pick-count {
+    flex-shrink: 0;
+    font-size: 11.5px;
+    font-weight: 900;
+    color: var(--blue);
+    background: rgba(28,176,246,0.14);
+    border: 1px solid rgba(28,176,246,0.35);
+    padding: 4px 8px;
+    border-radius: 99px;
+    white-space: nowrap;
+  }
+
+  /* Light-paper Mock TOPIK Score Report Card */
+  .scorecard {
+    background: #fdfcf8;
+    color: #17212b;
+    border: 1.5px solid #cbd3dc;
+    border-top: 5px solid #1b365d;
+    border-radius: 12px;
+    padding: 12px 12px 11px;
+    margin: 8px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.22);
+    font-variant-numeric: tabular-nums;
+    text-align: left;
+  }
+  .scorecard.sc-compact {
+    padding: 10px 10px 9px;
+    margin: 6px 0 8px;
+  }
+  .sc-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    border-bottom: 1.5px solid #1b365d;
+    padding-bottom: 7px;
+    margin-bottom: 8px;
+  }
+  .sc-title-kr {
+    font-size: 13px;
+    font-weight: 900;
+    color: #1b365d;
+    letter-spacing: 0.3px;
+    line-height: 1.25;
+  }
+  .sc-title-vi {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: #4b5a69;
+    margin-top: 1px;
+  }
+  .sc-badge {
+    flex-shrink: 0;
+    font-size: 9.5px;
+    font-weight: 900;
+    color: #b42318;
+    border: 1.5px solid #b42318;
+    background: rgba(180,35,24,0.06);
+    padding: 2px 6px;
+    border-radius: 4px;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .sc-meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px 10px;
+    font-size: 11px;
+    color: #2f3e4d;
+    margin-bottom: 8px;
+  }
+  .sc-meta b { color: #17212b; font-weight: 800; }
+  .sc-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border: 1px solid #8c98a4;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .sc-grid.cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .sc-cell {
+    text-align: center;
+    padding: 6px 4px;
+    border-right: 1px solid #cfd6de;
+  }
+  .sc-cell:last-child { border-right: none; }
+  .sc-cell.total { background: #eef3f8; }
+  .sc-cell small {
+    display: block;
+    font-size: 9.5px;
+    font-weight: 800;
+    color: #4b5a69;
+    margin-bottom: 2px;
+    line-height: 1.2;
+  }
+  .sc-cell strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 900;
+    color: #1b365d;
+  }
+  .sc-cell .sc-denom {
+    font-size: 9.5px;
+    color: #6b7885;
+    font-weight: 700;
+  }
+  .sc-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px dashed #c2cbd5;
+    font-size: 11px;
+    color: #2f3e4d;
+  }
+  .sc-grade {
+    font-weight: 900;
+    color: #1b365d;
+    font-size: 12px;
+  }
+  .sc-grade.pass { color: #166534; }
+  .sc-grade.warn { color: #9a3412; }
+  .sc-save-btn {
+    border: 1.5px solid #1b365d;
+    background: #1b365d;
+    color: #fff;
+    border-radius: 7px;
+    padding: 4px 9px;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+  }
+  .sc-save-btn:active { opacity: 0.85; }
+  .sc-preview-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(8,14,18,0.88);
+    z-index: 115;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+  }
+  .sc-preview-modal.open { display: flex; }
+  .sc-preview-box {
+    width: 100%;
+    max-width: 440px;
+    background: var(--card);
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    padding: 14px;
+    text-align: center;
+  }
+  .sc-preview-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #cbd3dc;
+    margin-bottom: 10px;
+  }
 </style>
 </head>
 <body>
@@ -3906,48 +4249,190 @@
   let srsQueue = [];
   let srsIndex = 0;
   let srsFlipped = false;
+  const CHUNK_SIZE = 200;
+  let srsSelectedChunkKey = "all";
+  let srsSessionMode = "due"; // "due" | "new" | "all"
+  let srsBatchSize = 200;
+  let qzSelectedChunkKey = "all";
+  let qzBatchSize = 20;
+
+  function isCardMastered(cardId) {
+    const rec = state.srs && state.srs[cardId];
+    return !!(rec && rec.interval >= 6);
+  }
+
+  function isCardUnseen(cardId) {
+    return !(state.srs && state.srs[cardId]);
+  }
+
+  function isCardDue(cardId, now) {
+    const rec = state.srs && state.srs[cardId];
+    return !rec || rec.due <= now;
+  }
+
+  function getFilteredBaseCards(onlyUnlocked) {
+    const pool = getAllFlashcards();
+    return onlyUnlocked ? pool.filter((c) => c._lazy || isTierUnlocked(c.tier || 1)) : pool;
+  }
+
+  // Dynamically builds topic groups and auto-splits topics > 200 cards into "Chủ đề 1", "Chủ đề 2"...
+  function buildTopicChunks(onlyUnlocked) {
+    const base = getFilteredBaseCards(onlyUnlocked);
+    const byTopic = new Map();
+    for (const c of base) {
+      const t = String(c.topic || "Chung").trim() || "Chung";
+      if (!byTopic.has(t)) byTopic.set(t, []);
+      byTopic.get(t).push(c);
+    }
+
+    const chunks = [];
+    const allMastered = base.filter((c) => isCardMastered(c.id)).length;
+    chunks.push({
+      key: "all",
+      label: "Tất cả",
+      topic: "Tất cả",
+      rangeText: `1–${base.length}`,
+      cards: base,
+      total: base.length,
+      mastered: allMastered
+    });
+
+    for (const [topic, cards] of byTopic.entries()) {
+      if (cards.length <= CHUNK_SIZE) {
+        chunks.push({
+          key: `t:${topic}:0`,
+          label: topic,
+          topic,
+          rangeText: `1–${cards.length}`,
+          cards,
+          total: cards.length,
+          mastered: cards.filter((c) => isCardMastered(c.id)).length
+        });
+      } else {
+        const parts = Math.ceil(cards.length / CHUNK_SIZE);
+        for (let p = 0; p < parts; p++) {
+          const slice = cards.slice(p * CHUNK_SIZE, (p + 1) * CHUNK_SIZE);
+          const startNo = p * CHUNK_SIZE + 1;
+          const endNo = p * CHUNK_SIZE + slice.length;
+          chunks.push({
+            key: `t:${topic}:${p}`,
+            label: `${topic} ${p + 1}`,
+            topic,
+            rangeText: `${startNo}–${endNo}`,
+            cards: slice,
+            total: slice.length,
+            mastered: slice.filter((c) => isCardMastered(c.id)).length
+          });
+        }
+      }
+    }
+    return chunks;
+  }
+
+  function resolveChunk(chunks, key) {
+    return chunks.find((ch) => ch.key === key) || chunks[0];
+  }
 
   function openSrsIntro() {
     ensureAudio();
-    const st = getSrsStats();
+    const now = Date.now();
+    const chunks = buildTopicChunks(srsOnlyUnlocked);
+    const active = resolveChunk(chunks, srsSelectedChunkKey);
+    srsSelectedChunkKey = active.key;
+
+    const dueCnt = active.cards.filter((c) => isCardDue(c.id, now)).length;
+    const newCnt = active.cards.filter((c) => isCardUnseen(c.id)).length;
+    const learningCnt = active.cards.filter((c) => !isCardUnseen(c.id) && !isCardMastered(c.id)).length;
+    const masteredCnt = active.mastered;
+    const pct = active.total > 0 ? Math.round((masteredCnt / active.total) * 100) : 0;
+
+    let modePool = active.cards;
+    if (srsSessionMode === "due") modePool = active.cards.filter((c) => isCardDue(c.id, now));
+    else if (srsSessionMode === "new") modePool = active.cards.filter((c) => isCardUnseen(c.id));
+    if (!modePool.length) modePool = active.cards;
+    const startCount = Math.min(modePool.length, srsBatchSize);
+
     srsProgress.style.width = "0%";
-    srsCounter.textContent = `${st.due} cần ôn`;
+    srsCounter.textContent = `${dueCnt} cần ôn`;
     srsContent.innerHTML = `
-      <div class="srs-intro">
-        <img src="${getMascotImg("think")}" alt="Linh vật">
-        <h2 style="margin:0; font-size:24px; font-weight:900;">Kế hoạch lặp lại quãng thời gian</h2>
-        <p style="margin:0; font-size:13.5px; color:var(--muted); max-width:320px; line-height:1.5;">
-          Vuốt <strong>trái</strong> = Xem lại · Vuốt <strong>phải</strong> = Ổn.<br>
-          Chạm vào thẻ để lật mặt và bấm 🔊 nghe giọng <code>ko-KR</code>.
-        </p>
+      <div class="srs-intro" style="gap:10px;padding-top:6px;padding-bottom:20px;justify-content:flex-start;overflow-y:auto;-webkit-overflow-scrolling:touch;min-height:0;">
+        <img src="${getMascotImg("think")}" alt="Linh vật" style="width:74px;height:74px;">
+        <h2 style="margin:0; font-size:21px; font-weight:900;">Flashcard theo chủ đề (200/lượt)</h2>
         <div class="srs-stats-row">
-          <div class="srs-stat-box"><small>CẦN ÔN</small><strong style="color:var(--orange)">${st.due}</strong></div>
-          <div class="srs-stat-box"><small>ĐANG HỌC</small><strong style="color:var(--blue)">${st.learning}</strong></div>
-          <div class="srs-stat-box"><small>ĐÃ THUỘC</small><strong style="color:var(--green)">${st.mastered}</strong></div>
+          <div class="srs-stat-box"><small>CẦN ÔN</small><strong style="color:var(--orange)">${dueCnt}</strong></div>
+          <div class="srs-stat-box"><small>ĐANG HỌC</small><strong style="color:var(--blue)">${learningCnt}</strong></div>
+          <div class="srs-stat-box"><small>ĐÃ THUỘC</small><strong style="color:var(--green)">${masteredCnt}</strong></div>
         </div>
-        <label class="srs-filter-row">
+        <div class="chunk-panel">
+          <div class="chunk-label">
+            <span>Chủ đề &amp; Lượt</span>
+            <span>${active.label} (${active.rangeText}) • ${masteredCnt}/${active.total} (${pct}%)</span>
+          </div>
+          <div class="chunk-progress-bar"><span style="width:${pct}%"></span></div>
+          <div class="topic-chips" id="srs-topic-chips">
+            ${chunks.map((ch) => `<button type="button" class="topic-chip ${ch.key === active.key ? "active" : ""}" data-chunk="${escapeHtml(ch.key)}">${escapeHtml(ch.label)}<small>${ch.mastered}/${ch.total}</small></button>`).join("")}
+          </div>
+          <div class="chunk-label" style="margin-top:2px;"><span>Chế độ lọc</span><span></span></div>
+          <div class="batch-pills" id="srs-mode-pills">
+            <button type="button" class="batch-pill ${srsSessionMode === "due" ? "active" : ""}" data-mode="due">Đến hạn (${dueCnt})</button>
+            <button type="button" class="batch-pill ${srsSessionMode === "new" ? "active" : ""}" data-mode="new">Từ mới (${newCnt})</button>
+            <button type="button" class="batch-pill ${srsSessionMode === "all" ? "active" : ""}" data-mode="all">Cả nhóm (${active.total})</button>
+          </div>
+          <div class="chunk-label" style="margin-top:2px;"><span>Số thẻ mỗi lượt</span><span></span></div>
+          <div class="batch-pills" id="srs-batch-pills">
+            ${[20, 50, 100, 200].map((n) => `<button type="button" class="batch-pill ${srsBatchSize === n ? "active" : ""}" data-batch="${n}">${n === 200 ? "200 (trọn)" : n + " thẻ"}</button>`).join("")}
+          </div>
+        </div>
+        <label class="srs-filter-row" style="margin:0;">
           <input type="checkbox" id="srs-only-unlocked" ${srsOnlyUnlocked ? "checked" : ""}>
           <span>Chỉ ôn thẻ thuộc tầng đã mở</span>
         </label>
-        <button class="btn btn-primary btn-full" id="btn-srs-start" type="button" style="margin-top:4px;">
-          ${st.due > 0 ? `BẮT ĐẦU (${Math.min(st.due, 15)} THẺ)` : "ÔN LẠI TOÀN BỘ"}
+        <button class="btn btn-primary btn-full" id="btn-srs-start" type="button" ${active.total === 0 ? "disabled" : ""}>
+          ${active.total === 0 ? "CHƯA CÓ THẺ TRONG TẦNG NÀY" : `BẮT ĐẦU (${startCount} THẺ)`}
         </button>
       </div>
     `;
     srsOverlay.classList.add("open");
+
+    srsContent.querySelectorAll("#srs-topic-chips [data-chunk]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        srsSelectedChunkKey = btn.dataset.chunk;
+        openSrsIntro();
+      });
+    });
+    srsContent.querySelectorAll("#srs-mode-pills [data-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        srsSessionMode = btn.dataset.mode;
+        openSrsIntro();
+      });
+    });
+    srsContent.querySelectorAll("#srs-batch-pills [data-batch]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        srsBatchSize = Number(btn.dataset.batch) || 200;
+        openSrsIntro();
+      });
+    });
     const filterCb = document.getElementById("srs-only-unlocked");
     if (filterCb) {
-      filterCb.addEventListener("change", () => { srsOnlyUnlocked = filterCb.checked; });
+      filterCb.addEventListener("change", () => {
+        srsOnlyUnlocked = filterCb.checked;
+        srsSelectedChunkKey = "all";
+        openSrsIntro();
+      });
     }
-    document.getElementById("btn-srs-start").addEventListener("click", startSrsSession);
+    const startBtn = document.getElementById("btn-srs-start");
+    if (startBtn) startBtn.addEventListener("click", startSrsSession);
   }
 
   function startSrsSession() {
     const now = Date.now();
-    const basePool = getAllFlashcards();
-    const all = srsOnlyUnlocked ? basePool.filter((c) => isTierUnlocked(c.tier || 1)) : basePool;
-    const dueCards = all.filter((c) => !state.srs[c.id] || state.srs[c.id].due <= now);
-    srsQueue = (dueCards.length ? dueCards : all).slice(0, 15);
+    const chunks = buildTopicChunks(srsOnlyUnlocked);
+    const active = resolveChunk(chunks, srsSelectedChunkKey);
+    let pool = active.cards;
+    if (srsSessionMode === "due") pool = active.cards.filter((c) => isCardDue(c.id, now));
+    else if (srsSessionMode === "new") pool = active.cards.filter((c) => isCardUnseen(c.id));
+    if (!pool.length) pool = active.cards;
+    srsQueue = pool.slice(0, srsBatchSize);
     srsIndex = 0;
     srsFlipped = false;
     renderSrsCard();
@@ -3968,7 +4453,7 @@
       interval = 0;
       ease = Math.max(1.3, ease - 0.2);
       state.srs[card.id] = { interval, ease, reps, due: Date.now() + 10 * 60 * 1000 };
-      srsQueue.push(card); // repeat inside same session
+      srsQueue.push(card);
       tone(220, 0.14, "sawtooth", 0, 0.05);
     } else if (rating === "hard") {
       reps += 1;
@@ -4003,11 +4488,13 @@
         <div class="srs-intro">
           <img src="${getMascotImg("celebrate")}" class="anim-combo" alt="Hoàn thành">
           <h2 style="margin:0; font-size:24px; font-weight:900; color:var(--yellow);">XONG PHIÊN FLASHCARD!</h2>
-          <p style="margin:0; font-size:14px; color:#CFE4EE;">Lịch lặp lại đã được lưu vào máy. Mai quay lại đúng hẹn nhé!</p>
+          <p style="margin:0; font-size:14px; color:#CFE4EE;">Lịch lặp lại đã được lưu. Chọn chủ đề khác hoặc nghỉ tay thôi.</p>
+          <button class="btn btn-primary btn-full" id="btn-srs-more" type="button">CHỌN CHỦ ĐỀ / LƯỢT KHÁC</button>
           <button class="btn btn-blue btn-full" id="btn-srs-done" type="button">VỀ LUYỆN TẬP</button>
         </div>
       `;
       confetti(40);
+      document.getElementById("btn-srs-more").addEventListener("click", openSrsIntro);
       document.getElementById("btn-srs-done").addEventListener("click", closeSrs);
       return;
     }
@@ -4016,6 +4503,7 @@
     const pct = Math.min(100, Math.round((srsIndex / Math.max(1, srsQueue.length)) * 100));
     srsProgress.style.width = pct + "%";
     srsCounter.textContent = `${srsIndex + 1} / ${srsQueue.length}`;
+    const tagTxt = `TẦNG ${card.tier || 1}${card.topic ? " • " + card.topic.toUpperCase() : ""}`;
 
     srsContent.innerHTML = `
       <div class="srs-stage">
@@ -4023,7 +4511,7 @@
         <div class="srs-stamp right" id="srs-stamp-right">ỔN</div>
         <div class="srs-card" id="srs-card">
           <div class="srs-face srs-front">
-            <span class="srs-tag">TẦNG ${card.tier} • TOPIK ${card.tier + 2}</span>
+            <span class="srs-tag">${escapeHtml(tagTxt)}</span>
             <div class="srs-word">${escapeHtml(card.kr)}</div>
             <button class="audio-btn" id="srs-audio-btn" type="button">🔊 Nghe phát âm</button>
             <span class="srs-hint-tap">Chạm để lật · Vuốt trái/phải</span>
@@ -4031,7 +4519,7 @@
           <div class="srs-face srs-back">
             <span class="srs-tag">NGHĨA &amp; MẸO</span>
             <div class="srs-meaning">${escapeHtml(card.vi)}</div>
-            <div class="srs-note">${escapeHtml(card.note)}</div>
+            <div class="srs-note">${escapeHtml(card.note || "")}</div>
             <span class="srs-hint-tap">Chọn mức nhớ bên dưới hoặc vuốt</span>
           </div>
         </div>
@@ -4053,7 +4541,6 @@
       btn.addEventListener("click", () => rateSrsCard(btn.dataset.rate));
     });
 
-    // Pointer-event swipe (>65px threshold so tap-to-flip never misfires)
     const cardEl = document.getElementById("srs-card");
     const stampL = document.getElementById("srs-stamp-left");
     const stampR = document.getElementById("srs-stamp-right");
@@ -4116,13 +4603,14 @@
   document.getElementById("btn-quit-srs").addEventListener("click", closeSrs);
 
   // =========================================================================
-  // 10. QUIZLET QUICK LEARN (VI -> 4 KR OPTIONS, AUTO-ADVANCE ~550ms)
+  // 10. QUIZLET QUICK LEARN (TOPIC/CHUNK 200 FILTER + VI -> 4 KR OPTIONS)
   // =========================================================================
   const qzOverlay = document.getElementById("qz-overlay");
   const qzContent = document.getElementById("qz-content");
   const qzProgress = document.getElementById("qz-progress");
   const qzCounter = document.getElementById("qz-counter");
   let qzQueue = [];
+  let qzPoolCache = [];
   let qzIndex = 0;
   let qzCorrect = 0;
   let qzTimer = null;
@@ -4134,11 +4622,66 @@
     }
   }
 
+  function openQzIntro() {
+    ensureAudio();
+    clearQzTimer();
+    const chunks = buildTopicChunks(false);
+    const active = resolveChunk(chunks, qzSelectedChunkKey);
+    qzSelectedChunkKey = active.key;
+    const pct = active.total > 0 ? Math.round((active.mastered / active.total) * 100) : 0;
+    const runCount = Math.min(active.total, qzBatchSize);
+
+    qzProgress.style.width = "0%";
+    qzCounter.textContent = `${active.total} từ`;
+    qzContent.innerHTML = `
+      <div class="srs-intro" style="gap:10px;padding-top:6px;padding-bottom:20px;justify-content:flex-start;overflow-y:auto;-webkit-overflow-scrolling:touch;min-height:0;">
+        <h2 style="margin:0; font-size:21px; font-weight:900;">Học nhanh Quizlet (4 đáp án)</h2>
+        <p style="margin:0; font-size:13px; color:var(--muted);">Chọn chủ đề hoặc lượt 200 từ để phản xạ nghĩa tiếng Việt → tiếng Hàn.</p>
+        <div class="chunk-panel">
+          <div class="chunk-label">
+            <span>Chủ đề &amp; Lượt</span>
+            <span>${active.label} (${active.rangeText}) • ${active.mastered}/${active.total} (${pct}%)</span>
+          </div>
+          <div class="chunk-progress-bar"><span style="width:${pct}%"></span></div>
+          <div class="topic-chips" id="qz-topic-chips">
+            ${chunks.map((ch) => `<button type="button" class="topic-chip ${ch.key === active.key ? "active" : ""}" data-chunk="${escapeHtml(ch.key)}">${escapeHtml(ch.label)}<small>${ch.total}</small></button>`).join("")}
+          </div>
+          <div class="chunk-label" style="margin-top:2px;"><span>Số câu mỗi vòng</span><span></span></div>
+          <div class="batch-pills" id="qz-batch-pills">
+            ${[10, 20, 50, 200].map((n) => `<button type="button" class="batch-pill ${qzBatchSize === n ? "active" : ""}" data-batch="${n}">${n === 200 ? "200 (trọn)" : n + " câu"}</button>`).join("")}
+          </div>
+        </div>
+        <button class="btn btn-primary btn-full" id="btn-qz-start" type="button" ${active.total === 0 ? "disabled" : ""}>
+          BẮT ĐẦU (${runCount} CÂU)
+        </button>
+      </div>
+    `;
+    qzOverlay.classList.add("open");
+
+    qzContent.querySelectorAll("#qz-topic-chips [data-chunk]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        qzSelectedChunkKey = btn.dataset.chunk;
+        openQzIntro();
+      });
+    });
+    qzContent.querySelectorAll("#qz-batch-pills [data-batch]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        qzBatchSize = Number(btn.dataset.batch) || 20;
+        openQzIntro();
+      });
+    });
+    const startBtn = document.getElementById("btn-qz-start");
+    if (startBtn) startBtn.addEventListener("click", startQuizletLearn);
+  }
+
   function startQuizletLearn() {
     ensureAudio();
     clearQzTimer();
-    const all = getAllFlashcards();
-    qzQueue = [...all].sort(() => Math.random() - 0.5).slice(0, 10);
+    const chunks = buildTopicChunks(false);
+    const active = resolveChunk(chunks, qzSelectedChunkKey);
+    const _qzShort = active.cards.filter((c) => String(c.vi || "").length <= 160);
+    qzPoolCache = _qzShort.length >= 4 ? _qzShort : getAllFlashcards().filter((c) => String(c.vi || "").length <= 160);
+    qzQueue = [...active.cards].sort(() => Math.random() - 0.5).slice(0, qzBatchSize);
     qzIndex = 0;
     qzCorrect = 0;
     qzOverlay.classList.add("open");
@@ -4157,18 +4700,20 @@
           <h2 style="margin:0; font-size:24px; font-weight:900; color:var(--yellow);">ĐÚNG ${qzCorrect}/${qzQueue.length} (${acc}%)</h2>
           <p style="margin:0; font-size:14px; color:#CFE4EE;">${acc >= 80 ? "Phản xạ nhanh phết đấy!" : "Chưa mượt lắm đâu, chạy lại 1 vòng nữa cho thấm."}</p>
           <button class="btn btn-primary btn-full" id="btn-qz-again" type="button">CHẠY VÒNG MỚI</button>
+          <button class="btn btn-blue btn-full" id="btn-qz-topic" type="button">ĐỔI CHỦ ĐỀ</button>
           <button class="btn btn-full" id="btn-qz-close" type="button">VỀ LUYỆN TẬP</button>
         </div>
       `;
       if (acc >= 80) confetti(36);
       document.getElementById("btn-qz-again").addEventListener("click", startQuizletLearn);
+      document.getElementById("btn-qz-topic").addEventListener("click", openQzIntro);
       document.getElementById("btn-qz-close").addEventListener("click", closeQz);
       return;
     }
 
     const item = qzQueue[qzIndex];
-    const all = getAllFlashcards();
-    const distractors = [...all.filter((c) => c.id !== item.id)]
+    const sourcePool = qzPoolCache.length >= 4 ? qzPoolCache : getAllFlashcards().filter((c) => String(c.vi || "").length <= 160);
+    const distractors = [...sourcePool.filter((c) => c.id !== item.id)]
       .sort(() => Math.random() - 0.5)
       .slice(0, 3);
     const options = [item, ...distractors].sort(() => Math.random() - 0.5);
@@ -4178,12 +4723,12 @@
 
     qzContent.innerHTML = `
       <div class="qz-prompt-card">
-        <small>CHỌN TIẾNG HÀN ĐÚNG • TẦNG ${item.tier}</small>
+        <small>CHỌN TIẾNG HÀN ĐÚNG • ${escapeHtml(item.topic || "TẦNG " + (item.tier || 1))}</small>
         <div class="qz-prompt-vi">${escapeHtml(item.vi)}</div>
-        <div class="qz-prompt-note">${escapeHtml(item.note)}</div>
+        <div class="qz-prompt-note">${escapeHtml(item.note || "")}</div>
       </div>
       <div class="qz-opts">
-        ${options.map((opt) => `<button class="qz-opt" data-oid="${opt.id}" type="button">${escapeHtml(opt.kr)}</button>`).join("")}
+        ${options.map((opt) => `<button class="qz-opt" data-oid="${escapeHtml(opt.id)}" type="button">${escapeHtml(opt.kr)}</button>`).join("")}
       </div>
     `;
 
@@ -4200,8 +4745,9 @@
           sfxOk(2);
         } else {
           btn.classList.add("bad");
-          const rightBtn = qzContent.querySelector(`[data-oid="${item.id}"]`);
-          if (rightBtn) rightBtn.classList.add("ok");
+          qzContent.querySelectorAll(".qz-opt").forEach((b) => {
+            if (b.dataset.oid === item.id) b.classList.add("ok");
+          });
           sfxBad();
         }
         qzContent.querySelectorAll(".qz-opt").forEach((b) => { b.disabled = true; });
@@ -4219,7 +4765,7 @@
     renderAll();
   }
 
-  document.getElementById("btn-open-quizlet").addEventListener("click", startQuizletLearn);
+  document.getElementById("btn-open-quizlet").addEventListener("click", openQzIntro);
   document.getElementById("btn-quit-qz").addEventListener("click", closeQz);
 
 
@@ -4265,6 +4811,15 @@
     } catch {}
   }
 
+  async function idbDeletePack(id) {
+    const db = await openPackDb();
+    if (!db) return;
+    try {
+      const tx = db.transaction("packs", "readwrite");
+      tx.objectStore("packs").delete(id);
+    } catch {}
+  }
+
   function validatePackData(data) {
     if (!data || typeof data !== "object") return { ok: false, error: "File JSON không phải object." };
     const qs = Array.isArray(data.questions) ? data.questions : [];
@@ -4286,6 +4841,87 @@
     return { ok: true, questions: qs, flashcards: fcs };
   }
 
+  function appendPackItemsDedup(packMeta, check) {
+    const pId = packMeta.id;
+    // Remove previous items from same pack to prevent duplicates on re-load
+    extraQuestions = extraQuestions.filter((q) => q._packId !== pId);
+    extraFlashcards = extraFlashcards.filter((c) => c._packId !== pId);
+    extraQuestions.push(...check.questions.map((q) => ({ ...q, _packId: pId, _packTitle: packMeta.title, _packTier: packMeta.tier || 1, _packTrack: packMeta.track || '' })));
+    extraFlashcards.push(...check.flashcards.map((c) => ({ ...c, _packId: pId, _packTitle: packMeta.title, _lazy: Boolean(packMeta.lazy), topic: c.topic || "Chung" })));
+  }
+
+  function updateBankBadge() {
+    const badge = document.getElementById("sync-badge-bank");
+    if (!badge) return;
+    const eagerList = packManifest.filter((p) => !p.lazy);
+    const lazyList = packManifest.filter((p) => p.lazy);
+    const eagerOk = eagerList.filter((p) => packStatuses[p.id]?.ok).length;
+    const lazyCached = lazyList.filter((p) => packStatuses[p.id]?.cached).length;
+    badge.className = "sync-pill online";
+    badge.textContent = `Gói chính ${eagerOk}/${eagerList.length} • Kho từ vựng offline ${lazyCached}/${lazyList.length} (+${extraQuestions.length} câu, +${extraFlashcards.length} thẻ)`;
+  }
+
+  async function downloadLazyPack(packId) {
+    const p = packManifest.find((x) => x.id === packId);
+    if (!p) return;
+    if (packStatuses[packId]?.loading) return;
+    packStatuses[packId] = { ...(packStatuses[packId] || {}), loading: true, error: "" };
+    renderPackList();
+    try {
+      const pr = await fetch("./" + p.file, { cache: "no-store" });
+      if (!pr.ok) throw new Error("HTTP " + pr.status);
+      const data = await pr.json();
+      const check = validatePackData(data);
+      if (!check.ok) {
+        packStatuses[packId] = { ok: false, lazy: true, cached: false, loading: false, title: p.title, tier: p.tier || 1, error: check.error, fcIds: [], sizeKb: p.sizeKb || 0, qCount: 0, fcCount: p.count || 0 };
+        renderPackList();
+        showToast("Lỗi gói: " + check.error);
+        return;
+      }
+      await idbSetPack(p.id, data);
+      appendPackItemsDedup(p, check);
+      packStatuses[packId] = {
+        ok: true, lazy: true, cached: true, loading: false,
+        title: p.title, tier: p.tier || 1,
+        qCount: check.questions.length, fcCount: check.flashcards.length,
+        fcIds: check.flashcards.map((c) => c.id),
+        sizeKb: p.sizeKb || 0, error: ""
+      };
+      updateBankBadge();
+      renderPackList();
+      renderAll();
+      showToast(`Đã tải & lưu offline: ${p.title}`);
+    } catch (err) {
+      packStatuses[packId] = {
+        ok: true, lazy: true, cached: false, loading: false,
+        title: p.title, tier: p.tier || 1,
+        qCount: 0, fcCount: p.count || 0, fcIds: [],
+        sizeKb: p.sizeKb || 0,
+        error: "Tải thất bại (" + (err?.message || "mất mạng") + ")"
+      };
+      renderPackList();
+      showToast("Chưa tải được gói — kiểm tra mạng nhé.");
+    }
+  }
+
+  async function removeLazyPack(packId) {
+    const p = packManifest.find((x) => x.id === packId);
+    if (!p) return;
+    await idbDeletePack(packId);
+    extraQuestions = extraQuestions.filter((q) => q._packId !== packId);
+    extraFlashcards = extraFlashcards.filter((c) => c._packId !== packId);
+    packStatuses[packId] = {
+      ok: true, lazy: true, cached: false, loading: false,
+      title: p.title, tier: p.tier || 1,
+      qCount: 0, fcCount: p.count || 0, fcIds: [],
+      sizeKb: p.sizeKb || 0, error: ""
+    };
+    updateBankBadge();
+    renderPackList();
+    renderAll();
+    showToast(`Đã gỡ bản offline (giữ nguyên tiến độ SRS): ${p.title}`);
+  }
+
   async function loadPacksFromManifest() {
     const badge = document.getElementById("sync-badge-bank");
     if (location.protocol === "file:") {
@@ -4301,10 +4937,37 @@
       if (!resp.ok) throw new Error("HTTP " + resp.status);
       const manifest = await resp.json();
       packManifest = Array.isArray(manifest?.packs) ? manifest.packs : [];
-      const newQs = [];
-      const newFcs = [];
+      extraQuestions = [];
+      extraFlashcards = [];
 
       for (const p of packManifest) {
+        if (p.lazy) {
+          // Lazy pack: check IndexedDB only — DO NOT fetch over network on startup
+          const cachedData = await idbGetPack(p.id);
+          if (cachedData) {
+            const check = validatePackData(cachedData);
+            if (check.ok) {
+              appendPackItemsDedup(p, check);
+              packStatuses[p.id] = {
+                ok: true, lazy: true, cached: true, loading: false,
+                title: p.title, tier: p.tier || 1,
+                qCount: check.questions.length, fcCount: check.flashcards.length,
+                fcIds: check.flashcards.map((c) => c.id),
+                sizeKb: p.sizeKb || 0, error: ""
+              };
+              continue;
+            }
+          }
+          packStatuses[p.id] = {
+            ok: true, lazy: true, cached: false, loading: false,
+            title: p.title, tier: p.tier || 1,
+            qCount: 0, fcCount: p.count || 0, fcIds: [],
+            sizeKb: p.sizeKb || 0, error: ""
+          };
+          continue;
+        }
+
+        // Eager core/exam pack
         try {
           let data = null;
           try {
@@ -4318,32 +4981,23 @@
           }
           const check = validatePackData(data);
           if (!check.ok) {
-            packStatuses[p.id] = { ok: false, title: p.title, tier: p.tier || 1, error: check.error, fcIds: [] };
+            packStatuses[p.id] = { ok: false, lazy: false, cached: false, title: p.title, tier: p.tier || 1, error: check.error, fcIds: [] };
             continue;
           }
-          newQs.push(...check.questions);
-          newFcs.push(...check.flashcards);
+          appendPackItemsDedup(p, check);
           packStatuses[p.id] = {
-            ok: true,
-            title: p.title,
-            tier: p.tier || 1,
-            qCount: check.questions.length,
-            fcCount: check.flashcards.length,
+            ok: true, lazy: false, cached: true,
+            title: p.title, tier: p.tier || 1,
+            qCount: check.questions.length, fcCount: check.flashcards.length,
             fcIds: check.flashcards.map((c) => c.id),
             error: ""
           };
         } catch (err) {
-          packStatuses[p.id] = { ok: false, title: p.title, tier: p.tier || 1, error: "Không tải được gói (" + (err?.message || "lỗi") + ")", fcIds: [] };
+          packStatuses[p.id] = { ok: false, lazy: false, cached: false, title: p.title, tier: p.tier || 1, error: "Không tải được gói (" + (err?.message || "lỗi") + ")", fcIds: [] };
         }
       }
 
-      extraQuestions = newQs;
-      extraFlashcards = newFcs;
-      const okCount = Object.values(packStatuses).filter((s) => s.ok).length;
-      if (badge) {
-        badge.className = "sync-pill online";
-        badge.textContent = `Đã nạp ${okCount}/${packManifest.length} gói từ data/ (+${newQs.length} câu, +${newFcs.length} thẻ)`;
-      }
+      updateBankBadge();
     } catch (err) {
       if (badge) {
         badge.className = "sync-pill offline";
@@ -4354,6 +5008,52 @@
     renderAll();
   }
 
+  function renderPackCardHtml(p) {
+    const st = packStatuses[p.id] || { ok: false, error: "Đang chờ tải...", fcIds: [] };
+    if (p.lazy && !st.cached) {
+      const sz = st.sizeKb || p.sizeKb || 0;
+      const cnt = st.fcCount || p.count || 0;
+      return `
+        <div class="pack-item">
+          <div class="pack-item-head"><span>${escapeHtml(p.title)}</span><span style="color:var(--muted)">${sz ? sz + " KB" : "Tải sau"}</span></div>
+          <div class="pack-item-meta">${cnt} từ • Chưa tải về máy (tải 1 lần, lưu IndexedDB dùng offline)</div>
+          ${st.error ? `<span class="pack-err">⚠️ ${escapeHtml(st.error)}</span>` : ""}
+          <div class="pack-actions">
+            <button type="button" class="pack-btn primary" data-lazy-dl="${escapeHtml(p.id)}" ${st.loading ? "disabled" : ""}>${st.loading ? "Đang tải..." : "⬇️ Tải gói về máy"}</button>
+          </div>
+        </div>
+      `;
+    }
+    if (!st.ok) {
+      return `
+        <div class="pack-item">
+          <div class="pack-item-head"><span>${escapeHtml(p.title)}</span><span>Tầng ${p.tier || 1}</span></div>
+          <span class="pack-err">⚠️ Lỗi gói: ${escapeHtml(st.error)}</span>
+        </div>
+      `;
+    }
+    const total = st.fcIds.length;
+    let mastered = 0, learning = 0, unseen = 0;
+    for (const id of st.fcIds) {
+      const rec = state.srs[id];
+      if (!rec) unseen += 1;
+      else if (rec.interval >= 6) mastered += 1;
+      else learning += 1;
+    }
+    const mPct = total ? Math.round((mastered / total) * 100) : 0;
+    const lPct = total ? Math.round((learning / total) * 100) : 0;
+    const lowStock = total > 0 && !p.lazy && (unseen / total < 0.15 || unseen <= 3);
+    return `
+      <div class="pack-item">
+        <div class="pack-item-head"><span>${escapeHtml(p.title)}</span><span style="color:var(--teal)">${p.lazy ? "✓ Offline" : ("Tầng " + (p.tier || 1))}</span></div>
+        <div class="pack-item-meta">${st.qCount ? (st.qCount + " câu hỏi • ") : ""}${total} thẻ (Thuộc ${mastered} · Ôn ${learning} · Mới ${unseen})</div>
+        ${total > 0 ? `<div class="pbar-track"><div class="pbar-fill" style="width:${mPct}%"></div></div><div class="pack-bar"><div class="pack-bar-m" style="width:${mPct}%"></div><div class="pack-bar-l" style="width:${lPct}%"></div></div>` : ""}
+        ${lowStock ? `<span class="pack-warn">⚠️ Sắp hết thẻ mới — nạp thêm gói nhé!</span>` : ""}
+        ${p.lazy ? `<div class="pack-actions"><button type="button" class="pack-btn danger" data-lazy-rm="${escapeHtml(p.id)}">Xóa cache offline</button></div>` : ""}
+      </div>
+    `;
+  }
+
   function renderPackList() {
     const el = document.getElementById("pack-list");
     if (!el) return;
@@ -4361,37 +5061,28 @@
       el.innerHTML = `<p style="font-size:12.5px; color:var(--muted); margin:0 0 8px;">Chưa có gói ngoài nào được tải. App vẫn đang chạy mượt bộ câu hỏi &amp; flashcard lõi tích hợp sẵn.</p>`;
       return;
     }
-    el.innerHTML = packManifest.map((p) => {
-      const st = packStatuses[p.id] || { ok: false, error: "Đang chờ tải...", fcIds: [] };
-      if (!st.ok) {
-        return `
-          <div class="pack-item">
-            <div class="pack-item-head"><span>${escapeHtml(p.title)}</span><span>Tầng ${p.tier || 1}</span></div>
-            <span class="pack-err">⚠️ Lỗi gói: ${escapeHtml(st.error)}</span>
-          </div>
-        `;
-      }
-      const total = st.fcIds.length;
-      let mastered = 0, learning = 0, unseen = 0;
-      for (const id of st.fcIds) {
-        const rec = state.srs[id];
-        if (!rec) unseen += 1;
-        else if (rec.interval >= 6) mastered += 1;
-        else learning += 1;
-      }
-      const mPct = total ? Math.round((mastered / total) * 100) : 0;
-      const lPct = total ? Math.round((learning / total) * 100) : 0;
-      const lowStock = total > 0 && (unseen / total < 0.15 || unseen <= 3);
-      return `
-        <div class="pack-item">
-          <div class="pack-item-head"><span>${escapeHtml(p.title)}</span><span style="color:var(--teal)">Tầng ${p.tier || 1}</span></div>
-          <div class="pack-item-meta">${st.qCount} câu hỏi • ${total} thẻ (Thuộc ${mastered} · Ôn ${learning} · Mới ${unseen})</div>
-          <div class="pbar-track"><div class="pbar-fill" style="width:${mPct}%"></div></div>
-          ${total > 0 ? `<div class="pack-bar"><div class="pack-bar-m" style="width:${mPct}%"></div><div class="pack-bar-l" style="width:${lPct}%"></div></div>` : ""}
-          ${lowStock ? `<span class="pack-warn">⚠️ Sắp hết thẻ mới — nạp thêm gói nhé!</span>` : ""}
-        </div>
-      `;
-    }).join("");
+    const eager = packManifest.filter((p) => !p.lazy);
+    const lazy = packManifest.filter((p) => p.lazy);
+    const cachedCount = lazy.filter((p) => packStatuses[p.id]?.cached).length;
+    const totalWords = lazy.reduce((acc, p) => acc + (p.count || 0), 0);
+
+    let out = eager.map(renderPackCardHtml).join("");
+    if (lazy.length) {
+      const wasOpen = el.querySelector(".vocab-drawer")?.open ? " open" : "";
+      out += `
+        <details class="vocab-drawer"${wasOpen}>
+          <summary><span>📚 Kho từ vựng ${totalWords.toLocaleString("vi-VN")} từ (${lazy.length} gói tải theo nhu cầu)</span><span>${cachedCount}/${lazy.length}</span></summary>
+          ${lazy.map(renderPackCardHtml).join("")}
+        </details>`;
+    }
+    el.innerHTML = out;
+
+    el.querySelectorAll("[data-lazy-dl]").forEach((btn) => {
+      btn.addEventListener("click", () => downloadLazyPack(btn.dataset.lazyDl));
+    });
+    el.querySelectorAll("[data-lazy-rm]").forEach((btn) => {
+      btn.addEventListener("click", () => removeLazyPack(btn.dataset.lazyRm));
+    });
   }
 
   document.getElementById("btn-reload-packs").addEventListener("click", () => {
@@ -4861,10 +5552,11 @@
   });
 
   // =========================================================================
-  // v4: MOCK EXAM (TOPIK II & EPS-TOPIK)
+  // v5: MOCK EXAM (QUICK RANDOM + FULL PACK MODE) & MOCK TOPIK SCORECARD
   // =========================================================================
   let mockSession = null;
   let mockTimerHandle = null;
+  const scorecardRegistry = new Map();
 
   function stopMockTimer() {
     if (mockTimerHandle) { clearInterval(mockTimerHandle); mockTimerHandle = null; }
@@ -4877,24 +5569,277 @@
     return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
   }
 
-  function openMockPicker() {
-    stopMockTimer();
-    mockSession = null;
-    document.getElementById("mock-timer").style.display = "none";
-    document.getElementById("mock-title").textContent = "Thi thử TOPIK II / EPS";
-    const totalMcq = getAllMcqPool().length;
-    document.getElementById("mock-body").innerHTML = `
-      <div class="card">
-        <h3>Chọn đề thi thử</h3>
-        <p style="font-size:12.5px;color:var(--muted);margin:0 0 12px;">Nộp bài mới chấm 1 lần, tự lưu kết quả và tự chia sẻ lên tab <strong>Nhóm</strong> để bạn bè xem lại. Kho hiện có <strong>${totalMcq}</strong> câu trắc nghiệm.</p>
-        <div style="display:flex;flex-direction:column;gap:10px;">
-          <button type="button" class="btn btn-blue btn-full" id="btn-start-mock-topik">Thi thử TOPIK II (tối đa 25 câu · 25 phút)</button>
-          <button type="button" class="btn btn-primary btn-full" id="btn-start-mock-eps">Thi thử EPS-TOPIK (tối đa 20 câu · 20 phút)</button>
+  function computeTopikGrade(total300) {
+    if (total300 >= 230) return { label: "6급", cls: "pass" };
+    if (total300 >= 190) return { label: "5급", cls: "pass" };
+    if (total300 >= 150) return { label: "4급", cls: "pass" };
+    if (total300 >= 120) return { label: "3급", cls: "pass" };
+    return { label: "불합격", cls: "warn" };
+  }
+
+  function buildScorecardData(m) {
+    const track = m.examTrack === "EPS_TOPIK" ? "EPS_TOPIK" : "TOPIK_II";
+    const pct = typeof m.scorePct === "number"
+      ? m.scorePct
+      : (m.totalQ > 0 ? Math.round((m.correctQ / m.totalQ) * 100) : 0);
+    const dateStr = m.createdAt
+      ? new Date(m.createdAt).toLocaleDateString("vi-VN")
+      : new Date().toLocaleDateString("vi-VN");
+    const displayName = m.displayName || (auth && auth.displayName) || "Thí sinh";
+    const packLabel = m.packTitle || (track === "EPS_TOPIK" ? "EPS-TOPIK (Đọc mô phỏng)" : "TOPIK II (Đọc / Ngữ pháp)");
+    const durationStr = formatMmSs(m.durationSec || 0);
+    const readingScore = Math.max(0, Math.min(100, pct));
+
+    if (track === "EPS_TOPIK") {
+      return {
+        key: m.key || `${track}_${m.id || Date.now()}`,
+        track,
+        titleKr: "고용허가제 한국어능력시험",
+        titleVi: "EPS-TOPIK • Phiếu điểm mô phỏng",
+        displayName,
+        packLabel,
+        dateStr,
+        durationStr,
+        correctQ: m.correctQ || 0,
+        totalQ: m.totalQ || 0,
+        pct,
+        sections: [
+          { kr: "읽기 (Đọc)", val: String(readingScore), denom: "/100" },
+          { kr: "듣기 (Nghe)", val: "--", denom: "/100" },
+          { kr: "총점 (Tổng)", val: "--", denom: "/200", total: true }
+        ],
+        gradeText: pct >= 55 ? `Đạt phần Đọc (${pct}%)` : `Chưa đạt Đọc (${pct}%)`,
+        gradeCls: pct >= 55 ? "pass" : "warn"
+      };
+    }
+
+    const hasListening = typeof m.listeningScore === "number";
+    const hasWriting = typeof m.writingScore === "number";
+    const fullTotal = (hasListening && hasWriting) ? (m.listeningScore + m.writingScore + readingScore) : null;
+    const grade = fullTotal !== null
+      ? computeTopikGrade(fullTotal)
+      : computeTopikGrade(readingScore * 3);
+
+    return {
+      key: m.key || `${track}_${m.id || Date.now()}`,
+      track,
+      titleKr: "한국어능력시험 성적증명서",
+      titleVi: "TOPIK II • Phiếu điểm mô phỏng",
+      displayName,
+      packLabel,
+      dateStr,
+      durationStr,
+      correctQ: m.correctQ || 0,
+      totalQ: m.totalQ || 0,
+      pct,
+      sections: [
+        { kr: "듣기 (Nghe)", val: hasListening ? String(m.listeningScore) : "--", denom: "/100" },
+        { kr: "쓰기 (Viết)", val: hasWriting ? String(m.writingScore) : "--", denom: "/100" },
+        { kr: "읽기 (Đọc)", val: String(readingScore), denom: "/100" },
+        { kr: "총점 (Tổng)", val: fullTotal !== null ? String(fullTotal) : "--", denom: "/300", total: true }
+      ],
+      gradeText: fullTotal !== null
+        ? `Xếp hạng: ${grade.label}`
+        : `Dự kiến theo Đọc: ${grade.label}`,
+      gradeCls: grade.cls
+    };
+  }
+
+  function renderScorecardHtml(data, opts = {}) {
+    scorecardRegistry.set(data.key, data);
+    const colsClass = data.sections.length === 3 ? "sc-grid cols-3" : "sc-grid";
+    const compactClass = opts.compact ? " sc-compact" : "";
+    return `
+      <div class="scorecard${compactClass}">
+        <div class="sc-head">
+          <div>
+            <div class="sc-title-kr">${escapeHtml(data.titleKr)}</div>
+            <div class="sc-title-vi">${escapeHtml(data.titleVi)}</div>
+          </div>
+          <span class="sc-badge">Mô phỏng ôn tập</span>
+        </div>
+        <div class="sc-meta">
+          <div>Thí sinh: <b>${escapeHtml(data.displayName)}</b></div>
+          <div>Ngày thi: <b>${escapeHtml(data.dateStr)}</b></div>
+          <div>Bài thi: <b>${escapeHtml(data.packLabel)}</b></div>
+          <div>Kết quả: <b>${data.correctQ}/${data.totalQ} (${data.durationStr})</b></div>
+        </div>
+        <div class="${colsClass}">
+          ${data.sections.map((s) => `
+            <div class="sc-cell${s.total ? " total" : ""}">
+              <small>${escapeHtml(s.kr)}</small>
+              <strong>${escapeHtml(s.val)}</strong>
+              <span class="sc-denom">${escapeHtml(s.denom)}</span>
+            </div>`).join("")}
+        </div>
+        <div class="sc-foot">
+          <span class="sc-grade ${data.gradeCls}">${escapeHtml(data.gradeText)}</span>
+          <button type="button" class="sc-save-btn" data-sc-key="${escapeHtml(data.key)}">Lưu ảnh PNG</button>
         </div>
       </div>`;
-    document.getElementById("btn-start-mock-topik").addEventListener("click", () => startMockExam("TOPIK_II"));
-    document.getElementById("btn-start-mock-eps").addEventListener("click", () => startMockExam("EPS_TOPIK"));
-    document.getElementById("mock-overlay").classList.add("open");
+  }
+
+  function drawRoundedRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function exportScorecardPng(key) {
+    const data = scorecardRegistry.get(key);
+    if (!data) { showToast("Không tìm thấy dữ liệu phiếu điểm."); return; }
+
+    const W = 1080, H = 680;
+    const canvas = document.createElement("canvas");
+    canvas.width = W;
+    canvas.height = H;
+    const ctx = canvas.getContext("2d");
+
+    // Background outer frame
+    ctx.fillStyle = "#131f24";
+    ctx.fillRect(0, 0, W, H);
+
+    // Light paper card
+    drawRoundedRect(ctx, 44, 44, W - 88, H - 88, 20);
+    ctx.fillStyle = "#fdfcf8";
+    ctx.fill();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = "#cbd3dc";
+    ctx.stroke();
+
+    // Navy top bar
+    ctx.fillStyle = "#1b365d";
+    ctx.fillRect(44, 44, W - 88, 14);
+
+    // Header
+    ctx.fillStyle = "#1b365d";
+    ctx.font = "900 38px -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif";
+    ctx.fillText(data.titleKr, 84, 128);
+
+    ctx.fillStyle = "#4b5a69";
+    ctx.font = "700 22px -apple-system, BlinkMacSystemFont, sans-serif";
+    ctx.fillText(data.titleVi, 84, 162);
+
+    // Red Stamp
+    drawRoundedRect(ctx, W - 340, 92, 256, 52, 8);
+    ctx.fillStyle = "rgba(180,35,24,0.08)";
+    ctx.fill();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = "#b42318";
+    ctx.stroke();
+    ctx.fillStyle = "#b42318";
+    ctx.font = "900 21px -apple-system, BlinkMacSystemFont, sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("MÔ PHỎNG ÔN TẬP", W - 212, 125);
+    ctx.textAlign = "left";
+
+    // Divider
+    ctx.strokeStyle = "#1b365d";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(84, 186);
+    ctx.lineTo(W - 84, 186);
+    ctx.stroke();
+
+    // Meta 2x2
+    ctx.font = "700 23px -apple-system, BlinkMacSystemFont, sans-serif";
+    ctx.fillStyle = "#4b5a69";
+    ctx.fillText("Thí sinh:", 84, 236);
+    ctx.fillText("Ngày thi:", 560, 236);
+    ctx.fillText("Bài thi:", 84, 282);
+    ctx.fillText("Kết quả:", 560, 282);
+
+    ctx.font = "800 24px -apple-system, BlinkMacSystemFont, sans-serif";
+    ctx.fillStyle = "#17212b";
+    ctx.fillText(String(data.displayName || "Thí sinh").slice(0, 24), 196, 236);
+    ctx.fillText(data.dateStr, 678, 236);
+    ctx.fillText(String(data.packLabel || "").slice(0, 28), 196, 282);
+    ctx.fillText(`${data.correctQ}/${data.totalQ} câu (${data.durationStr})`, 678, 282);
+
+    // Table
+    const tx = 84, ty = 324, tw = W - 168, th = 166;
+    const cols = data.sections.length;
+    const cw = tw / cols;
+    drawRoundedRect(ctx, tx, ty, tw, th, 12);
+    ctx.fillStyle = "#ffffff";
+    ctx.fill();
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = "#8c98a4";
+    ctx.stroke();
+
+    data.sections.forEach((s, i) => {
+      const cx = tx + i * cw;
+      if (s.total) {
+        ctx.fillStyle = "#eef3f8";
+        ctx.fillRect(cx + 1, ty + 1, cw - 2, th - 2);
+      }
+      if (i > 0) {
+        ctx.strokeStyle = "#cfd6de";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(cx, ty);
+        ctx.lineTo(cx, ty + th);
+        ctx.stroke();
+      }
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#4b5a69";
+      ctx.font = "800 20px -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif";
+      ctx.fillText(s.kr, cx + cw / 2, ty + 48);
+
+      ctx.fillStyle = "#1b365d";
+      ctx.font = "900 54px -apple-system, BlinkMacSystemFont, sans-serif";
+      ctx.fillText(s.val, cx + cw / 2, ty + 114);
+
+      ctx.fillStyle = "#6b7885";
+      ctx.font = "700 20px -apple-system, BlinkMacSystemFont, sans-serif";
+      ctx.fillText(s.denom, cx + cw / 2, ty + 146);
+    });
+    ctx.textAlign = "left";
+
+    // Footer grade
+    ctx.fillStyle = data.gradeCls === "pass" ? "#166534" : "#9a3412";
+    ctx.font = "900 30px -apple-system, BlinkMacSystemFont, sans-serif";
+    ctx.fillText(data.gradeText, 84, 558);
+
+    ctx.fillStyle = "#6b7885";
+    ctx.font = "600 18px -apple-system, BlinkMacSystemFont, sans-serif";
+    ctx.fillText("Lưu ý: Đây là phiếu điểm mô phỏng phục vụ ôn tập, không phải chứng chỉ NIIED chính thức.", 84, 600);
+
+    const dataUrl = canvas.toDataURL("image/png");
+    const safeName = `topik-mock-${data.track.toLowerCase()}-${Date.now()}.png`;
+    const modal = document.getElementById("sc-preview-modal");
+    const img = document.getElementById("sc-preview-img");
+    const dl = document.getElementById("sc-preview-dl");
+    if (img) img.src = dataUrl;
+    if (dl) { dl.href = dataUrl; dl.download = safeName; }
+    if (modal) modal.classList.add("open");
+  }
+
+  function bindScorecardSaveButtons(root) {
+    (root || document).querySelectorAll(".sc-save-btn[data-sc-key]").forEach((btn) => {
+      if (btn.dataset.scBound) return;
+      btn.dataset.scBound = "1";
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        exportScorecardPng(btn.dataset.scKey);
+      });
+    });
+  }
+
+  const scPreviewModal = document.getElementById("sc-preview-modal");
+  const scPreviewClose = document.getElementById("sc-preview-close");
+  if (scPreviewClose && scPreviewModal) {
+    scPreviewClose.addEventListener("click", () => scPreviewModal.classList.remove("open"));
+    scPreviewModal.addEventListener("click", (e) => {
+      if (e.target === scPreviewModal) scPreviewModal.classList.remove("open");
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && scPreviewModal.classList.contains("open")) scPreviewModal.classList.remove("open");
+    });
   }
 
   function getAllMcqPool() {
@@ -4916,7 +5861,10 @@
             answer: ansIdx,
             why: q.why || "",
             tip: q.tip || "",
-            stage: q.stage || ""
+            stage: q.stage || "",
+            packId: q._packId || "core",
+            packTitle: q._packTitle || "Gói lõi nhúng sẵn",
+            packTrack: q._packTrack || ""
           });
         }
       });
@@ -4924,25 +5872,91 @@
     return pool;
   }
 
-  function startMockExam(track) {
-    const all = getAllMcqPool().slice();
-    if (!all.length) { showToast("Chưa có câu trắc nghiệm để thi thử."); return; }
-    for (let i = all.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [all[i], all[j]] = [all[j], all[i]];
+  function getMcqPacksSummary() {
+    const pool = getAllMcqPool();
+    const map = new Map();
+    for (const q of pool) {
+      if (!map.has(q.packId)) {
+        map.set(q.packId, { id: q.packId, title: q.packTitle, track: q.packTrack || "", count: 0 });
+      }
+      map.get(q.packId).count += 1;
     }
-    const maxQ = track === "EPS_TOPIK" ? 20 : 25;
-    const picked = all.slice(0, Math.min(maxQ, all.length));
-    const totalSec = picked.length * 60;
+    return Array.from(map.values()).filter((p) => p.count > 0);
+  }
+
+  function openMockPicker() {
+    stopMockTimer();
+    mockSession = null;
+    document.getElementById("mock-timer").style.display = "none";
+    document.getElementById("mock-title").textContent = "Thi thử TOPIK II / EPS";
+    const totalMcq = getAllMcqPool().length;
+    const packs = getMcqPacksSummary();
+    const packsHtml = packs.map((p) => `
+      <button type="button" class="pack-pick-btn" data-pack-id="${escapeHtml(p.id)}" data-pack-title="${escapeHtml(p.title)}" data-pack-track="${escapeHtml(p.track)}">
+        <div>
+          <strong>${escapeHtml(p.title)}</strong>
+          <span>Làm nguyên gói theo đúng thứ tự, không trộn câu.</span>
+        </div>
+        <span class="pack-pick-count">${p.count} câu</span>
+      </button>`).join("");
+
+    document.getElementById("mock-body").innerHTML = `
+      <div class="card">
+        <h3>Thi nhanh (trộn ngẫu nhiên)</h3>
+        <p style="font-size:12.5px;color:var(--muted);margin:0 0 12px;">Nộp bài mới chấm 1 lần, xuất phiếu điểm mô phỏng và tự chia sẻ lên tab <strong>Nhóm</strong>. Kho hiện có <strong>${totalMcq}</strong> câu trắc nghiệm.</p>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <button type="button" class="btn btn-blue btn-full" id="btn-start-mock-topik">Thi thử TOPIK II (tối đa 25 câu · 25 phút)</button>
+          <button type="button" class="btn btn-primary btn-full" id="btn-start-mock-eps">Thi thử EPS-TOPIK (tối đa 20 câu · 20 phút)</button>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Làm nguyên 1 gói đề</h3>
+        <p style="font-size:12.5px;color:var(--muted);margin:0 0 4px;">Dành cho đề thật (kỳ 96/102/200 câu PDF) — giữ nguyên thứ tự câu từ đầu đến cuối.</p>
+        <div class="pack-pick-list">
+          ${packsHtml || `<p style="font-size:12.5px;color:var(--muted);margin:6px 0 0;">Chưa có gói câu hỏi trắc nghiệm nào.</p>`}
+        </div>
+      </div>`;
+    document.getElementById("btn-start-mock-topik").addEventListener("click", () => startMockExam("TOPIK_II", null, null));
+    document.getElementById("btn-start-mock-eps").addEventListener("click", () => startMockExam("EPS_TOPIK", null, null));
+    document.querySelectorAll("[data-pack-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const title = btn.dataset.packTitle || "";
+        const track = btn.dataset.packTrack || (title.toUpperCase().includes("EPS") && !title.toUpperCase().includes("TOPIK II") ? "EPS_TOPIK" : "TOPIK_II");
+        startMockExam(track, btn.dataset.packId, title);
+      });
+    });
+    document.getElementById("mock-overlay").classList.add("open");
+  }
+
+  function startMockExam(track, packId, packTitle) {
+    let picked = [];
+    if (packId) {
+      picked = getAllMcqPool().filter((q) => q.packId === packId);
+    } else {
+      const all = getAllMcqPool().slice();
+      for (let i = all.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [all[i], all[j]] = [all[j], all[i]];
+      }
+      const maxQ = track === "EPS_TOPIK" ? 20 : 25;
+      picked = all.slice(0, Math.min(maxQ, all.length));
+    }
+    if (!picked.length) { showToast("Chưa có câu trắc nghiệm để thi thử."); return; }
+
+    const totalSec = Math.min(180, Math.max(10, picked.length)) * 60;
     mockSession = {
       track,
+      packId: packId || null,
+      packTitle: packTitle || (track === "EPS_TOPIK" ? "EPS-TOPIK Ngẫu nhiên" : "TOPIK II Ngẫu nhiên"),
       questions: picked,
       chosen: new Array(picked.length).fill(-1),
       idx: 0,
       startedAt: Date.now(),
       remainSec: totalSec
     };
-    document.getElementById("mock-title").textContent = track === "EPS_TOPIK" ? "Thi thử EPS-TOPIK" : "Thi thử TOPIK II";
+    document.getElementById("mock-title").textContent = packId
+      ? packTitle.slice(0, 26)
+      : (track === "EPS_TOPIK" ? "Thi thử EPS-TOPIK" : "Thi thử TOPIK II");
     const tEl = document.getElementById("mock-timer");
     tEl.style.display = "inline-block";
     tEl.textContent = formatMmSs(totalSec);
@@ -5027,6 +6041,18 @@
     saveState();
     renderAll();
 
+    const scData = buildScorecardData({
+      key: `local_${Date.now()}`,
+      examTrack: s.track,
+      packTitle: s.packTitle,
+      displayName: (auth && auth.displayName) || "Bạn",
+      totalQ: s.questions.length,
+      correctQ: correct,
+      scorePct: pct,
+      durationSec,
+      createdAt: Date.now()
+    });
+
     const reviewHtml = answers.map((a, i) => `
       <div class="fix-item" style="border-left-color:${a.ok ? "var(--green)" : "var(--red)"};background:${a.ok ? "rgba(88,204,2,0.06)" : "rgba(255,75,75,0.06)"};">
         <strong style="color:#fff;">Câu ${i + 1}: ${escapeHtml(a.q)}</strong>
@@ -5036,13 +6062,15 @@
         ${a.why ? `<span class="fix-why">${escapeHtml(a.why)}</span>` : ""}
       </div>`).join("");
 
-    document.getElementById("mock-body").innerHTML = `
+    const mockBody = document.getElementById("mock-body");
+    mockBody.innerHTML = `
       <div class="card" style="text-align:center;">
-        <div style="font-size:32px;font-weight:900;color:${pct >= 80 ? "var(--green)" : (pct >= 50 ? "var(--orange)" : "var(--red)")};">${correct}/${s.questions.length} (${pct}%)</div>
-        <div style="font-size:13px;color:var(--muted);margin:4px 0 12px;">+${gainXp} XP • Thời gian: ${formatMmSs(durationSec)}</div>
+        ${renderScorecardHtml(scData)}
+        <div style="font-size:12.5px;color:var(--muted);margin:6px 0 12px;">+${gainXp} XP • Chạm <strong>Lưu ảnh PNG</strong> để tải hoặc chia sẻ phiếu điểm</div>
         <button type="button" class="btn btn-blue btn-full btn-sm" id="btn-mock-again">Làm đề khác</button>
       </div>
       <div class="card"><h3>Xem lại đáp án</h3>${reviewHtml}</div>`;
+    bindScorecardSaveButtons(mockBody);
     document.getElementById("btn-mock-again").addEventListener("click", openMockPicker);
 
     if (auth && location.protocol !== "file:") {
@@ -5062,7 +6090,7 @@
         });
         const data = await r.json();
         if (data.ok) {
-          showToast("Đã lưu & chia sẻ bài thi lên tab Nhóm!");
+          showToast("Đã lưu & chia sẻ phiếu điểm lên tab Nhóm!");
           loadSocialFeed();
         }
       } catch {}
@@ -5077,7 +6105,7 @@
   });
 
   // =========================================================================
-  // v4: GROUP AI USAGE + SHARED SUBMISSIONS + COMMENTS + REACTIONS
+    // v4: GROUP AI USAGE + SHARED SUBMISSIONS + COMMENTS + REACTIONS
   // =========================================================================
   let currentFeedTab = "ai";
   let lastSocialData = { aiUsage: [], submissions: [], mocks: [] };
@@ -5168,12 +6196,24 @@
           const ansHtml = (m.answers || []).map((a, i) =>
             `<div class="fix-item" style="border-left-color:${a.ok ? "var(--green)" : "var(--red)"};"><strong>Câu ${i + 1}: ${escapeHtml(a.q)}</strong><span class="${a.ok ? "fix-good" : "fix-orig"}">${a.ok ? "✓ " + escapeHtml(a.answer) : "Chọn: " + escapeHtml(a.chosen) + " → " + escapeHtml(a.answer)}</span></div>`
           ).join("");
+          const scData = buildScorecardData({
+            key: `feed_mock_${m.id}`,
+            id: m.id,
+            examTrack: m.examTrack,
+            displayName: m.displayName,
+            totalQ: m.totalQ,
+            correctQ: m.correctQ,
+            scorePct: m.scorePct,
+            durationSec: m.durationSec,
+            createdAt: m.createdAt
+          });
           return `
             <div class="feed-card">
               <div class="feed-head">
                 <div><strong>${escapeHtml(m.displayName)}</strong><span class="f-meta">${m.examTrack === "EPS_TOPIK" ? "EPS-TOPIK" : "TOPIK II"} • ${formatMmSs(m.durationSec)} • ${dt}</span></div>
                 <span class="feed-score ${cls}">${m.correctQ}/${m.totalQ} (${m.scorePct}%)</span>
               </div>
+              ${renderScorecardHtml(scData, { compact: true })}
               <details class="feed-details">
                 <summary>Xem chi tiết từng câu (${m.totalQ} câu) ▾</summary>
                 ${ansHtml}
@@ -5184,6 +6224,9 @@
         }).join("");
       }
     }
+
+    // Bind PNG save buttons on feed scorecards
+    bindScorecardSaveButtons(feedEl);
 
     // Bind reaction buttons
     feedEl.querySelectorAll(".react-btn").forEach((btn) => {
@@ -5325,5 +6368,17 @@
   }
 })();
 </script>
+
+<div id="sc-preview-modal" class="sc-preview-modal" aria-label="Xem trước phiếu điểm PNG">
+  <div class="sc-preview-box">
+    <div style="font-size:14px;font-weight:900;margin-bottom:8px;">Ảnh phiếu điểm TOPIK (Mô phỏng)</div>
+    <img id="sc-preview-img" alt="Phiếu điểm mô phỏng">
+    <p style="font-size:12px;color:var(--muted);margin:0 0 10px;">Trên iPhone Safari: nhấn giữ vào ảnh → <strong>Lưu vào Ảnh</strong>.</p>
+    <div style="display:flex;gap:8px;">
+      <a id="sc-preview-dl" class="btn btn-primary btn-sm" style="flex:1;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;" download="topik-scorecard.png">Tải PNG</a>
+      <button type="button" class="btn btn-sm" id="sc-preview-close" style="flex:1;">Đóng</button>
+    </div>
+  </div>
+</div>
 </body>
 </html>
