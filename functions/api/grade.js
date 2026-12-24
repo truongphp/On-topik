@@ -109,6 +109,9 @@ async function callGemini(env, prompt, timeoutMs = 12000) {
     const data = await res.json();
     const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
     const parsed = extractJson(text);
+    if (typeof parsed?.score !== "number" && !parsed?.summary && !parsed?.improved) {
+      throw new Error("Gemini trả sai cấu trúc JSON.");
+    }
     return { parsed, provider: `gemini:${model}` };
   } finally {
     clearTimeout(timer);
@@ -119,14 +122,25 @@ async function callWorkersAI(env, prompt) {
   const model = env.CF_AI_MODEL || "@cf/google/gemma-4-26b-a4b-it";
   const out = await env.AI.run(model, {
     messages: [
-      { role: "system", content: "You are a strict Korean TOPIK II writing grader. Output only valid JSON." },
+      { role: "system", content: "You are a strict Korean TOPIK II writing grader. Reply ONLY with a raw valid JSON object (no markdown fences, no extra prose)." },
       { role: "user", content: prompt }
     ],
     max_tokens: 1200,
     temperature: 0.3
   });
-  const text = out?.response || out?.result?.response || JSON.stringify(out);
+  const text =
+    (typeof out?.response === "string" && out.response) ||
+    (typeof out?.choices?.[0]?.message?.content === "string" && out.choices[0].message.content) ||
+    (typeof out?.result?.response === "string" && out.result.response) ||
+    (typeof out?.result?.choices?.[0]?.message?.content === "string" && out.result.choices[0].message.content) ||
+    (typeof out === "object" && out && typeof out.score === "number" ? JSON.stringify(out) : "");
+  if (!text) {
+    throw new Error("Workers AI không trả về nội dung văn bản.");
+  }
   const parsed = extractJson(text);
+  if (typeof parsed?.score !== "number" && !parsed?.summary && !parsed?.improved) {
+    throw new Error("Workers AI trả sai cấu trúc JSON.");
+  }
   return { parsed, provider: `cf-ai:${model}` };
 }
 
@@ -186,7 +200,7 @@ export async function onRequestPost(context) {
         const fb = await callWorkersAI(env, prompt);
         outcome = {
           parsed: fb.parsed,
-          provider: firstErr ? `${fb.provider} (fallback)` : fb.provider
+          provider: firstErr ? `${fb.provider} (fallback: ${String(firstErr.message || "err").slice(0, 60)})` : fb.provider
         };
       } catch (e2) {
         throw firstErr ? new Error(`Cả Gemini và Workers AI đều lỗi: ${e2?.message || "unknown"}`) : e2;
