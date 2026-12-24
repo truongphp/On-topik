@@ -1,0 +1,212 @@
+// POST /api/grade
+// Chấm bài viết / câu tư duy tiếng Hàn bằng AI (ưu tiên GEMINI_API_KEY, fallback Cloudflare Workers AI)
+// Lưu tự động vào ai_submissions để theo dõi ai đã dùng AI & chia sẻ nhóm.
+
+import { jsonResp, verifyUser } from "./auth_helper.js";
+
+const EXAM_META = {
+  w51: { label: "TOPIK II Câu 51 (Điền câu ngắn)", maxScore: 10 },
+  w52: { label: "TOPIK II Câu 52 (Điền câu logic)", maxScore: 10 },
+  w53: { label: "TOPIK II Câu 53 (Biểu đồ 200–300 chữ)", maxScore: 30 },
+  w54: { label: "TOPIK II Câu 54 (Nghị luận 600–700 chữ)", maxScore: 50 },
+  reasoning: { label: "Tư duy / Đặt câu tiếng Hàn", maxScore: 10 }
+};
+
+function buildPrompt(examType, promptTitle, userText) {
+  const meta = EXAM_META[examType] || EXAM_META.reasoning;
+  return [
+    "Bạn là giám khảo TOPIK II chuyên nghiệp, nhận xét thẳng, ngắn gọn, dễ hiểu bằng tiếng Việt.",
+    `Loại bài: ${meta.label}. Thang điểm tối đa: ${meta.maxScore}.`,
+    `Đề bài: ${promptTitle || "(Tự luyện viết tiếng Hàn)"}`,
+    `Bài làm học viên (${userText.length} ký tự):`,
+    userText,
+    "",
+    "Hãy trả về DUY NHẤT 1 JSON object hợp lệ (không bọc markdown ```), đúng cấu trúc sau:",
+    `{`,
+    `  "score": <số nguyên 0..${meta.maxScore}>,`,
+    `  "maxScore": ${meta.maxScore},`,
+    `  "criteria": [`,
+    `    { "name": "Nội dung & ý chính", "note": "<nhận xét 1 câu ngắn>" },`,
+    `    { "name": "Cấu trúc & liên kết", "note": "<nhận xét 1 câu ngắn>" },`,
+    `    { "name": "Ngữ pháp & từ vựng", "note": "<nhận xét 1 câu ngắn>" }`,
+    `  ],`,
+    `  "summary": "<tổng kết thẳng thắn 1-2 câu tiếng Việt>",`,
+    `  "fixes": [`,
+    `    { "orig": "<cụm/câu gốc sai>", "fixed": "<câu sửa chuẩn văn viết -다>", "reason": "<lý do tiếng Việt ngắn>" }`,
+    `  ],`,
+    `  "improved": "<1 bản viết lại tự nhiên nâng band giữ ý gốc của học viên>"`,
+    `}`
+  ].join("\n");
+}
+
+function extractJson(rawText) {
+  const s = String(rawText || "").trim();
+  const stripped = s.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();
+  try {
+    return JSON.parse(stripped);
+  } catch {
+    const start = stripped.indexOf("{");
+    const end = stripped.lastIndexOf("}");
+    if (start >= 0 && end > start) {
+      return JSON.parse(stripped.slice(start, end + 1));
+    }
+    throw new Error("AI không trả về JSON hợp lệ.");
+  }
+}
+
+function normalizeFeedback(parsed, maxScore) {
+  const numScore = Math.max(0, Math.min(maxScore, Math.round(Number(parsed?.score) || 0)));
+  const criteria = Array.isArray(parsed?.criteria)
+    ? parsed.criteria.slice(0, 4).map((c) => ({
+        name: String(c?.name || "").slice(0, 60),
+        note: String(c?.note || "").slice(0, 260)
+      }))
+    : [];
+  const fixes = Array.isArray(parsed?.fixes)
+    ? parsed.fixes.slice(0, 8).map((f) => ({
+        orig: String(f?.orig || "").slice(0, 300),
+        fixed: String(f?.fixed || "").slice(0, 300),
+        reason: String(f?.reason || "").slice(0, 260)
+      }))
+    : [];
+  return {
+    score: numScore,
+    maxScore,
+    criteria,
+    summary: String(parsed?.summary || "").slice(0, 500),
+    fixes,
+    improved: String(parsed?.improved || "").slice(0, 2200)
+  };
+}
+
+async function callGemini(env, prompt) {
+  const model = env.GEMINI_MODEL || "gemini-3.5-flash-lite";
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY)}`;
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      contents: [{ role: "user", parts: [{ text: prompt }] }],
+      generationConfig: {
+        temperature: 0.3,
+        responseMimeType: "application/json"
+      }
+    })
+  });
+  if (res.status === 429) {
+    const err = new Error("AI đang chạm giới hạn lượt gọi miễn phí, thử lại sau ít phút nhé.");
+    err.status = 429;
+    throw err;
+  }
+  if (!res.ok) {
+    const txt = await res.text().catch(() => "");
+    throw new Error(`Gemini API lỗi (${res.status}): ${txt.slice(0, 120)}`);
+  }
+  const data = await res.json();
+  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+  return { rawText: text, provider: `gemini:${model}` };
+}
+
+async function callWorkersAI(env, prompt) {
+  const model = env.CF_AI_MODEL || "@cf/google/gemma-4-26b-a4b-it";
+  const out = await env.AI.run(model, {
+    messages: [
+      { role: "system", content: "You are a strict Korean TOPIK II writing grader. Output only valid JSON." },
+      { role: "user", content: prompt }
+    ],
+    max_tokens: 1200,
+    temperature: 0.3
+  });
+  const text = out?.response || out?.result?.response || JSON.stringify(out);
+  return { rawText: text, provider: `cf-ai:${model}` };
+}
+
+export async function onRequestPost(context) {
+  const { request, env } = context;
+
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return jsonResp({ ok: false, error: "Dữ liệu gửi lên không hợp lệ." }, 400);
+  }
+
+  try {
+    const auth = await verifyUser(env, body?.username, body?.pin);
+    if (!auth.ok) {
+      return jsonResp({ ok: false, offline: !!auth.offline, error: auth.error }, auth.status || 401);
+    }
+
+    const examType = EXAM_META[body?.examType] ? body.examType : "reasoning";
+    const meta = EXAM_META[examType];
+    const promptTitle = String(body?.promptTitle || "").trim().slice(0, 240);
+    const userText = String(body?.userText || "").trim();
+
+    if (userText.length < 5) {
+      return jsonResp({ ok: false, error: "Bài viết quá ngắn (tối thiểu 5 ký tự)." }, 400);
+    }
+    if (userText.length > 4000) {
+      return jsonResp({ ok: false, error: "Bài viết tối đa 4.000 ký tự." }, 400);
+    }
+
+    const hasGemini = Boolean(env && env.GEMINI_API_KEY);
+    const hasWorkersAI = Boolean(env && env.AI && typeof env.AI.run === "function");
+
+    if (!hasGemini && !hasWorkersAI) {
+      return jsonResp({
+        ok: false,
+        aiOffline: true,
+        error: "Chưa bật nguồn AI chấm bài trên máy chủ (cần thêm GEMINI_API_KEY hoặc binding AI trên Cloudflare)."
+      }, 200);
+    }
+
+    const prompt = buildPrompt(examType, promptTitle, userText);
+    let raw;
+    if (hasGemini) {
+      raw = await callGemini(env, prompt);
+    } else {
+      raw = await callWorkersAI(env, prompt);
+    }
+
+    const parsed = extractJson(raw.rawText);
+    const result = normalizeFeedback(parsed, meta.maxScore);
+    const now = Date.now();
+    const charCount = userText.length;
+
+    const ins = await env.DB.prepare(
+      `INSERT INTO ai_submissions
+        (username_key, display_name, exam_type, prompt_title, user_text, char_count, ai_score, ai_max_score, ai_provider, ai_feedback_json, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+    ).bind(
+      auth.user.usernameKey,
+      auth.user.displayName,
+      examType,
+      promptTitle || meta.label,
+      userText,
+      charCount,
+      result.score,
+      result.maxScore,
+      raw.provider,
+      JSON.stringify(result),
+      now
+    ).run();
+
+    const subId = Number(ins?.meta?.last_row_id || 0);
+
+    return jsonResp({
+      ok: true,
+      id: subId,
+      examType,
+      provider: raw.provider,
+      charCount,
+      result,
+      createdAt: now
+    });
+  } catch (err) {
+    const status = err?.status === 429 ? 429 : 500;
+    return jsonResp({
+      ok: false,
+      error: err?.message || "Không thể chấm bài lúc này."
+    }, status);
+  }
+}

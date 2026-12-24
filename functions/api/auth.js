@@ -26,7 +26,7 @@ export async function onRequestPost(context) {
     return jsonResp({
       ok: false,
       offline: true,
-      error: "Chưa gắn D1 binding tên DB trên Cloudflare Pages."
+      error: "Chưa kết nối được máy chủ, đang lưu tạm trên máy."
     }, 200);
   }
 

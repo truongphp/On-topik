@@ -19,7 +19,7 @@ export async function onRequestGet(context) {
       ok: false,
       offline: true,
       members: [],
-      error: "Chưa gắn D1 binding tên DB trên Cloudflare Pages."
+      error: "Chưa kết nối được máy chủ, đang lưu tạm trên máy."
     }, 200);
   }
 

@@ -23,7 +23,7 @@ export async function onRequestPost(context) {
   const { request, env } = context;
 
   if (!env || !env.DB) {
-    return jsonResp({ ok: false, offline: true, error: "Chưa gắn D1 binding DB." }, 200);
+    return jsonResp({ ok: false, offline: true, error: "Chưa kết nối được máy chủ." }, 200);
   }
 
   let body;
