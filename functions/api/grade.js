@@ -77,7 +77,7 @@ function normalizeFeedback(parsed, maxScore) {
   const numScore = Math.max(0, Math.min(maxScore, Math.round(Number(parsed?.score) || 0)));
   const criteria = Array.isArray(parsed?.criteria)
     ? parsed.criteria.slice(0, 4).map((c) => ({
-        name: String(c?.name || "").slice(0, 60),
+        name: String(c?.name || "").slice(0, 120),
         note: String(c?.note || "").slice(0, 260)
       }))
     : [];
@@ -99,8 +99,9 @@ function normalizeFeedback(parsed, maxScore) {
 }
 
 async function callGemini(env, prompt, timeoutMs = 12000) {
-  const model = env.GEMINI_MODEL || "gemini-3.5-flash-lite";
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY)}`;
+  const model = String(env.GEMINI_MODEL || "gemini-3.5-flash-lite").trim();
+  const apiKey = String(env.GEMINI_API_KEY || "").trim();
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
@@ -111,8 +112,7 @@ async function callGemini(env, prompt, timeoutMs = 12000) {
       body: JSON.stringify({
         contents: [{ role: "user", parts: [{ text: prompt }] }],
         generationConfig: {
-          temperature: 0.3,
-          responseMimeType: "application/json"
+          temperature: 0.3
         }
       })
     });
@@ -123,7 +123,12 @@ async function callGemini(env, prompt, timeoutMs = 12000) {
     }
     if (!res.ok) {
       const txt = await res.text().catch(() => "");
-      throw new Error(`Gemini lỗi (${res.status}): ${txt.slice(0, 120)}`);
+      let msg = txt.slice(0, 140);
+      try {
+        const j = JSON.parse(txt);
+        if (j?.error?.message) msg = j.error.message;
+      } catch {}
+      throw new Error(`Gemini ${res.status}: ${msg}`);
     }
     const data = await res.json();
     const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
@@ -219,7 +224,7 @@ export async function onRequestPost(context) {
         const fb = await callWorkersAI(env, prompt);
         outcome = {
           parsed: fb.parsed,
-          provider: firstErr ? `${fb.provider} (fallback: ${String(firstErr.message || "err").slice(0, 60)})` : fb.provider
+          provider: firstErr ? `${fb.provider} (fallback: ${String(firstErr.message || "err").slice(0, 120)})` : fb.provider
         };
       } catch (e2) {
         throw firstErr ? new Error(`Gemini: ${firstErr?.message || "err"} | Workers AI: ${e2?.message || "err"}`) : e2;
