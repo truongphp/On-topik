@@ -1,0 +1,1080 @@
+{
+  "id": "pack_trung_cap_3_b01_07",
+  "title": "Giáo trình Tổng hợp – Trung cấp 3 (Bài 01–07)",
+  "tier": 1,
+  "description": "Từ vựng, ngữ pháp & bài tập trọng tâm Bài 01–07 trích từ Bai Tap GT Tieng Han Tong Hop - Trung Cap 3.pdf (Bài 05 요리 / Bài 06 은행 theo đúng tiêu đề chương trong sách). Bài 08–15 chưa trích xuất được do PDF quá dài bị cắt.",
+  "audioUrl": "https://drive.google.com/file/d/1TDZaxGeLzkhG1KQhKrZtbp-xGEMYC-t2/view?usp=drivesdk",
+  "questions": [
+    {
+      "id": "tc3_b01_01",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "오늘은 시간이 없어서 점심을 김밥 한 줄( ) 못 먹었어요.",
+      "hint": "Trung cấp 3 · Bài 01 (학교생활): diễn tả 'chỉ ... thôi' đi kèm phủ định.",
+      "options": [
+        "밖에",
+        "만",
+        "부터",
+        "처럼"
+      ],
+      "answer": 0,
+      "why": "Đuôi câu có phủ định <strong>못 먹었어요</strong> → dùng <strong>N + 밖에 + phủ định</strong> ('chỉ ăn được 1 cuộn thôi'). <code>만</code> thường đi với câu khẳng định.",
+      "tip": "Mẹo: Thấy 없다 / 안 / 못 ở cuối câu → ưu tiên 밖에."
+    },
+    {
+      "id": "tc3_b01_02",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "이번 학기부터 한국어 동아리에 ( ) 됐어요.",
+      "hint": "Trung cấp 3 · Bài 01: diễn tả sự thay đổi trạng thái/kết quả khách quan.",
+      "options": [
+        "가입하게",
+        "가입하려고",
+        "가입한",
+        "가입하러"
+      ],
+      "answer": 0,
+      "why": "<strong>-게 되다</strong> diễn tả việc 'được / phải / trở nên' làm gì do tình huống hay quyết định khách quan (trở thành thành viên CLB).",
+      "tip": "Mẹo: -게 되다 = tình huống dẫn đến kết quả mới."
+    },
+    {
+      "id": "tc3_b01_03",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "내일 마감인 보고서를 오늘 밤에 꼭 ( ) 생각이에요.",
+      "hint": "Trung cấp 3 · Bài 01: ý định / kế hoạch tương lai.",
+      "options": [
+        "제출할",
+        "제출하는",
+        "제출한",
+        "제출했던"
+      ],
+      "answer": 0,
+      "why": "<strong>-(으)ㄹ 생각이다</strong> dùng để nói ý định sẽ làm gì. <code>보고서를 제출하다</code> = nộp báo cáo.",
+      "tip": "Từ lõi Bài 01: 수강 신청 (đăng ký môn), 제출하다 (nộp), 휴강 (nghỉ dạy), 종강 (kết thúc môn)."
+    },
+    {
+      "id": "tc3_b02_01",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "지금 동창회에 ( ) 길이니까 도착하면 연락할게요.",
+      "hint": "Trung cấp 3 · Bài 02 (대인 관계): đang trên đường đi đâu.",
+      "options": [
+        "가는",
+        "갈",
+        "간",
+        "가던"
+      ],
+      "answer": 0,
+      "why": "<strong>V-는 길이다</strong> diễn tả 'đang trên đường làm/đi ...'. <code>동창회</code> = buổi họp lớp cũ.",
+      "tip": "Mẹo: -는 길이다 (hiện tại đang đi), -는 길에 (nhân tiện trên đường)."
+    },
+    {
+      "id": "tc3_b02_02",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "선배가 도와준 ( ) 회식 장소 변경을 빨리 끝냈어요.",
+      "hint": "Trung cấp 3 · Bài 02: nguyên nhân mang lại kết quả tích cực.",
+      "options": [
+        "덕분에",
+        "바람에",
+        "탓에",
+        "대신에"
+      ],
+      "answer": 0,
+      "why": "Kết quả tích cực (hoàn thành nhanh việc đổi chỗ liên hoan) → dùng <strong>-(으)ㄴ 덕분에</strong> ('nhờ có'). <code>바람에/탓에</code> dùng cho kết quả xấu.",
+      "tip": "Mẹo: Kết quả TỐT = 덕분에. Kết quả XẤU = 바람에 / 탓에."
+    },
+    {
+      "id": "tc3_b02_03",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "죄송하지만 이번 송별회 회비는 얼마( )?",
+      "hint": "Trung cấp 3 · Bài 02: câu hỏi lịch sự mềm mại.",
+      "options": [
+        "인가요",
+        "는가요",
+        "을까요",
+        "겠나요"
+      ],
+      "answer": 0,
+      "why": "Với danh từ (<code>얼마</code>) dùng <strong>-(이)ㄴ가요?</strong> → <code>얼마인가요?</code>. <code>송별회</code> = tiệc chia tay, <code>회비</code> = tiền hội phí.",
+      "tip": "Mẹo: N + 인가요?, A + (으)ㄴ가요?, V + 나요?."
+    },
+    {
+      "id": "tc3_b03_01",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "스트레스를 많이 받을 때는 충분한 휴식을 ( ) 게 좋아요.",
+      "hint": "Trung cấp 3 · Bài 03 (건강): lời khuyên 'nên làm gì'.",
+      "options": [
+        "취하는",
+        "취한",
+        "취할",
+        "취해"
+      ],
+      "answer": 0,
+      "why": "<strong>V-는 게 좋다</strong> dùng để khuyên 'nên ...'. Collocation chuẩn: <code>휴식을 취하다</code> (nghỉ ngơi).",
+      "tip": "Collocation Bài 03: 건강을 유지하다 (duy trì sức khỏe), 휴식을 취하다 (nghỉ ngơi)."
+    },
+    {
+      "id": "tc3_b03_02",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "요즘 잠을 못 주무셨어요? 안색이 좀 ( ) 보여요.",
+      "hint": "Trung cấp 3 · Bài 03: nhận xét vẻ bề ngoài 'trông có vẻ...'.",
+      "options": [
+        "피곤해",
+        "피곤한",
+        "피곤하고",
+        "피곤하면"
+      ],
+      "answer": 0,
+      "why": "<strong>A-아/어 보이다</strong> ('trông có vẻ ...'). <code>안색</code> = sắc mặt.",
+      "tip": "Mẹo: Nhìn bề ngoài đoán trạng thái → -아/어 보이다."
+    },
+    {
+      "id": "tc3_b03_03",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "요즘 운동을 안 해서 몸이 예전보다 약해진 ( ) 같아요.",
+      "hint": "Trung cấp 3 · Bài 03: phỏng đoán nhẹ nhàng.",
+      "options": [
+        "것",
+        "길",
+        "편",
+        "덕분"
+      ],
+      "answer": 0,
+      "why": "<strong>-(으)ㄴ/는 것 같다</strong> diễn tả suy đoán ('có vẻ / hình như'). <code>약해지다</code> = yếu đi (quá khứ → <code>약해진 것 같다</code>).",
+      "tip": "Mẹo: Đã thay đổi (약해지다 → 약해진) + 것 같다."
+    },
+    {
+      "id": "tc3_b04_01",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "이 옷은 디자인이 예쁜 ( ) 가격이 조금 비싼 편이에요.",
+      "hint": "Trung cấp 3 · Bài 04 (쇼핑): bù lại / đổi lại mặt khác.",
+      "options": [
+        "대신에",
+        "덕분에",
+        "동안에",
+        "바람에"
+      ],
+      "answer": 0,
+      "why": "<strong>-(으)ㄴ/는 대신에</strong> dùng khi so sánh hai mặt đối lập hoặc bù trừ ('được cái mẫu đẹp nhưng bù lại hơi đắt').",
+      "tip": "Từ lõi Bài 04: 영수증 (hóa đơn), 환불 (hoàn tiền), 배송료 (phí giao hàng), 교환 (đổi hàng)."
+    },
+    {
+      "id": "tc3_b04_02",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "가: 새로 산 청소기가 마음에 들어요?\n나: 잘 빨아들이( ) 하지만 소리가 너무 커요.",
+      "hint": "Trung cấp 3 · Bài 04: thừa nhận vế trước rồi nêu ý trái chiều ở vế sau.",
+      "options": [
+        "기는",
+        "거나",
+        "고도",
+        "자마자"
+      ],
+      "answer": 0,
+      "why": "<strong>-기는 하다</strong> dùng để thừa nhận một phần sự thật ('hút tốt thì có tốt thật, nhưng ồn quá').",
+      "tip": "Mẹo: Thấy ...지만 / ...는데 phía sau thừa nhận nhẹ → -기는 하다."
+    },
+    {
+      "id": "tc3_b04_03",
+      "stage": "s_tc3_b01_04",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "물건을 교환하거나 환불하려면 반드시 ( )을/를 챙기세요.",
+      "hint": "Trung cấp 3 · Bài 04: giấy tờ cần khi đổi/trả hàng.",
+      "options": [
+        "영수증",
+        "신분증",
+        "회비",
+        "성적"
+      ],
+      "answer": 0,
+      "why": "Khi đổi hàng (<code>교환</code>) hoặc hoàn tiền (<code>환불</code>) cần có <strong>영수증</strong> (hóa đơn mua hàng). <code>신분증</code> = giấy tờ tùy thân (hay dùng ở ngân hàng).",
+      "tip": "Phân biệt: Mua sắm = 영수증. Ngân hàng = 신분증."
+    },
+    {
+      "id": "tc3_b05_01",
+      "stage": "s_tc3_b05_07",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "야채를 깨끗이 ( ) 나서 냄비에 넣어 주세요.",
+      "hint": "Trung cấp 3 · Bài 05 (요리): hoàn tất bước 1 rồi mới làm bước 2.",
+      "options": [
+        "씻고",
+        "씻다가",
+        "씻으면서",
+        "씻거나"
+      ],
+      "answer": 0,
+      "why": "<strong>V-고 나서</strong> diễn tả 'sau khi làm xong việc 1 thì mới làm việc 2'.",
+      "tip": "Từ lõi nấu ăn Bài 05: 썰다 (thái), 삶다 (luộc), 굽다 (nướng), 볶다 (xào), 찌다 (hấp), 튀기다 (chiên)."
+    },
+    {
+      "id": "tc3_b05_02",
+      "stage": "s_tc3_b05_07",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "찌개를 ( ) 잠시 전화를 받으러 나갔어요.",
+      "hint": "Trung cấp 3 · Bài 05: đang làm dở hành động A thì chuyển sang hành động B.",
+      "options": [
+        "끓이다가",
+        "끓이고 나서",
+        "끓이려면",
+        "끓이기 때문에"
+      ],
+      "answer": 0,
+      "why": "<strong>V-다가</strong> diễn tả hành động đang diễn ra bị ngắt quãng để chuyển sang hành động khác (đang nấu canh dở thì ra nghe điện thoại).",
+      "tip": "Mẹo: Xong hẳn = -고 나서. Đang dở bị ngắt = -다가."
+    },
+    {
+      "id": "tc3_b05_03",
+      "stage": "s_tc3_b05_07",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "음식을 먹음직스럽( ) 담으면 손님들이 더 좋아해요.",
+      "hint": "Trung cấp 3 · Bài 05: biến tính từ thành phó từ bổ nghĩa động từ.",
+      "options": [
+        "게",
+        "고",
+        "은",
+        "거나"
+      ],
+      "answer": 0,
+      "why": "<strong>A-게 + V</strong> biến tính từ <code>먹음직스럽다</code> (trông ngon miệng) thành trạng từ bổ nghĩa cho <code>담다</code> (bày/đựng vào đĩa).",
+      "tip": "Collocation Bài 05: 간을 보다 (nêm thử vị), 영양을 섭취하다 (hấp thụ dinh dưỡng)."
+    },
+    {
+      "id": "tc3_b06_01",
+      "stage": "s_tc3_b05_07",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "비밀번호를 생일로 설정하면 해킹을 ( ) 쉬워요.",
+      "hint": "Trung cấp 3 · Bài 06 (은행): dễ xảy ra điều gì.",
+      "options": [
+        "당하기",
+        "당하는",
+        "당한",
+        "당하면"
+      ],
+      "answer": 0,
+      "why": "<strong>V-기 쉽다</strong> = 'dễ (bị/làm) ...'. Đối lập: <code>V-기 어렵다</code> (khó).",
+      "tip": "Từ lõi Bài 06: 입금 (nạp tiền), 출금 (rút tiền), 계좌 이체 (chuyển khoản), 환전 (đổi tiền), 잔액 (số dư)."
+    },
+    {
+      "id": "tc3_b06_02",
+      "stage": "s_tc3_b05_07",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "통장을 새로 ( ) 신분증을 꼭 가져오셔야 합니다.",
+      "hint": "Trung cấp 3 · Bài 06: điều kiện mục đích 'nếu muốn làm ... thì phải ...'.",
+      "options": [
+        "개설하려면",
+        "개설하느라",
+        "개설한 덕분에",
+        "개설하는 동안"
+      ],
+      "answer": 0,
+      "why": "<strong>V-(으)려면</strong> là viết gọn của <code>-(으)려고 하면</code> ('nếu định/muốn ... thì'). Collocation: <code>통장을 개설하다</code> (mở sổ ngân hàng).",
+      "tip": "Collocation Bài 06: 적금을 들다 (gửi tiết kiệm góp), 공과금을 내다 (đóng tiền điện nước/công ích)."
+    },
+    {
+      "id": "tc3_b06_03",
+      "stage": "s_tc3_b05_07",
+      "type": "mcq",
+      "trap": true,
+      "prompt": "은행원이 서류를 확인( ) 저는 대기석에서 기다렸어요.",
+      "hint": "Trung cấp 3 · Bài 06: hai hành động song song khác chủ ngữ.",
+      "options": [
+        "하는 동안",
+        "하면서",
+        "하자마자",
+        "하기 전에"
+      ],
+      "answer": 0,
+      "why": "Chủ ngữ vế 1 là <code>은행원이</code>, vế 2 là <code>저는</code> (KHÁC chủ ngữ) → bắt buộc dùng <strong>-는 동안</strong>. <code>-(으)면서</code> chỉ dùng khi cùng 1 chủ ngữ!",
+      "tip": "Bẫy kinh điển cả Trung cấp 3 lẫn TOPIK II!"
+    },
+    {
+      "id": "tc3_b07_01",
+      "stage": "s_tc3_b05_07",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "지민 씨는 아는 사람이 정말 많아서 발이 ( ) 편이에요.",
+      "hint": "Trung cấp 3 · Bài 07 (성격): nhận xét xu hướng 'thuộc dạng / khá là ...'.",
+      "options": [
+        "넓은",
+        "넓는",
+        "넓을",
+        "넓게"
+      ],
+      "answer": 0,
+      "why": "Tính từ <code>넓다</code> → <strong>-(으)ㄴ 편이다</strong> → <code>넓은 편이에요</code>. Thành ngữ: <code>발이 넓다</code> (quan hệ rộng).",
+      "tip": "Thành ngữ Bài 07: 입이 무겁다 (kín miệng), 발이 넓다 (quan hệ rộng), 콧대가 높다 (kiêu căng)."
+    },
+    {
+      "id": "tc3_b07_02",
+      "stage": "s_tc3_b05_07",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "가: 저는 주말마다 동호회에 나가요.\n나: 아, 생각보다 정말 ( )!",
+      "hint": "Trung cấp 3 · Bài 07: câu cảm thán khi mới biết thông tin.",
+      "options": [
+        "사교적이군요",
+        "사교적인가요",
+        "사교적이니까",
+        "사교적인 대신에"
+      ],
+      "answer": 0,
+      "why": "<strong>-군요 / -는군요</strong> diễn tả sự ngạc nhiên nhẹ khi nhận ra điều mới ('À, bạn hòa đồng thật đấy!').",
+      "tip": "Mẹo: N/A + 군요, V + 는군요."
+    },
+    {
+      "id": "tc3_b07_03",
+      "stage": "s_tc3_b05_07",
+      "type": "mcq",
+      "trap": false,
+      "prompt": "우리 반 반장님은 언니( ) 따뜻하고 책임감이 강해요.",
+      "hint": "Trung cấp 3 · Bài 07: so sánh ví von 'giống như ...'.",
+      "options": [
+        "처럼",
+        "밖에",
+        "보다",
+        "부터"
+      ],
+      "answer": 0,
+      "why": "<strong>N + 처럼</strong> = 'giống như N'. <code>책임감이 강하다</code> = có tinh thần trách nhiệm cao.",
+      "tip": "Đối lập Bài 07: 활발하다 / 적극적이다 (năng nổ/chủ động) ↔ 조용하다 / 내성적이다 (trầm/hướng nội)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "tc3_001",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "입학식",
+      "vi": "Lễ nhập học",
+      "note": "Trái nghĩa: 졸업식 (lễ tốt nghiệp)"
+    },
+    {
+      "id": "tc3_002",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "졸업식",
+      "vi": "Lễ tốt nghiệp",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_003",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "동아리",
+      "vi": "Câu lạc bộ (sinh viên)",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_004",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "오리엔테이션",
+      "vi": "Buổi định hướng đầu khóa",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_005",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "신학기",
+      "vi": "Học kỳ mới",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_006",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "새내기",
+      "vi": "Tân sinh viên / người mới",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_007",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "수강하다",
+      "vi": "Đăng ký / theo học môn",
+      "note": "수강 신청 = đăng ký tín chỉ"
+    },
+    {
+      "id": "tc3_008",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "제출하다",
+      "vi": "Nộp (bài/hồ sơ)",
+      "note": "보고서를 제출하다"
+    },
+    {
+      "id": "tc3_009",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "청강하다",
+      "vi": "Dự thính",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_010",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "성적",
+      "vi": "Điểm số / thành tích",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_011",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "학점",
+      "vi": "Tín chỉ / điểm học phần",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_012",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "조교",
+      "vi": "Trợ giảng",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_013",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "휴강",
+      "vi": "Nghỉ buổi học (GV nghỉ)",
+      "note": "Khác với 결석 (SV nghỉ)"
+    },
+    {
+      "id": "tc3_014",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "종강",
+      "vi": "Kết thúc khóa/môn học",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_015",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "등록금",
+      "vi": "Học phí",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_016",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "강의실",
+      "vi": "Giảng đường / phòng học",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_017",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "보고서",
+      "vi": "Báo cáo",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_018",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "전공",
+      "vi": "Chuyên ngành",
+      "note": "Trung cấp 3 · Bài 01"
+    },
+    {
+      "id": "tc3_019",
+      "tier": 1,
+      "topic": "TC3 · B01 학교생활",
+      "kr": "과목",
+      "vi": "Môn học",
+      "note": "Đếm bằng số thuần Hàn: 두 과목"
+    },
+    {
+      "id": "tc3_020",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "송별회",
+      "vi": "Tiệc chia tay",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_021",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "송년회",
+      "vi": "Tiệc tất niên",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_022",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "야유회",
+      "vi": "Buổi dã ngoại tập thể",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_023",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "동호회",
+      "vi": "Hội nhóm chung sở thích",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_024",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "동창회",
+      "vi": "Buổi họp lớp cũ",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_025",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "회식",
+      "vi": "Liên hoan công ty",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_026",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "취소",
+      "vi": "Sự hủy bỏ",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_027",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "변경",
+      "vi": "Sự thay đổi",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_028",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "회비",
+      "vi": "Hội phí",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_029",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "연락",
+      "vi": "Liên lạc",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_030",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "부탁을 들어주다",
+      "vi": "Nhận lời / giúp theo nhờ vả",
+      "note": "Trái nghĩa: 거절하다 (từ chối)"
+    },
+    {
+      "id": "tc3_031",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "거절하다",
+      "vi": "Từ chối",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_032",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "도움을 청하다",
+      "vi": "Nhờ giúp đỡ",
+      "note": "Trung cấp 3 · Bài 02"
+    },
+    {
+      "id": "tc3_033",
+      "tier": 1,
+      "topic": "TC3 · B02 대인 관계",
+      "kr": "안부",
+      "vi": "Lời hỏi thăm sức khỏe",
+      "note": "안부를 묻다 / 전하다"
+    },
+    {
+      "id": "tc3_034",
+      "tier": 1,
+      "topic": "TC3 · B03 건강",
+      "kr": "안색",
+      "vi": "Sắc mặt",
+      "note": "안색이 좋다 / 안 좋다"
+    },
+    {
+      "id": "tc3_035",
+      "tier": 1,
+      "topic": "TC3 · B03 건강",
+      "kr": "피로",
+      "vi": "Sự mệt mỏi",
+      "note": "피로가 쌓이다 (tích tụ mệt mỏi)"
+    },
+    {
+      "id": "tc3_036",
+      "tier": 1,
+      "topic": "TC3 · B03 건강",
+      "kr": "휴가",
+      "vi": "Kỳ nghỉ phép",
+      "note": "Trung cấp 3 · Bài 03"
+    },
+    {
+      "id": "tc3_037",
+      "tier": 1,
+      "topic": "TC3 · B03 건강",
+      "kr": "스트레스",
+      "vi": "Căng thẳng / stress",
+      "note": "스트레스를 해소하다 / 풀다"
+    },
+    {
+      "id": "tc3_038",
+      "tier": 1,
+      "topic": "TC3 · B03 건강",
+      "kr": "건강을 유지하다",
+      "vi": "Duy trì sức khỏe",
+      "note": "Trung cấp 3 · Bài 03"
+    },
+    {
+      "id": "tc3_039",
+      "tier": 1,
+      "topic": "TC3 · B03 건강",
+      "kr": "휴식을 취하다",
+      "vi": "Nghỉ ngơi",
+      "note": "Trung cấp 3 · Bài 03"
+    },
+    {
+      "id": "tc3_040",
+      "tier": 1,
+      "topic": "TC3 · B03 건강",
+      "kr": "몸이 약하다",
+      "vi": "Sức khỏe yếu",
+      "note": "Trung cấp 3 · Bài 03"
+    },
+    {
+      "id": "tc3_041",
+      "tier": 1,
+      "topic": "TC3 · B04 쇼핑",
+      "kr": "영수증",
+      "vi": "Hóa đơn mua hàng",
+      "note": "Cần khi đổi/hoàn tiền"
+    },
+    {
+      "id": "tc3_042",
+      "tier": 1,
+      "topic": "TC3 · B04 쇼핑",
+      "kr": "환불",
+      "vi": "Hoàn tiền",
+      "note": "Trung cấp 3 · Bài 04"
+    },
+    {
+      "id": "tc3_043",
+      "tier": 1,
+      "topic": "TC3 · B04 쇼핑",
+      "kr": "배송료",
+      "vi": "Phí giao hàng",
+      "note": "Trung cấp 3 · Bài 04"
+    },
+    {
+      "id": "tc3_044",
+      "tier": 1,
+      "topic": "TC3 · B04 쇼핑",
+      "kr": "교환",
+      "vi": "Đổi hàng",
+      "note": "Trung cấp 3 · Bài 04"
+    },
+    {
+      "id": "tc3_045",
+      "tier": 1,
+      "topic": "TC3 · B04 쇼핑",
+      "kr": "구입하다",
+      "vi": "Mua sắm (văn viết)",
+      "note": "Đồng nghĩa trang trọng của 사다"
+    },
+    {
+      "id": "tc3_046",
+      "tier": 1,
+      "topic": "TC3 · B04 쇼핑",
+      "kr": "유행하다",
+      "vi": "Thịnh hành / hợp mốt",
+      "note": "Trung cấp 3 · Bài 04"
+    },
+    {
+      "id": "tc3_047",
+      "tier": 1,
+      "topic": "TC3 · B04 쇼핑",
+      "kr": "수선하다",
+      "vi": "Sửa (quần áo/đồ)",
+      "note": "Trung cấp 3 · Bài 04"
+    },
+    {
+      "id": "tc3_048",
+      "tier": 1,
+      "topic": "TC3 · B04 쇼핑",
+      "kr": "주의하다",
+      "vi": "Chú ý / cẩn thận",
+      "note": "Trung cấp 3 · Bài 04"
+    },
+    {
+      "id": "tc3_049",
+      "tier": 1,
+      "topic": "TC3 · B04 쇼핑",
+      "kr": "고장이 나다",
+      "vi": "Bị hỏng (máy móc)",
+      "note": "Trung cấp 3 · Bài 04"
+    },
+    {
+      "id": "tc3_050",
+      "tier": 1,
+      "topic": "TC3 · B04 쇼핑",
+      "kr": "얼룩이 생기다",
+      "vi": "Bị dính vết bẩn / ố",
+      "note": "Trung cấp 3 · Bài 04"
+    },
+    {
+      "id": "tc3_051",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "양념",
+      "vi": "Gia vị / nước sốt ướp",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_052",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "썰다",
+      "vi": "Thái / cắt",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_053",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "삶다",
+      "vi": "Luộc",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_054",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "굽다",
+      "vi": "Nướng / rán áp chảo",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_055",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "볶다",
+      "vi": "Xào / rang",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_056",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "담그다",
+      "vi": "Muối (kim chi) / ngâm",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_057",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "찌다",
+      "vi": "Hấp / đồ",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_058",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "튀기다",
+      "vi": "Chiên ngập dầu",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_059",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "풍부하다",
+      "vi": "Phong phú / dồi dào",
+      "note": "영양이 풍부하다"
+    },
+    {
+      "id": "tc3_060",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "섭취하다",
+      "vi": "Hấp thụ / nạp vào cơ thể",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_061",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "먹음직스럽다",
+      "vi": "Trông ngon miệng",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_062",
+      "tier": 1,
+      "topic": "TC3 · B05 요리",
+      "kr": "간을 보다",
+      "vi": "Nêm thử gia vị",
+      "note": "Trung cấp 3 · Bài 05"
+    },
+    {
+      "id": "tc3_063",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "잔돈",
+      "vi": "Tiền lẻ",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_064",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "수수료",
+      "vi": "Phí dịch vụ / phí chuyển",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_065",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "신분증",
+      "vi": "Giấy tờ tùy thân",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_066",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "입금",
+      "vi": "Nạp / gửi tiền vào",
+      "note": "Trái nghĩa: 출금 (rút tiền)"
+    },
+    {
+      "id": "tc3_067",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "출금",
+      "vi": "Rút tiền",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_068",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "계좌 이체",
+      "vi": "Chuyển khoản",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_069",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "환전",
+      "vi": "Đổi ngoại tệ",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_070",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "잔액",
+      "vi": "Số dư tài khoản",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_071",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "대출",
+      "vi": "Khoản vay ngân hàng",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_072",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "자동이체",
+      "vi": "Trích nợ / chuyển tự động",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_073",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "통장을 개설하다",
+      "vi": "Mở sổ tài khoản ngân hàng",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_074",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "적금을 들다",
+      "vi": "Gửi tiết kiệm định kỳ",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_075",
+      "tier": 1,
+      "topic": "TC3 · B06 은행",
+      "kr": "공과금을 내다",
+      "vi": "Đóng tiền điện nước/công ích",
+      "note": "Trung cấp 3 · Bài 06"
+    },
+    {
+      "id": "tc3_076",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "활발하다",
+      "vi": "Hoạt bát / năng nổ",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_077",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "명랑하다",
+      "vi": "Vui vẻ / tươi sáng",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_078",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "입이 무겁다",
+      "vi": "Kín miệng / giữ bí mật tốt",
+      "note": "Thành ngữ Bài 07"
+    },
+    {
+      "id": "tc3_079",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "적극적이다",
+      "vi": "Tích cực / chủ động",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_080",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "차분하다",
+      "vi": "Điềm tĩnh / trầm tĩnh",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_081",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "내성적이다",
+      "vi": "Hướng nội",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_082",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "유능하다",
+      "vi": "Có năng lực / tài giỏi",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_083",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "발이 넓다",
+      "vi": "Quan hệ rộng rãi",
+      "note": "Thành ngữ Bài 07"
+    },
+    {
+      "id": "tc3_084",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "사교적이다",
+      "vi": "Hòa đồng / giỏi giao tiếp",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_085",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "책임감이 강하다",
+      "vi": "Tinh thần trách nhiệm cao",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_086",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "재주가 많다",
+      "vi": "Nhiều tài lẻ / khéo tay",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_087",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "고집이 세다",
+      "vi": "Cứng đầu / bảo thủ",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_088",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "신중하다",
+      "vi": "Thận trọng / kỹ tính",
+      "note": "Trung cấp 3 · Bài 07"
+    },
+    {
+      "id": "tc3_089",
+      "tier": 1,
+      "topic": "TC3 · B07 성격",
+      "kr": "콧대가 높다",
+      "vi": "Kiêu căng / tự phụ",
+      "note": "Thành ngữ Bài 07"
+    }
+  ]
+}

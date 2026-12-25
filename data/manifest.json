@@ -1,7 +1,16 @@
 {
-  "version": "4.0.0",
-  "updatedAt": "2026-12-24",
+  "version": "5.0.0",
+  "updatedAt": "2026-12-25",
   "packs": [
+    {
+      "id": "pack_trung_cap_3_b01_07",
+      "title": "Trung cấp 3 · Bài 01–07 (GT Tổng hợp)",
+      "file": "data/trung_cap_3_b01_07.json",
+      "kind": "grammar",
+      "tier": 1,
+      "track": "TOPIK_II",
+      "description": "21 câu ngữ pháp/từ vựng + 89 thẻ flashcard từ Bài 01–07 (Bai Tap GT Tieng Han Tong Hop - Trung Cap 3.pdf). Bài 08–15 chưa trích xuất."
+    },
     {
       "id": "pack_grammar_pdf1",
       "title": "Ngữ pháp PDF 200 câu (Đợt 1)",
@@ -180,7 +189,7 @@
     },
     {
       "id": "vocab_09",
-      "title": "Từ vựng 09 · TOPIK I (1–2) (1601–1800)",
+      "title": "Từ vựng 09 · TOPIK II (3–4) (1601–1800)",
       "file": "data/vocab/vocab_09.json",
       "kind": "vocab",
       "tier": 1,
@@ -189,11 +198,11 @@
       "count": 200,
       "sizeKb": 61.8,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (61.8 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (61.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_10",
-      "title": "Từ vựng 10 · TOPIK I (1–2) (1801–2000)",
+      "title": "Từ vựng 10 · TOPIK II (3–4) (1801–2000)",
       "file": "data/vocab/vocab_10.json",
       "kind": "vocab",
       "tier": 1,
@@ -202,11 +211,11 @@
       "count": 200,
       "sizeKb": 58.6,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (58.6 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (58.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_11",
-      "title": "Từ vựng 11 · TOPIK I (1–2) (2001–2200)",
+      "title": "Từ vựng 11 · TOPIK II (3–4) (2001–2200)",
       "file": "data/vocab/vocab_11.json",
       "kind": "vocab",
       "tier": 1,
@@ -215,11 +224,11 @@
       "count": 200,
       "sizeKb": 55.2,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (55.2 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (55.2 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_12",
-      "title": "Từ vựng 12 · TOPIK I (1–2) (2201–2400)",
+      "title": "Từ vựng 12 · TOPIK II (3–4) (2201–2400)",
       "file": "data/vocab/vocab_12.json",
       "kind": "vocab",
       "tier": 1,
@@ -228,11 +237,11 @@
       "count": 200,
       "sizeKb": 60.3,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (60.3 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (60.3 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_13",
-      "title": "Từ vựng 13 · TOPIK I (1–2) (2401–2600)",
+      "title": "Từ vựng 13 · TOPIK II (3–4) (2401–2600)",
       "file": "data/vocab/vocab_13.json",
       "kind": "vocab",
       "tier": 1,
@@ -241,11 +250,11 @@
       "count": 200,
       "sizeKb": 56.7,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (56.7 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (56.7 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_14",
-      "title": "Từ vựng 14 · TOPIK I (1–2) (2601–2800)",
+      "title": "Từ vựng 14 · TOPIK II (3–4) (2601–2800)",
       "file": "data/vocab/vocab_14.json",
       "kind": "vocab",
       "tier": 1,
@@ -254,11 +263,11 @@
       "count": 200,
       "sizeKb": 56.2,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (56.2 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (56.2 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_15",
-      "title": "Từ vựng 15 · TOPIK I (1–2) (2801–3000)",
+      "title": "Từ vựng 15 · TOPIK II (3–4) (2801–3000)",
       "file": "data/vocab/vocab_15.json",
       "kind": "vocab",
       "tier": 1,
@@ -267,11 +276,11 @@
       "count": 200,
       "sizeKb": 62.6,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (62.6 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (62.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_16",
-      "title": "Từ vựng 16 · TOPIK I (1–2) (3001–3200)",
+      "title": "Từ vựng 16 · TOPIK II (3–4) (3001–3200)",
       "file": "data/vocab/vocab_16.json",
       "kind": "vocab",
       "tier": 1,
@@ -280,11 +289,11 @@
       "count": 200,
       "sizeKb": 54.6,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (54.6 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (54.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_17",
-      "title": "Từ vựng 17 · TOPIK I (1–2) (3201–3400)",
+      "title": "Từ vựng 17 · TOPIK II (3–4) (3201–3400)",
       "file": "data/vocab/vocab_17.json",
       "kind": "vocab",
       "tier": 1,
@@ -293,11 +302,11 @@
       "count": 200,
       "sizeKb": 57.7,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (57.7 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (57.7 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_18",
-      "title": "Từ vựng 18 · TOPIK I (1–2) (3401–3600)",
+      "title": "Từ vựng 18 · TOPIK II (3–4) (3401–3600)",
       "file": "data/vocab/vocab_18.json",
       "kind": "vocab",
       "tier": 1,
@@ -306,11 +315,11 @@
       "count": 200,
       "sizeKb": 56.7,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (56.7 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (56.7 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_19",
-      "title": "Từ vựng 19 · TOPIK I (1–2) (3601–3800)",
+      "title": "Từ vựng 19 · TOPIK II (3–4) (3601–3800)",
       "file": "data/vocab/vocab_19.json",
       "kind": "vocab",
       "tier": 1,
@@ -319,11 +328,11 @@
       "count": 200,
       "sizeKb": 56.2,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (56.2 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (56.2 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_20",
-      "title": "Từ vựng 20 · TOPIK I (1–2) (3801–4000)",
+      "title": "Từ vựng 20 · TOPIK II (3–4) (3801–4000)",
       "file": "data/vocab/vocab_20.json",
       "kind": "vocab",
       "tier": 1,
@@ -332,11 +341,11 @@
       "count": 200,
       "sizeKb": 52.4,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (52.4 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (52.4 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_21",
-      "title": "Từ vựng 21 · TOPIK I (1–2) (4001–4200)",
+      "title": "Từ vựng 21 · TOPIK II (3–4) (4001–4200)",
       "file": "data/vocab/vocab_21.json",
       "kind": "vocab",
       "tier": 1,
@@ -345,11 +354,11 @@
       "count": 200,
       "sizeKb": 57.1,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (57.1 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (57.1 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_22",
-      "title": "Từ vựng 22 · TOPIK I (1–2) (4201–4400)",
+      "title": "Từ vựng 22 · TOPIK II (3–4) (4201–4400)",
       "file": "data/vocab/vocab_22.json",
       "kind": "vocab",
       "tier": 1,
@@ -358,11 +367,11 @@
       "count": 200,
       "sizeKb": 57.4,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (57.4 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (57.4 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_23",
-      "title": "Từ vựng 23 · TOPIK I (1–2) (4401–4600)",
+      "title": "Từ vựng 23 · TOPIK II (3–4) (4401–4600)",
       "file": "data/vocab/vocab_23.json",
       "kind": "vocab",
       "tier": 1,
@@ -371,11 +380,11 @@
       "count": 200,
       "sizeKb": 59.4,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (59.4 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (59.4 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_24",
-      "title": "Từ vựng 24 · TOPIK I (1–2) (4601–4800)",
+      "title": "Từ vựng 24 · TOPIK II (3–4) (4601–4800)",
       "file": "data/vocab/vocab_24.json",
       "kind": "vocab",
       "tier": 1,
@@ -384,11 +393,11 @@
       "count": 200,
       "sizeKb": 57.8,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (57.8 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (57.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_25",
-      "title": "Từ vựng 25 · TOPIK I (1–2) (4801–5000)",
+      "title": "Từ vựng 25 · TOPIK II (3–4) (4801–5000)",
       "file": "data/vocab/vocab_25.json",
       "kind": "vocab",
       "tier": 1,
@@ -397,11 +406,11 @@
       "count": 200,
       "sizeKb": 55.6,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (55.6 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (55.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_26",
-      "title": "Từ vựng 26 · TOPIK I (1–2) (5001–5200)",
+      "title": "Từ vựng 26 · TOPIK II (3–4) (5001–5200)",
       "file": "data/vocab/vocab_26.json",
       "kind": "vocab",
       "tier": 1,
@@ -410,11 +419,11 @@
       "count": 200,
       "sizeKb": 58.8,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (58.8 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (58.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_27",
-      "title": "Từ vựng 27 · TOPIK I (1–2) (5201–5400)",
+      "title": "Từ vựng 27 · TOPIK II (3–4) (5201–5400)",
       "file": "data/vocab/vocab_27.json",
       "kind": "vocab",
       "tier": 1,
@@ -423,11 +432,11 @@
       "count": 200,
       "sizeKb": 56.6,
       "level": "TOPIK II (3-4)",
-      "description": "200 từ TOPIK I (1–2) (56.6 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (3–4) (56.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_28",
-      "title": "Từ vựng 28 · TOPIK I (1–2) (5401–5600)",
+      "title": "Từ vựng 28 · TOPIK II (5–6 cao cấp) (5401–5600)",
       "file": "data/vocab/vocab_28.json",
       "kind": "vocab",
       "tier": 1,
@@ -436,11 +445,11 @@
       "count": 200,
       "sizeKb": 56.8,
       "level": "TOPIK II (5-6 cao cấp)",
-      "description": "200 từ TOPIK I (1–2) (56.8 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (5–6 cao cấp) (56.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_29",
-      "title": "Từ vựng 29 · TOPIK I (1–2) (5601–5800)",
+      "title": "Từ vựng 29 · TOPIK II (5–6 cao cấp) (5601–5800)",
       "file": "data/vocab/vocab_29.json",
       "kind": "vocab",
       "tier": 1,
@@ -449,11 +458,11 @@
       "count": 200,
       "sizeKb": 62.3,
       "level": "TOPIK II (5-6 cao cấp)",
-      "description": "200 từ TOPIK I (1–2) (62.3 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (5–6 cao cấp) (62.3 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_30",
-      "title": "Từ vựng 30 · TOPIK I (1–2) (5801–6000)",
+      "title": "Từ vựng 30 · TOPIK II (5–6 cao cấp) (5801–6000)",
       "file": "data/vocab/vocab_30.json",
       "kind": "vocab",
       "tier": 1,
@@ -462,11 +471,11 @@
       "count": 200,
       "sizeKb": 62.4,
       "level": "TOPIK II (5-6 cao cấp)",
-      "description": "200 từ TOPIK I (1–2) (62.4 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (5–6 cao cấp) (62.4 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_31",
-      "title": "Từ vựng 31 · TOPIK I (1–2) (6001–6200)",
+      "title": "Từ vựng 31 · TOPIK II (5–6 cao cấp) (6001–6200)",
       "file": "data/vocab/vocab_31.json",
       "kind": "vocab",
       "tier": 1,
@@ -475,11 +484,11 @@
       "count": 200,
       "sizeKb": 60.3,
       "level": "TOPIK II (5-6 cao cấp)",
-      "description": "200 từ TOPIK I (1–2) (60.3 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (5–6 cao cấp) (60.3 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_32",
-      "title": "Từ vựng 32 · TOPIK I (1–2) (6201–6400)",
+      "title": "Từ vựng 32 · TOPIK II (5–6 cao cấp) (6201–6400)",
       "file": "data/vocab/vocab_32.json",
       "kind": "vocab",
       "tier": 1,
@@ -488,11 +497,11 @@
       "count": 200,
       "sizeKb": 56.9,
       "level": "TOPIK II (5-6 cao cấp)",
-      "description": "200 từ TOPIK I (1–2) (56.9 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (5–6 cao cấp) (56.9 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_33",
-      "title": "Từ vựng 33 · TOPIK I (1–2) (6401–6600)",
+      "title": "Từ vựng 33 · TOPIK II (5–6 cao cấp) (6401–6600)",
       "file": "data/vocab/vocab_33.json",
       "kind": "vocab",
       "tier": 1,
@@ -501,11 +510,11 @@
       "count": 200,
       "sizeKb": 57.7,
       "level": "TOPIK II (5-6 cao cấp)",
-      "description": "200 từ TOPIK I (1–2) (57.7 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (5–6 cao cấp) (57.7 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_34",
-      "title": "Từ vựng 34 · TOPIK I (1–2) (6601–6800)",
+      "title": "Từ vựng 34 · TOPIK II (5–6 cao cấp) (6601–6800)",
       "file": "data/vocab/vocab_34.json",
       "kind": "vocab",
       "tier": 1,
@@ -514,11 +523,11 @@
       "count": 200,
       "sizeKb": 57.5,
       "level": "TOPIK II (5-6 cao cấp)",
-      "description": "200 từ TOPIK I (1–2) (57.5 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (5–6 cao cấp) (57.5 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_35",
-      "title": "Từ vựng 35 · TOPIK I (1–2) (6801–7000)",
+      "title": "Từ vựng 35 · TOPIK II (5–6 cao cấp) (6801–7000)",
       "file": "data/vocab/vocab_35.json",
       "kind": "vocab",
       "tier": 1,
@@ -527,11 +536,11 @@
       "count": 200,
       "sizeKb": 55.8,
       "level": "TOPIK II (5-6 cao cấp)",
-      "description": "200 từ TOPIK I (1–2) (55.8 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (5–6 cao cấp) (55.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_36",
-      "title": "Từ vựng 36 · TOPIK I (1–2) (7001–7200)",
+      "title": "Từ vựng 36 · TOPIK II (5–6 cao cấp) (7001–7200)",
       "file": "data/vocab/vocab_36.json",
       "kind": "vocab",
       "tier": 1,
@@ -540,11 +549,11 @@
       "count": 200,
       "sizeKb": 55.8,
       "level": "TOPIK II (5-6 cao cấp)",
-      "description": "200 từ TOPIK I (1–2) (55.8 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "200 từ TOPIK II (5–6 cao cấp) (55.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
       "id": "vocab_37",
-      "title": "Từ vựng 37 · TOPIK I (1–2) (7201–7238)",
+      "title": "Từ vựng 37 · TOPIK II (5–6 cao cấp) (7201–7238)",
       "file": "data/vocab/vocab_37.json",
       "kind": "vocab",
       "tier": 1,
@@ -553,7 +562,7 @@
       "count": 38,
       "sizeKb": 10.7,
       "level": "TOPIK II (5-6 cao cấp)",
-      "description": "38 từ TOPIK I (1–2) (10.7 KB, tải khi chạm & lưu IndexedDB)."
+      "description": "38 từ TOPIK II (5–6 cao cấp) (10.7 KB, tải khi chạm & lưu IndexedDB)."
     }
   ]
 }
