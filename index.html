@@ -2640,6 +2640,107 @@
     cursor: pointer;
   }
 
+
+  /* === v11: Phản xạ 3 giây + Đóng băng chuỗi (Streak Freeze) === */
+  .v11-reflex-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .v11-reflex-toggle {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(248,113,113,0.4);
+    background: rgba(248,113,113,0.08);
+    color: var(--text, #f5f7fa);
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 40px;
+    touch-action: manipulation;
+  }
+  .v11-reflex-toggle.active {
+    background: linear-gradient(135deg, #dc2626, #f97316);
+    border-color: transparent;
+    color: #fff;
+  }
+  .v11-reflex-bar-wrap {
+    width: 100%;
+    height: 8px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 14px 0 8px;
+  }
+  .v11-reflex-bar {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, #ef4444, #f97316);
+    transform-origin: left center;
+    transition: transform 3s linear;
+  }
+  .v11-reflex-bar.run { transform: scaleX(0); }
+  .v11-reflex-answer {
+    margin-top: 12px;
+    padding: 14px;
+    border-radius: 14px;
+    background: rgba(34,197,94,0.12);
+    border: 1px solid rgba(34,197,94,0.35);
+    text-align: center;
+  }
+  .v11-reflex-kr {
+    font-size: 28px;
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: -0.02em;
+  }
+  .v11-reflex-btns {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .v11-reflex-btns button {
+    flex: 1;
+    min-height: 46px;
+    border-radius: 14px;
+    font-size: 14px;
+    font-weight: 900;
+    border: none;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .v11-btn-miss { background: rgba(239,68,68,0.2); color: #fca5a5; border: 1px solid rgba(239,68,68,0.4) !important; }
+  .v11-btn-hit { background: linear-gradient(135deg, #16a34a, #22c55e); color: #fff; }
+  .v11-freeze-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .v11-freeze-btn {
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(56,189,248,0.45);
+    background: rgba(56,189,248,0.14);
+    color: #7dd3fc;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+    min-height: 36px;
+    touch-action: manipulation;
+  }
+  .v11-freeze-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
 </style>
 </head>
 <body>
@@ -2893,6 +2994,13 @@
         <span>Tổng XP: <strong id="prof-xp" style="color:var(--yellow)">0</strong></span>
         <span>Câu sai cần ôn: <strong id="prof-mistakes" style="color:var(--red)">0</strong></span>
       </div>
+      <div class="v11-freeze-row">
+        <div style="font-size:12px; font-weight:800; color:#bae6fd;">
+          ❄️ Vé đóng băng: <strong id="prof-freeze-count">0</strong>/2
+          <div style="font-size:11px; color:var(--muted); font-weight:600;" id="prof-freeze-avail">XP khả dụng: 0</div>
+        </div>
+        <button type="button" class="v11-freeze-btn" id="btn-buy-freeze">Đổi 1 vé (500 XP)</button>
+      </div>
     </div>
 
     <div class="card">
@@ -3096,6 +3204,58 @@
   </div>
 
 <script>
+
+  // === v11: Streak Freeze helper (pure & unit-testable) ===
+  function applyStreakWithFreeze(st, todayStr) {
+    if (!st.lastStudyDate) {
+      st.streak = 1;
+      st.lastStudyDate = todayStr;
+      return { usedFreeze: false, reset: false };
+    }
+    if (st.lastStudyDate === todayStr) return { usedFreeze: false, reset: false };
+    const t0 = new Date(st.lastStudyDate + "T00:00:00Z").getTime();
+    const t1 = new Date(todayStr + "T00:00:00Z").getTime();
+    const diffDays = Math.round((t1 - t0) / 86400000);
+    if (diffDays <= 0) {
+      st.lastStudyDate = todayStr;
+      return { usedFreeze: false, reset: false };
+    }
+    if (diffDays === 1) {
+      st.streak = (Number(st.streak) || 0) + 1;
+      st.lastStudyDate = todayStr;
+      return { usedFreeze: false, reset: false };
+    }
+    if (diffDays === 2 && (Number(st.streakFreeze) || 0) >= 1) {
+      st.streakFreeze = (Number(st.streakFreeze) || 0) - 1;
+      st.streak = (Number(st.streak) || 0) + 1;
+      st.lastStudyDate = todayStr;
+      return { usedFreeze: true, reset: false };
+    }
+    st.streak = 1;
+    st.lastStudyDate = todayStr;
+    return { usedFreeze: false, reset: true };
+  }
+
+  function buyStreakFreeze() {
+    const fz = Math.min(2, Math.max(0, Number(state.streakFreeze) || 0));
+    const spent = Number(state.streakFreezeSpentXp) || 0;
+    const avail = Math.max(0, (Number(state.xp) || 0) - spent);
+    if (fz >= 2) { showToast("Bạn đang giữ tối đa 2/2 vé đóng băng."); return false; }
+    if (avail < 500) { showToast(`Cần 500 XP khả dụng (bạn đang có ${avail} XP).`); return false; }
+    state.streakFreeze = fz + 1;
+    state.streakFreezeSpentXp = spent + 500;
+    saveState();
+    renderProfile();
+    showToast(`❄️ Đã đổi 1 vé đóng băng! (${state.streakFreeze}/2 vé)`, "ok");
+    return true;
+  }
+
+  let qzReflexMode = false;
+  let qzReflexTick = null;
+  function clearQzReflexTimer() {
+    if (qzReflexTick) { clearTimeout(qzReflexTick); qzReflexTick = null; }
+  }
+
 
   function stripHanja(str) {
     if (str == null) return "";
@@ -3665,6 +3825,8 @@
     score: 20.0,         // TOPIK starting level
     streak: 0,
     lastStudyDate: "",
+    streakFreeze: 0,
+    streakFreezeSpentXp: 0,
     weekLit: [],         // [0..6] Mon..Sun
     completedStages: [], // stage IDs
     mistakes: [],
@@ -4413,6 +4575,17 @@
     document.getElementById("prof-streak").textContent = state.streak;
     document.getElementById("prof-xp").textContent = state.xp;
     document.getElementById("prof-mistakes").textContent = state.mistakes.length;
+    const fzCnt = Math.min(2, Math.max(0, Number(state.streakFreeze) || 0));
+    const fzAvail = Math.max(0, (Number(state.xp) || 0) - (Number(state.streakFreezeSpentXp) || 0));
+    const fzCntEl = document.getElementById("prof-freeze-count");
+    const fzAvailEl = document.getElementById("prof-freeze-avail");
+    const fzBtnEl = document.getElementById("btn-buy-freeze");
+    if (fzCntEl) fzCntEl.textContent = fzCnt;
+    if (fzAvailEl) fzAvailEl.textContent = `XP khả dụng: ${fzAvail}`;
+    if (fzBtnEl) {
+      fzBtnEl.disabled = (fzCnt >= 2 || fzAvail < 500);
+      fzBtnEl.textContent = fzCnt >= 2 ? "Đã tối đa (2/2)" : "Đổi 1 vé (500 XP)";
+    }
     document.getElementById("btn-sound-toggle").textContent = state.sound ? "🔊 Âm thanh: BẬT" : "🔇 Âm thanh: TẮT";
     const unlockBtn = document.getElementById("btn-toggle-unlock-all");
     if (unlockBtn) {
@@ -5008,8 +5181,10 @@
     const dow = (new Date().getDay() + 6) % 7; // Mon=0..Sun=6
     if (!state.weekLit.includes(dow)) state.weekLit.push(dow);
     if (state.lastStudyDate !== today) {
-      state.streak += 1;
-      state.lastStudyDate = today;
+      const _res = applyStreakWithFreeze(state, today);
+      if (_res.usedFreeze) {
+        showToast(`❄️ Đã tự dùng 1 vé đóng băng để giữ chuỗi ${state.streak} ngày!`, "ok");
+      }
     }
     saveState();
 
@@ -5635,7 +5810,7 @@
   let qzCorrect = 0;
   let qzTimer = null;
 
-  function clearQzTimer() {
+  function clearQzTimer() { clearQzReflexTimer();
     if (qzTimer) {
       clearTimeout(qzTimer);
       qzTimer = null;
@@ -5670,6 +5845,12 @@
           <div class="batch-pills" id="qz-batch-pills">
             ${[10, 20, 50, 200].map((n) => `<button type="button" class="batch-pill ${qzBatchSize === n ? "active" : ""}" data-batch="${n}">${n === 200 ? "200 (trọn)" : n + " câu"}</button>`).join("")}
           </div>
+          <div class="v11-reflex-row">
+            <button type="button" class="v11-reflex-toggle ${qzReflexMode ? "active" : ""}" id="btn-qz-reflex">
+              <span>⚡ Phản xạ 3 giây (tự đọc to tiếng Hàn)</span>
+              <span>${qzReflexMode ? "BẬT" : "TẮT"}</span>
+            </button>
+          </div>
         </div>
         <div class="qz-start-row">
           <button class="btn btn-primary" id="btn-qz-start" type="button" ${active.total === 0 ? "disabled" : ""}>
@@ -5692,6 +5873,11 @@
         qzBatchSize = Number(btn.dataset.batch) || 20;
         openQzIntro();
       });
+    });
+    const reflexBtn = document.getElementById("btn-qz-reflex");
+    if (reflexBtn) reflexBtn.addEventListener("click", () => {
+      qzReflexMode = !qzReflexMode;
+      openQzIntro();
     });
     const startBtn = document.getElementById("btn-qz-start");
     if (startBtn) startBtn.addEventListener("click", startQuizletLearn);
@@ -5757,6 +5943,66 @@
 
     qzProgress.style.width = Math.round((qzIndex / Math.max(1, qzQueue.length)) * 100) + "%";
     qzCounter.textContent = `${qzIndex + 1} / ${qzQueue.length}`;
+
+    if (qzReflexMode) {
+      const krClean = stripHanja(item.kr);
+      const viClean = stripHanja(item.vi);
+      const noteClean = stripHanja(item.note || "");
+      qzContent.innerHTML = `
+        <div class="qz-prompt-card">
+          <small>⚡ PHẢN XẠ 3 GIÂY • ${escapeHtml(item.topic || "TẦNG " + (item.tier || 1))}</small>
+          <div class="qz-prompt-vi">${escapeHtml(viClean)}</div>
+          <div class="v11-reflex-bar-wrap"><div class="v11-reflex-bar" id="v11-reflex-bar"></div></div>
+          <div id="v11-reflex-status" style="font-size:12px; color:var(--muted); margin-top:4px;">Đọc to tiếng Hàn trước khi hết 3 giây...</div>
+          <div id="v11-reflex-reveal" style="display:none;">
+            <div class="v11-reflex-answer">
+              <div class="v11-reflex-kr">${escapeHtml(krClean)}</div>
+              ${noteClean ? `<div style="font-size:12px; color:#bbf7d0; margin-top:6px;">${escapeHtml(noteClean)}</div>` : ""}
+            </div>
+            <div class="v11-reflex-btns">
+              <button type="button" class="v11-btn-miss" id="v11-reflex-miss">Chưa bật ra</button>
+              <button type="button" class="v11-btn-hit" id="v11-reflex-hit">Đọc được ✓</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-sm" id="v11-reflex-skip" style="margin-top:12px;">Hiện đáp án ngay</button>
+        </div>
+      `;
+      let revealed = false;
+      const revealNow = () => {
+        if (revealed) return;
+        revealed = true;
+        clearQzReflexTimer();
+        const rev = document.getElementById("v11-reflex-reveal");
+        const stEl = document.getElementById("v11-reflex-status");
+        const sk = document.getElementById("v11-reflex-skip");
+        if (rev) rev.style.display = "block";
+        if (stEl) stEl.textContent = "Đã hết 3 giây — tự chấm phản xạ của bạn:";
+        if (sk) sk.style.display = "none";
+        try { if (typeof speakKr === "function") speakKr(krClean, 0.95); } catch (_) {}
+      };
+      requestAnimationFrame(() => {
+        const bar = document.getElementById("v11-reflex-bar");
+        if (bar) bar.classList.add("run");
+      });
+      qzReflexTick = setTimeout(revealNow, 3000);
+      const skipBtn = document.getElementById("v11-reflex-skip");
+      if (skipBtn) skipBtn.addEventListener("click", revealNow);
+      const missBtn = document.getElementById("v11-reflex-miss");
+      if (missBtn) missBtn.addEventListener("click", () => {
+        sfxBad();
+        qzQueue.push(item);
+        qzIndex += 1;
+        renderQzQuestion();
+      });
+      const hitBtn = document.getElementById("v11-reflex-hit");
+      if (hitBtn) hitBtn.addEventListener("click", () => {
+        sfxOk(2);
+        qzCorrect += 1;
+        qzIndex += 1;
+        renderQzQuestion();
+      });
+      return;
+    }
 
     qzContent.innerHTML = `
       <div class="qz-prompt-card">
@@ -7584,6 +7830,10 @@
           const m = document.getElementById("v9-wongo-modal");
           if (m) { m.classList.remove("open"); m.setAttribute("aria-hidden", "true"); }
         }
+        return;
+      }
+      if (t.closest("#btn-buy-freeze")) {
+        if (typeof buyStreakFreeze === "function") buyStreakFreeze();
         return;
       }
       if (t.closest("#sc-preview-close") || t.id === "sc-preview-modal") {
