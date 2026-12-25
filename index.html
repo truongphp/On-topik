@@ -2212,27 +2212,86 @@
   }
   .topic-chips {
     display: flex;
-    flex-wrap: nowrap;
-    gap: 6px;
-    overflow-x: auto;
-    padding-bottom: 4px;
+    flex-wrap: wrap;
+    gap: 7px;
+    max-height: 185px;
+    overflow-y: auto;
+    padding: 4px 2px 6px;
     -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
+    align-content: flex-start;
   }
-  .topic-chips::-webkit-scrollbar { display: none; }
   .topic-chip {
     flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
     border: 1.5px solid var(--border);
     background: var(--bg);
     color: var(--text);
-    border-radius: 99px;
-    padding: 6px 11px;
+    border-radius: 12px;
+    padding: 7px 10px;
     font-size: 12px;
     font-weight: 800;
     cursor: pointer;
     white-space: nowrap;
     font-family: inherit;
     transition: background 0.15s, border-color 0.15s;
+  }
+  .topic-lv {
+    font-size: 9.5px;
+    font-weight: 900;
+    padding: 2px 5px;
+    border-radius: 6px;
+    letter-spacing: 0.2px;
+    background: rgba(255,255,255,0.08);
+    color: #cbd5e1;
+  }
+  .topic-lv.lv1 { background: rgba(88,204,2,0.18); color: #8ee04e; }
+  .topic-lv.lv2 { background: rgba(28,176,246,0.2); color: #67d0ff; }
+  .topic-lv.lv3 { background: rgba(255,150,0,0.22); color: #ffc15a; }
+  .choice-btn {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: var(--bg);
+    color: #fff;
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    padding: 12px 14px;
+    font-size: 14.5px;
+    font-weight: 700;
+    line-height: 1.5;
+    font-family: inherit;
+    cursor: pointer;
+    word-break: keep-all;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .choice-btn:active { transform: scale(0.99); }
+  .choice-btn.selected {
+    border-color: var(--blue);
+    background: rgba(28,176,246,0.18);
+    color: #fff;
+  }
+  .mock-passage {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.7;
+    color: #eef3f7;
+    white-space: pre-line;
+    word-break: keep-all;
+    margin-bottom: 10px;
+  }
+  .mock-q-box {
+    background: rgba(255,200,0,0.1);
+    border: 1.5px solid rgba(255,200,0,0.45);
+    border-radius: 12px;
+    padding: 9px 11px;
+    font-size: 14px;
+    font-weight: 900;
+    color: #ffe27a;
+    line-height: 1.45;
+    margin-bottom: 12px;
+    word-break: keep-all;
   }
   .topic-chip.active {
     background: rgba(28,176,246,0.18);
@@ -5034,6 +5093,23 @@
   }
 
   // Dynamically builds topic groups and auto-splits topics > 200 cards into "Chủ đề 1", "Chủ đề 2"...
+  function getTopicLevelBadge(topicName, cards) {
+    if (!topicName || topicName === "Tất cả") return { text: "TỔNG HỢP", cls: "" };
+    if (/^TC3\b/i.test(topicName)) return { text: "TOPIK 3", cls: "lv2" };
+    if (/Q5[1-4]|Writing/i.test(topicName)) return { text: "TOPIK 4–5", cls: "lv3" };
+    if (/EPS/i.test(topicName)) return { text: "EPS", cls: "lv1" };
+    let maxTier = 1, sumTier = 0, cnt = 0;
+    for (const c of (cards || [])) {
+      const t = Number(c && c.tier) || 1;
+      if (t > maxTier) maxTier = t;
+      sumTier += t; cnt++;
+    }
+    const avg = cnt ? sumTier / cnt : 1;
+    if (avg >= 2.5 || maxTier === 3) return { text: "TOPIK 5–6", cls: "lv3" };
+    if (avg >= 1.5 || maxTier === 2) return { text: "TOPIK 3–4", cls: "lv2" };
+    return { text: "TOPIK 1–2", cls: "lv1" };
+  }
+
   function buildTopicChunks(onlyUnlocked) {
     const base = getFilteredBaseCards(onlyUnlocked);
     const byTopic = new Map();
@@ -5052,7 +5128,8 @@
       rangeText: `1–${base.length}`,
       cards: base,
       total: base.length,
-      mastered: allMastered
+      mastered: allMastered,
+      lv: getTopicLevelBadge("Tất cả", base)
     });
 
     for (const [topic, cards] of byTopic.entries()) {
@@ -5064,7 +5141,8 @@
           rangeText: `1–${cards.length}`,
           cards,
           total: cards.length,
-          mastered: cards.filter((c) => isCardMastered(c.id)).length
+          mastered: cards.filter((c) => isCardMastered(c.id)).length,
+          lv: getTopicLevelBadge(topic, cards)
         });
       } else {
         const parts = Math.ceil(cards.length / CHUNK_SIZE);
@@ -5079,7 +5157,8 @@
             rangeText: `${startNo}–${endNo}`,
             cards: slice,
             total: slice.length,
-            mastered: slice.filter((c) => isCardMastered(c.id)).length
+            mastered: slice.filter((c) => isCardMastered(c.id)).length,
+            lv: getTopicLevelBadge(topic, slice)
           });
         }
       }
@@ -5128,7 +5207,7 @@
           </div>
           <div class="chunk-progress-bar"><span style="width:${pct}%"></span></div>
           <div class="topic-chips" id="srs-topic-chips">
-            ${chunks.map((ch) => `<button type="button" class="topic-chip ${ch.key === active.key ? "active" : ""}" data-chunk="${escapeHtml(ch.key)}">${escapeHtml(ch.label)}<small>${ch.mastered}/${ch.total}</small></button>`).join("")}
+            ${chunks.map((ch) => `<button type="button" class="topic-chip ${ch.key === active.key ? "active" : ""}" data-chunk="${escapeHtml(ch.key)}">${escapeHtml(ch.label)}${ch.lv ? `<span class="topic-lv ${ch.lv.cls}">${escapeHtml(ch.lv.text)}</span>` : ""}<small>${ch.mastered}/${ch.total}</small></button>`).join("")}
           </div>
           <div class="chunk-label" style="margin-top:2px;"><span>Chế độ lọc</span><span></span></div>
           <div class="batch-pills" id="srs-mode-pills">
@@ -5402,7 +5481,7 @@
           </div>
           <div class="chunk-progress-bar"><span style="width:${pct}%"></span></div>
           <div class="topic-chips" id="qz-topic-chips">
-            ${chunks.map((ch) => `<button type="button" class="topic-chip ${ch.key === active.key ? "active" : ""}" data-chunk="${escapeHtml(ch.key)}">${escapeHtml(ch.label)}<small>${ch.total}</small></button>`).join("")}
+            ${chunks.map((ch) => `<button type="button" class="topic-chip ${ch.key === active.key ? "active" : ""}" data-chunk="${escapeHtml(ch.key)}">${escapeHtml(ch.label)}${ch.lv ? `<span class="topic-lv ${ch.lv.cls}">${escapeHtml(ch.lv.text)}</span>` : ""}<small>${ch.total}</small></button>`).join("")}
           </div>
           <div class="chunk-label" style="margin-top:2px;"><span>Số câu mỗi vòng</span><span></span></div>
           <div class="batch-pills" id="qz-batch-pills">
@@ -6804,15 +6883,25 @@
     ).join("");
     const choicesHtml = q.options.map((c, ci) => {
       const sel = chosen[idx] === ci;
-      return `<button type="button" class="choice-btn ${sel ? "selected" : ""}" data-ci="${ci}" style="margin-bottom:8px;width:100%;text-align:left;${sel ? "border-color:var(--blue);background:rgba(28,176,246,0.16);" : ""}">${escapeHtml(stripHtml(c))}</button>`;
+      return `<button type="button" class="choice-btn ${sel ? "selected" : ""}" data-ci="${ci}" style="margin-bottom:8px;">${escapeHtml(stripHtml(c))}</button>`;
     }).join("");
     const answeredCount = chosen.filter((x) => x >= 0).length;
+    const rawPrompt = stripHtml(q.prompt || "").trim();
+    let passageText = rawPrompt;
+    let questionText = "";
+    const qMatch = rawPrompt.match(/([\s\S]+?)\s+((?:윗글|다음|이 글|빈칸|밑줄)[^.?!]*고르십시오\.?|[^.?!]*알맞은 것을 고르십시오\.?|[^.?!]*무엇입니까\??)$/);
+    if (qMatch && qMatch[1].trim().length >= 25) {
+      passageText = qMatch[1].trim();
+      questionText = qMatch[2].trim();
+    }
 
     document.getElementById("mock-body").innerHTML = `
       <div class="exam-pills">${pills}</div>
       <div class="card">
-        <div style="font-size:11.5px;color:var(--muted);font-weight:800;margin-bottom:6px;">Câu ${idx + 1} / ${questions.length} • Đã chọn ${answeredCount}/${questions.length}</div>
-        <div style="font-size:16px;font-weight:800;line-height:1.5;margin-bottom:6px;">${escapeHtml(stripHtml(q.prompt))}</div>${q.hint ? `<div style="font-size:12px;color:var(--muted);margin-bottom:12px;">${escapeHtml(stripHtml(q.hint))}</div>` : `<div style="height:8px;"></div>`}
+        <div style="font-size:11.5px;color:var(--muted);font-weight:800;margin-bottom:8px;">Câu ${idx + 1} / ${questions.length} • Đã chọn ${answeredCount}/${questions.length}</div>
+        <div class="${questionText ? "mock-passage" : ""}" style="${questionText ? "" : "font-size:15.5px;font-weight:800;line-height:1.6;margin-bottom:8px;white-space:pre-line;word-break:keep-all;"}">${escapeHtml(passageText)}</div>
+        ${questionText ? `<div class="mock-q-box">❓ ${escapeHtml(questionText)}</div>` : ""}
+        ${q.hint ? `<div style="font-size:12px;color:var(--muted);margin-bottom:12px;">${escapeHtml(stripHtml(q.hint))}</div>` : `<div style="height:6px;"></div>`}
         ${choicesHtml}
       </div>
       <div style="display:flex;gap:8px;">
