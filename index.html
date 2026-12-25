@@ -2717,7 +2717,7 @@
           <span class="pi-chev">›</span>
         </button>
         <button class="profile-item" id="btn-change-track" type="button">
-          <div>Lộ trình ôn thi<span class="pi-sub">TOPIK II ↔ EPS + TOPIK</span></div>
+          <div>Lộ trình ôn thi<span class="pi-sub">TOPIK II ↔ EPS-TOPIK</span></div>
           <span class="pi-chev">›</span>
         </button>
         <button class="profile-item" id="btn-change-mode" type="button">
@@ -5968,48 +5968,77 @@
       return;
     }
 
+    let r, data;
     try {
-      const r = await fetch("./api/auth", {
+      r = await fetch("./api/auth", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ username, pin })
       });
-      const data = await r.json();
-      if (data.offline) {
-        auth = { username: username.toLowerCase(), displayName: username, pin };
-        saveAuth();
-        serverOnline = false;
-        lastSyncError = data.error || "Chưa kết nối được máy chủ.";
-        closeAuthModal();
-        updateSyncBadges();
-        showToast("Đã vào chế độ offline trên máy.");
-        return;
+      const rawText = await r.text();
+      try {
+        data = JSON.parse(rawText);
+      } catch {
+        throw new Error(`HTTP ${r.status} (phản hồi không phải JSON): ${rawText.slice(0, 80)}`);
       }
-      if (!data.ok) {
-        authErrorEl.textContent = data.error || "Đăng nhập thất bại.";
-        return;
-      }
-      serverOnline = true;
-      lastSyncError = "";
-      const prevUsername = auth ? auth.username : null;
-      const isSwitchingUser = Boolean(prevUsername && prevUsername !== data.user.usernameKey);
-      auth = { username: data.user.usernameKey, displayName: data.user.displayName, pin };
-      saveAuth();
+    } catch (netErr) {
+      const msg = netErr && netErr.message ? netErr.message : "Lỗi mạng không xác định";
+      serverOnline = false;
+      lastSyncError = `Lỗi /api/auth: ${msg}`;
+      authErrorEl.textContent = `Không kết nối được /api/auth (${msg}). Thử lại hoặc kiểm tra mạng.`;
+      updateSyncBadges();
+      showToast(`Lỗi kết nối đăng nhập: ${msg}`);
+      return;
+    }
 
+    if (data.offline) {
+      auth = { username: username.toLowerCase(), displayName: username, pin };
+      saveAuth();
+      serverOnline = false;
+      lastSyncError = data.error || "Chưa kết nối được máy chủ.";
+      closeAuthModal();
+      updateSyncBadges();
+      showToast("Đã vào chế độ offline trên máy.");
+      return;
+    }
+    if (!data.ok) {
+      authErrorEl.textContent = data.error || `Đăng nhập thất bại (HTTP ${r.status}).`;
+      return;
+    }
+
+    serverOnline = true;
+    lastSyncError = "";
+    const prevUsername = auth ? auth.username : null;
+    const isSwitchingUser = Boolean(prevUsername && prevUsername !== data.user.usernameKey);
+    auth = { username: data.user.usernameKey, displayName: data.user.displayName, pin };
+    saveAuth();
+
+    const normRemote = (rs) => {
+      const merged = { ...DEFAULT_STATE, ...(rs && typeof rs === "object" ? rs : {}) };
+      merged.srs = (merged.srs && typeof merged.srs === "object" && !Array.isArray(merged.srs)) ? merged.srs : {};
+      merged.peekedQs = (merged.peekedQs && typeof merged.peekedQs === "object" && !Array.isArray(merged.peekedQs)) ? merged.peekedQs : {};
+      merged.completedStages = Array.isArray(merged.completedStages) ? merged.completedStages : [];
+      merged.mistakes = Array.isArray(merged.mistakes) ? merged.mistakes : [];
+      merged.weekLit = Array.isArray(merged.weekLit) ? merged.weekLit : [];
+      merged.customStages = Array.isArray(merged.customStages) ? merged.customStages : [];
+      if (merged.track !== "topik" && merged.track !== "eps") merged.track = "topik";
+      merged.unlockedTier = Math.max(1, Math.min(3, Number(merged.unlockedTier) || 1));
+      return merged;
+    };
+
+    try {
       if (isSwitchingUser) {
-        // Chuyển sang tài khoản khác trên cùng máy -> KHÔNG mang XP/tiến trình của người cũ sang
         if (data.remoteState && typeof data.remoteState === "object") {
-          state = { ...DEFAULT_STATE, ...data.remoteState, srs: data.remoteState.srs || {} };
+          state = normRemote(data.remoteState);
         } else {
-          state = { ...DEFAULT_STATE, onboarded: true, mascot: state.mascot, track: state.track, mode: state.mode, srs: {}, completedStages: [], mistakes: [], weekLit: [], customStages: [] };
+          state = { ...DEFAULT_STATE, onboarded: true, mascot: state.mascot, track: state.track, mode: state.mode, srs: {}, peekedQs: {}, completedStages: [], mistakes: [], weekLit: [], customStages: [] };
         }
         saveState(true);
       } else if (data.remoteState && typeof data.remoteState === "object") {
-        // Cùng người dùng hoặc đăng nhập lần đầu từ bản khách -> giữ tiến trình cao hơn
         const localXp = Number(state.xp || 0);
         const remoteXp = Number(data.remoteState.xp || 0);
         if (remoteXp >= localXp) {
-          state = { ...DEFAULT_STATE, ...data.remoteState, srs: data.remoteState.srs || {} };
+          state = normRemote(data.remoteState);
           saveState(true);
         } else {
           await syncProgress(false);
@@ -6017,24 +6046,18 @@
       } else {
         await syncProgress(false);
       }
-
-      closeAuthModal();
-      renderAll();
-      updateSyncBadges();
-      if (typeof loadSocialFeed === "function") loadSocialFeed();
-      const _ag = document.getElementById("ai-grade-result"); if (_ag) _ag.innerHTML = "";
-      const _au = document.getElementById("ai-user-text"); if (_au) _au.value = "";
-      loadGroupBoard();
-      showToast(data.created ? `Tạo tài khoản "${auth.displayName}" thành công!` : `Chào mừng ${auth.displayName} quay lại!`);
-    } catch (err) {
-      auth = { username: username.toLowerCase(), displayName: username, pin };
-      saveAuth();
-      serverOnline = false;
-      lastSyncError = "Không gọi được /api/auth — đang lưu cục bộ.";
-      closeAuthModal();
-      updateSyncBadges();
-      showToast("Mất mạng hoặc chưa kết nối máy chủ — lưu cục bộ.");
+    } catch (syncErr) {
+      console.error("Post-login state error:", syncErr);
     }
+
+    closeAuthModal();
+    try { renderAll(); } catch (uiErr) { console.error("renderAll error:", uiErr); showToast("Đăng nhập OK nhưng lỗi vẽ giao diện: " + (uiErr?.message || "")); }
+    updateSyncBadges();
+    try { if (typeof loadSocialFeed === "function") loadSocialFeed(); } catch {}
+    const _ag = document.getElementById("ai-grade-result"); if (_ag) _ag.innerHTML = "";
+    const _au = document.getElementById("ai-user-text"); if (_au) _au.value = "";
+    try { loadGroupBoard(); } catch {}
+    showToast(data.created ? `Tạo tài khoản "${auth.displayName}" thành công!` : `Chào mừng ${auth.displayName} quay lại!`);
   }
 
   async function syncProgress(showNotify = false) {
