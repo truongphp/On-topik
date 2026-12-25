@@ -714,6 +714,7 @@
     font-weight: 800;
     line-height: 1.5;
     word-break: keep-all;
+    white-space: pre-line;
   }
   .prompt-hint {
     font-size: 12px;
@@ -1382,6 +1383,207 @@
     font-size: 13px;
     font-weight: 900;
   }
+  .pack-item-head > span:last-child {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  /* v6: 20-week Roadmap banner, Skip button, Duolingo-style word gloss tooltip */
+  .plan-strip {
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 16px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .plan-strip-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 900;
+  }
+  .plan-countdown {
+    color: var(--yellow);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .plan-slots {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    font-size: 10.5px;
+    color: var(--muted);
+    font-weight: 800;
+    text-align: center;
+  }
+  .plan-slots > div {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 5px 4px;
+  }
+  .plan-slots strong {
+    display: block;
+    color: #fff;
+    font-size: 11px;
+  }
+  .phase-header {
+    width: 100%;
+    max-width: 440px;
+    margin: 14px auto 6px;
+    padding: 8px 12px;
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 900;
+    color: var(--blue);
+  }
+  .phase-header .phase-time {
+    font-size: 10.5px;
+    color: var(--muted);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  /* v7: 2-Track Switcher (Chuyên ôn TOPIK II | Chuyên ôn EPS-TOPIK) */
+  .track-switcher {
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 16px;
+    padding: 5px;
+  }
+  .track-tab {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 900;
+    padding: 10px 8px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background .15s ease, color .15s ease, transform .1s ease;
+    white-space: nowrap;
+    text-align: center;
+  }
+  .track-tab:active { transform: scale(0.97); }
+  .track-tab.active-topik {
+    background: var(--blue);
+    color: #fff;
+    box-shadow: 0 3px 0 #1382bd;
+  }
+  .track-tab.active-eps {
+    background: var(--green);
+    color: #fff;
+    box-shadow: 0 3px 0 #3f8a00;
+  }
+  .phase-sub-note {
+    width: 100%;
+    max-width: 440px;
+    margin: -2px auto 10px;
+    padding: 6px 10px;
+    font-size: 11px;
+    color: var(--muted);
+    background: rgba(255,255,255,0.03);
+    border: 1px dashed var(--border);
+    border-radius: 10px;
+    line-height: 1.4;
+  }
+  .phase-note {
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto 8px;
+    padding: 6px 10px;
+    border-radius: 10px;
+    background: rgba(255, 200, 0, 0.08);
+    border: 1px dashed rgba(255, 200, 0, 0.45);
+    color: #ffe380;
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+  .node-skip-btn {
+    margin-top: 6px;
+    border: 1px solid rgba(255, 200, 0, 0.55);
+    background: rgba(255, 200, 0, 0.12);
+    color: var(--yellow);
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 900;
+    padding: 4px 9px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .node-skip-btn:active { transform: scale(0.96); }
+  .skip-banner {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(255, 200, 0, 0.16);
+    border: 1px solid rgba(255, 200, 0, 0.55);
+    color: var(--yellow);
+    font-size: 11.5px;
+    font-weight: 900;
+  }
+  .gloss-w {
+    border-bottom: 2px dotted rgba(28, 176, 246, 0.8);
+    cursor: pointer;
+    padding-bottom: 1px;
+    border-radius: 3px;
+    transition: background 0.12s ease;
+  }
+  .gloss-w:active, .gloss-w.active {
+    background: rgba(28, 176, 246, 0.24);
+  }
+  #gloss-pop {
+    position: fixed;
+    z-index: 9999;
+    max-width: 240px;
+    background: #1b2d35;
+    border: 2px solid var(--blue);
+    border-radius: 14px;
+    padding: 8px 11px;
+    color: #fff;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+    display: none;
+    font-size: 13px;
+    line-height: 1.35;
+  }
+  #gloss-pop.open { display: block; }
+  #gloss-pop .gp-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 3px;
+  }
+  #gloss-pop .gp-kr { font-weight: 900; color: var(--blue); font-size: 14px; }
+  #gloss-pop .gp-say {
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: #fff;
+    border-radius: 8px;
+    padding: 2px 6px;
+    font-size: 11px;
+    cursor: pointer;
+  }
+  #gloss-pop .gp-vi { color: #e9f6fc; font-weight: 700; }
   .pack-item-meta {
     font-size: 11.5px;
     color: var(--muted);
@@ -2960,24 +3162,57 @@
     { tier: 3, title: "Tầng 3 — TOPIK 5 (Lập luận cao cấp)", unlockHint: "Cấp 4 còn run mà đòi leo cấp 5 à? Pass bài thi 4→5 (≥80%) trước đi!" }
   ];
 
+  const ROADMAP_PHASES = [
+    // TOPIK II track (v8: Writing Q53 pulled up to GĐ 2; Q41–50 & Q54 moved to non-blocking Leo cấp 5 branch)
+    { track: "topik", phase: 1, title: "GĐ 1 · Trung cấp 3 & Nền TOPIK", time: "25/12 – 31/01 (5 tuần)", note: "📚 Ưu tiên thuộc sạch từ lõi Trung cấp 3 (Bài 01–07 đã nạp) + 200 từ lõi + 32 gốc Hán–Hàn trước khi cày đề. Bài 08–15 bổ sung sau." },
+    { track: "topik", phase: 2, title: "GĐ 2 · Trục chính khóa TOPIK 4", time: "15/02 – 31/03 (6 tuần)", note: "🏮 Giữ nhiệt Tết (01/02 – 14/02): 10–15p/ngày ôn SRS. 🎧 Nghe script trong app KHÔNG thay thế luyện tai — hãy nghe audio thật tối thiểu 15p/ngày." },
+    { track: "topik", phase: 3, title: "GĐ 3 · Đề mới & Tổng duyệt", time: "01/04 – T5/2027 (4–5 tuần)", note: "Tuần cuối trước thi: giảm 50% khối lượng, canh giờ làm bài, xem lại sổ bẫy & ngủ đủ." },
+    { track: "topik", phase: 4, title: "GĐ 4 · Nhánh Leo cấp 5 (Mở song song)", time: "Không khóa đường chính", note: "🔥 Bấm học bất cứ lúc nào khi đã vững Q1–30 & Q53 — không chặn tiến độ trục chính TOPIK 4." },
+    { track: "topik", phase: 5, title: "GĐ 5 · Vòng lặp sau tháng 3", time: "Tự động theo lỗi của bạn", note: "" },
+    // EPS-TOPIK track
+    { track: "eps", phase: 1, title: "EPS GĐ 1 · Khóa 3 lỗi nền", time: "Chống mất điểm oan", note: "Tập trung dứt điểm: N+안 하다, 밖에 + phủ định, số thuần Hàn & cặp Vì/Nên." },
+    { track: "eps", phase: 2, title: "EPS GĐ 2 · Bộ 60 bài Quyển 2", time: "Bài 31–43 thực chiến", note: "Công xưởng, an toàn lao động, luật lao động & 10 câu EPS trong bộ đề mới." },
+    { track: "eps", phase: 3, title: "EPS GĐ 3 · Vòng lặp câu khó", time: "Tự động theo lỗi của bạn", note: "" }
+  ];
+
   const CORE_STAGES = [
-    // Tầng 1 — Vững TOPIK 3
-    { id: "s1", tier: 1, track: "topik", icon: "⚖️", color: "blue", title: "Bẫy Vì / Nên", sub: "아서 vs 니까 vs 바람에 vs 덕분에", zigzag: "z-0" },
-    { id: "s2", tier: 1, track: "topik", icon: "💣", color: "orange", title: "Trị 3 lỗi nền", sub: "안, 밖에 & Số thuần Hàn", zigzag: "z-1" },
-    { id: "s3", tier: 1, track: "topik", icon: "⏱", color: "purple", title: "Bẫy Mục đích & Giờ", sub: "으러 vs 으려고, 기 전에, 는 동안", zigzag: "z-2" },
-    { id: "exam_3to4", tier: 1, track: "topik", icon: "🏆", color: "exam", title: "Thi Lên Cấp 3→4", sub: "Cổng khóa • Đạt ≥80% để mở Tầng 2", zigzag: "z-1", isExam: true, passScore: 80, unlocksTier: 2, sourceStages: ["s1", "s2", "s3"] },
+    // === TRACK 1: CHUYÊN ÔN TOPIK II ===
+    // GĐ 1 — Trung cấp 3 (Bài 01–07) + File nghe Drive + PDF 200 câu + Hán–Hàn
+    { id: "s_tc3_b01_04", phase: 1, tier: 1, track: "topik", icon: "📗", color: "green", title: "Trung cấp 3 · Bài 01–04", sub: "학교생활, 대인 관계, 건강, 쇼핑 (12 câu)", zigzag: "z-0", filter: { type: "stage", value: "s_tc3_b01_04" } },
+    { id: "s_tc3_b05_07", phase: 1, tier: 1, track: "topik", icon: "📘", color: "green", title: "Trung cấp 3 · Bài 05–07", sub: "요리, 은행, 성격 (9 câu)", zigzag: "z-1", filter: { type: "stage", value: "s_tc3_b05_07" } },
+    { id: "s_tc3_audio", phase: 1, tier: 1, track: "topik", icon: "🎧", color: "purple", title: "File nghe Trung cấp 3", sub: "Mở gói MP3 75.3 MB trên Google Drive", zigzag: "z-2", action: "openExternalUrl", url: "https://drive.google.com/file/d/1TDZaxGeLzkhG1KQhKrZtbp-xGEMYC-t2/view?usp=drivesdk", alwaysOpen: true },
+    { id: "s_g_pdf1", phase: 1, tier: 1, track: "topik", icon: "📑", color: "teal", title: "Ngữ pháp PDF (Đợt 1)", sub: "20 câu chuẩn Đọc 1–4 TOPIK II", zigzag: "z-1", filter: { type: "pack", value: "pack_grammar_pdf1" } },
+    { id: "s4", phase: 1, tier: 2, track: "topik", icon: "🧠", color: "teal", title: "Từ nối & Hán–Hàn", sub: "따라서, 반면에, 불구하고 + 32 gốc", zigzag: "z-0", filter: { type: "stage", value: "s4", coreOnly: true } },
 
-    // Tầng 2 — TOPIK 4
-    { id: "s4", tier: 2, track: "topik", icon: "🧠", color: "teal", title: "Từ nối & Hán–Hàn", sub: "따라서, 반면에, 불구하고", zigzag: "z-0" },
-    { id: "s5", tier: 2, track: "topik", icon: "📊", color: "blue", title: "Khuôn biểu đồ câu 53", sub: "대상으로, 에 비해, 차지하다, 나타났다", zigzag: "z-1" },
-    { id: "exam_4to5", tier: 2, track: "topik", icon: "👑", color: "exam", title: "Thi Lên Cấp 4→5", sub: "Cổng khóa • Đạt ≥80% để mở Tầng 3", zigzag: "z-2", isExam: true, passScore: 80, unlocksTier: 3, sourceStages: ["s4", "s5", "s1"] },
+    // GĐ 2 — Trục chính khóa TOPIK 4 (Q1–30, Writing Q53 kéo sớm, rồi Q31–40)
+    { id: "s_r96_1", phase: 2, tier: 2, track: "topik", icon: "📖", color: "blue", title: "Đọc Kỳ 96 · Q1–10", sub: "Ngữ pháp & Poster / Biểu đồ", zigzag: "z-0", filter: { type: "packSlice", pack: "topik_96_reading", start: 0, end: 10 } },
+    { id: "s_r96_2", phase: 2, tier: 2, track: "topik", icon: "📖", color: "blue", title: "Đọc Kỳ 96 · Q11–20", sub: "Nội dung đúng & Sắp xếp câu", zigzag: "z-1", filter: { type: "packSlice", pack: "topik_96_reading", start: 10, end: 20 } },
+    { id: "s_r96_3", phase: 2, tier: 2, track: "topik", icon: "📖", color: "purple", title: "Đọc Kỳ 96 · Q21–30", sub: "Thành ngữ & Ý chính", zigzag: "z-2", filter: { type: "packSlice", pack: "topik_96_reading", start: 20, end: 30 } },
+    { id: "s5", phase: 2, tier: 2, track: "topik", icon: "📊", color: "orange", title: "Writing Q53 (Biểu đồ)", sub: "Kéo sớm! Khuôn ăn 30 điểm: 증가, 감소", zigzag: "z-1", filter: { type: "writing53" } },
+    { id: "s_l83_1", phase: 2, tier: 2, track: "topik", icon: "🎧", color: "teal", title: "Nghe script 83 · Q1–10", sub: "Chuyển thể text & Hội thoại ngắn", zigzag: "z-0", filter: { type: "packSlice", pack: "topik_83_listening", start: 0, end: 10 } },
+    { id: "s_l83_2", phase: 2, tier: 2, track: "topik", icon: "🎧", color: "teal", title: "Nghe script 83 · Q11–20", sub: "Hành động & Ý chính", zigzag: "z-1", filter: { type: "packSlice", pack: "topik_83_listening", start: 10, end: 20 } },
+    { id: "s_l83_3", phase: 2, tier: 2, track: "topik", icon: "🎧", color: "green", title: "Nghe script 83 · Q21–30", sub: "Tình huống & Thái độ", zigzag: "z-2", filter: { type: "packSlice", pack: "topik_83_listening", start: 20, end: 30 } },
+    { id: "s_r96_4", phase: 2, tier: 2, track: "topik", icon: "📖", color: "purple", title: "Đọc Kỳ 96 · Q31–40", sub: "Điền chỗ trống & Logic", zigzag: "z-1", filter: { type: "packSlice", pack: "topik_96_reading", start: 30, end: 40 } },
+    { id: "s_l83_4", phase: 2, tier: 2, track: "topik", icon: "🎧", color: "orange", title: "Nghe script 83 · Q31–40", sub: "Lập luận & Phỏng vấn", zigzag: "z-0", filter: { type: "packSlice", pack: "topik_83_listening", start: 30, end: 40 } },
 
-    // Tầng 3 — TOPIK 5
-    { id: "s6", tier: 3, track: "topik", icon: "🔥", color: "red", title: "Lập luận câu 54 & Cao cấp", sub: "뿐만 아니라, 기 마련이다, 부작용", zigzag: "z-1" },
+    // GĐ 3 — Đề mới & Tổng duyệt Writing 51–54
+    { id: "s_mod_topik", phase: 3, tier: 2, track: "topik", icon: "📝", color: "blue", title: "Đề mới TOPIK II (30 câu)", sub: "Format kỳ 83–102 tổng hợp", zigzag: "z-0", filter: { type: "packTopikOnly", value: "pack_modern_exam_style" } },
+    { id: "s_w_official", phase: 3, tier: 2, track: "topik", icon: "🏛️", color: "purple", title: "Mẫu Writing 4 kỳ", sub: "16 đáp án chính thức Q51–54 (SRS)", zigzag: "z-1", action: "openPackSrs", packId: "pack_writing_official_4exams", alwaysOpen: true },
 
-    // Chặng phụ EPS (chỉ hiện khi chọn EPS + TOPIK)
-    { id: "e1", tier: 1, track: "eps", icon: "🦺", color: "green", title: "EPS: Công xưởng", sub: "An toàn lao động & biển báo", zigzag: "z-0" },
-    { id: "e2", tier: 1, track: "eps", icon: "📄", color: "pink", title: "EPS: Luật lao động", sub: "Hợp đồng, lương & tăng ca", zigzag: "z-2" }
+    // GĐ 4 — Nhánh Leo cấp 5 (mở song song, KHÔNG khóa đường chính)
+    { id: "s_r96_5", phase: 4, tier: 3, track: "topik", icon: "📖", color: "red", title: "Đọc Kỳ 96 · Q41–50", sub: "Đọc dài & Suy luận (Leo cấp 5)", zigzag: "z-0", filter: { type: "packSlice", pack: "topik_96_reading", start: 40, end: 50 }, alwaysOpen: true, badge: "LEO CẤP 5" },
+    { id: "s_l83_5", phase: 4, tier: 3, track: "topik", icon: "🎧", color: "red", title: "Nghe script 83 · Q41–50", sub: "Bài nói dài (Leo cấp 5)", zigzag: "z-1", filter: { type: "packSlice", pack: "topik_83_listening", start: 40, end: 50 }, alwaysOpen: true, badge: "LEO CẤP 5" },
+    { id: "s6", phase: 4, tier: 3, track: "topik", icon: "🔥", color: "red", title: "Writing Q54 (Nghị luận)", sub: "Khung 3 đoạn ăn 50 điểm (Leo cấp 5)", zigzag: "z-2", filter: { type: "writing54" }, alwaysOpen: true, badge: "LEO CẤP 5" },
+
+    // GĐ 5 — Vòng lặp câu khó & Hay sai (sau tháng 3)
+    { id: "s_weak_loop", phase: 5, tier: 1, track: "topik", icon: "🔁", color: "orange", title: "Vòng lặp câu khó & Sai", sub: "Ôn lại câu sai & câu bấm dịch nhiều", zigzag: "z-0", filter: { type: "weakLoop" }, alwaysOpen: true },
+
+    // === TRACK 2: CHUYÊN ÔN EPS-TOPIK ===
+    { id: "s2", phase: 1, tier: 1, track: "eps", icon: "💣", color: "orange", title: "Trị 3 lỗi nền", sub: "N+안 하다, 밖에 & Số thuần Hàn", zigzag: "z-0", filter: { type: "stage", value: "s2", coreOnly: true } },
+    { id: "s1", phase: 1, tier: 1, track: "eps", icon: "⚖️", color: "blue", title: "Bẫy Vì / Nên", sub: "아서 vs 니까 vs 바람에 vs 덕분에", zigzag: "z-1", filter: { type: "stage", value: "s1", coreOnly: true } },
+    { id: "s3", phase: 1, tier: 1, track: "eps", icon: "⏱", color: "purple", title: "Mục đích & Thời gian", sub: "으러 vs 으려고, 기 전에, 는 동안", zigzag: "z-2", filter: { type: "stage", value: "s3", coreOnly: true } },
+    { id: "s_eps_book2", phase: 2, tier: 1, track: "eps", icon: "🦺", color: "green", title: "Quyển 2 bài 31–43", sub: "Công xưởng, an toàn & luật lao động", zigzag: "z-1", filter: { type: "book2" } },
+    { id: "s_weak_loop_eps", phase: 3, tier: 1, track: "eps", icon: "🔁", color: "orange", title: "Vòng lặp câu khó & Sai", sub: "Ôn lại câu sai & câu bấm dịch nhiều", zigzag: "z-0", filter: { type: "weakLoop" }, alwaysOpen: true }
   ];
 
   // Ngân hàng Flashcard SRS & Quizlet Learn (bám sát Giáo trình 3 + Câu 53/54 + Hán–Hàn)
@@ -3048,7 +3283,7 @@
   const DEFAULT_STATE = {
     onboarded: false,
     mascot: "capy",      // capy | shark
-    track: "topik",      // topik | both
+    track: "topik",      // topik | eps
     mode: "hell",        // normal | hell
     xp: 0,
     score: 20.0,         // TOPIK starting level
@@ -3056,7 +3291,8 @@
     lastStudyDate: "",
     weekLit: [],         // [0..6] Mon..Sun
     completedStages: [], // stage IDs
-    mistakes: [],        // question IDs
+    mistakes: [],
+    peekedQs: {},        // question IDs
     customStages: [],    // { id, title, icon, color, items: [...] }
     unlockedTier: 1,     // 1 = TOPIK 3, 2 = TOPIK 4, 3 = TOPIK 5
     unlockAllDebug: false,
@@ -3075,6 +3311,7 @@
           const merged = { ...DEFAULT_STATE, ...parsed };
           merged.unlockedTier = Math.max(1, Math.min(3, Number(merged.unlockedTier) || 1));
           merged.unlockAllDebug = Boolean(merged.unlockAllDebug);
+          if (merged.track !== "topik" && merged.track !== "eps") merged.track = "topik";
           merged.srs = (merged.srs && typeof parsed.srs === "object" && !Array.isArray(parsed.srs)) ? parsed.srs : {};
           merged.completedStages = Array.isArray(merged.completedStages) ? merged.completedStages : [];
           merged.mistakes = Array.isArray(merged.mistakes) ? merged.mistakes : [];
@@ -3342,8 +3579,167 @@
     return { total: cards.length, due, mastered, learning };
   }
 
+
+  // =========================================================================
+  // v6: OFFLINE WORD GLOSS (Duolingo-style dotted underline + tap popover)
+  // =========================================================================
+  let _glossDictCache = null;
+  let _glossDictCount = -1;
+  const KR_PARTICLES = ["에서는","으로는","에서도","에게는","한테는","부터는","까지는","처럼은","보다는","에서","으로","에게","한테","부터","까지","처럼","보다","하고","이라","라는","은","는","이","가","을","를","에","도","만","로","의","와","과","랑","께"];
+
+  function buildOfflineGlossDict() {
+    const allFcs = getAllFlashcards();
+    if (_glossDictCache && _glossDictCount === allFcs.length) return _glossDictCache;
+    const dict = new Map();
+    for (const c of allFcs) {
+      if (!c || !c.kr || !c.vi || c.viPending) continue;
+      if (String(c.vi).length > 100) continue; // skip long essays
+      const rawKr = String(c.kr).split(/[\/\(•\n]/)[0].trim();
+      const viClean = String(c.vi).replace(/\s+/g, " ").trim();
+      if (!rawKr || !viClean || viClean.startsWith("[")) continue;
+      const key = rawKr.replace(/^-+/, "").replace(/\s+/g, "");
+      if (key.length >= 1 && !dict.has(key)) dict.set(key, viClean);
+    }
+    _glossDictCache = dict;
+    _glossDictCount = allFcs.length;
+    return dict;
+  }
+
+  function lookupKoreanGloss(token) {
+    const dict = buildOfflineGlossDict();
+    const clean = token.replace(/[^\uAC00-\uD7A3]/g, "");
+    if (!clean) return null;
+    if (dict.has(clean)) return { kr: clean, vi: dict.get(clean) };
+    // Try stripping common Korean particles
+    for (const p of KR_PARTICLES) {
+      if (clean.length > p.length && clean.endsWith(p)) {
+        const stem = clean.slice(0, -p.length);
+        if (dict.has(stem)) return { kr: stem, vi: dict.get(stem) };
+      }
+    }
+    // Try verb/adj common endings -> dictionary form (-다)
+    if (clean.length >= 2) {
+      for (const end of ["습니다","ㅂ니다","어요","아요","해요","했다","았다","었다","된다","한다","이다","하는","되는","한","된"]) {
+        if (clean.length > end.length && clean.endsWith(end)) {
+          const base = clean.slice(0, -end.length);
+          if (dict.has(base + "다")) return { kr: base + "다", vi: dict.get(base + "다") };
+          if (dict.has(base + "하다")) return { kr: base + "하다", vi: dict.get(base + "하다") };
+        }
+      }
+    }
+    return null;
+  }
+
+  function renderGlossableKorean(text, enableGloss) {
+    const raw = String(text || "");
+    if (!enableGloss) return escapeHtml(raw);
+    return raw.split(/([\s\n.,!?()\[\]"'·—:]+)/).map((part) => {
+      if (!/[\uAC00-\uD7A3]/.test(part)) return escapeHtml(part);
+      const hit = lookupKoreanGloss(part);
+      if (!hit) return escapeHtml(part);
+      return `<span class="gloss-w" data-gkr="${escapeHtml(hit.kr)}" data-gvi="${escapeHtml(hit.vi)}">${escapeHtml(part)}</span>`;
+    }).join("");
+  }
+
+  function hideGlossPop() {
+    const pop = document.getElementById("gloss-pop");
+    if (pop) pop.classList.remove("open");
+    document.querySelectorAll(".gloss-w.active").forEach((el) => el.classList.remove("active"));
+  }
+
+  function showGlossPop(el, kr, vi, qId) {
+    const pop = document.getElementById("gloss-pop");
+    if (!pop) return;
+    document.querySelectorAll(".gloss-w.active").forEach((x) => x.classList.remove("active"));
+    el.classList.add("active");
+    document.getElementById("gp-kr").textContent = kr;
+    document.getElementById("gp-vi").textContent = vi;
+    const sayBtn = document.getElementById("gp-say");
+    sayBtn.onclick = (e) => { e.stopPropagation(); speakKr(kr, 0.9); };
+
+    pop.classList.add("open");
+    const rect = el.getBoundingClientRect();
+    const popW = Math.min(240, window.innerWidth - 24);
+    let left = rect.left + rect.width / 2 - popW / 2;
+    left = Math.max(12, Math.min(left, window.innerWidth - popW - 12));
+    let top = rect.bottom + 8;
+    if (top + 86 > window.innerHeight) top = Math.max(12, rect.top - 78);
+    pop.style.left = left + "px";
+    pop.style.top = top + "px";
+
+    if (qId) {
+      if (!state.peekedQs || typeof state.peekedQs !== "object") state.peekedQs = {};
+      state.peekedQs[qId] = (state.peekedQs[qId] || 0) + 1;
+      saveState();
+    }
+  }
+
+  document.addEventListener("click", (e) => {
+    const pop = document.getElementById("gloss-pop");
+    if (pop && pop.classList.contains("open") && !e.target.closest(".gloss-w") && !e.target.closest("#gloss-pop")) {
+      hideGlossPop();
+    }
+  });
+
+  function resolveStageQuestions(stageId) {
+    const all = getAllQuestions();
+    const meta = CORE_STAGES.find((s) => s.id === stageId);
+    if (!meta || !meta.filter) return all.filter((q) => q.stage === stageId);
+    const f = meta.filter;
+    if (f.type === "stage") {
+      if (f.coreOnly) return all.filter((q) => q.stage === f.value && !q._packId);
+      return all.filter((q) => q.stage === f.value);
+    }
+    if (f.type === "book2") {
+      return all.filter((q) => q.stage === "e1" || q.stage === "e2" || (q._packId === "pack_modern_exam_style" && (q.stage === "s1" || /EPS|안전|작업|공장|근로/i.test((q.prompt || "") + " " + (q.why || "")))));
+    }
+    if (f.type === "pack") {
+      return all.filter((q) => q._packId === f.value);
+    }
+    if (f.type === "packTopikOnly") {
+      return all.filter((q) => q._packId === f.value && !/EPS/i.test(q.prompt || "") && !/EPS/i.test(q.why || ""));
+    }
+    if (f.type === "packSlice") {
+      return all.filter((q) => q._packId === f.pack).slice(f.start, f.end);
+    }
+    if (f.type === "writing53") {
+      return all.filter((q) => (q.stage === "s5" && (!q._packId || q._packId === "pack_writing_53_54")));
+    }
+    if (f.type === "writing54") {
+      return all.filter((q) => (q.stage === "s6" && (!q._packId || q._packId === "pack_writing_53_54")));
+    }
+    if (f.type === "weakLoop") {
+      const mSet = new Set(Array.isArray(state.mistakes) ? state.mistakes : []);
+      const pObj = (state.peekedQs && typeof state.peekedQs === "object") ? state.peekedQs : {};
+      return all.filter((q) => mSet.has(q.id) || (pObj[q.id] || 0) >= 1).slice(0, 20);
+    }
+    return all.filter((q) => q.stage === stageId);
+  }
+
+  function isStageSequentiallyUnlocked(st, idx, stages) {
+    if (state.unlockAllDebug || st.alwaysOpen) return true;
+    if (st.track === "custom") return true;
+    if (idx === 0) return true;
+    // Find nearest previous learning stage (skip action/alwaysOpen link nodes)
+    for (let j = idx - 1; j >= 0; j--) {
+      const prev = stages[j];
+      if (!prev) continue;
+      if (prev.action || prev.alwaysOpen) continue;
+      return state.completedStages.includes(prev.id);
+    }
+    return true;
+  }
+
+  function getDaysToMayExam() {
+    const target = new Date("2027-05-16T00:00:00+07:00").getTime();
+    const diff = Math.ceil((target - Date.now()) / 86400000);
+    return Math.max(0, diff);
+  }
+
+
   function getVisibleStages() {
-    const base = CORE_STAGES.filter((s) => state.track === "both" || s.track === "topik");
+    const activeTrack = state.track === "eps" ? "eps" : "topik";
+    const base = CORE_STAGES.filter((s) => s.track === activeTrack);
     const custom = state.customStages.map((cs, i) => ({
       id: cs.id,
       tier: 1,
@@ -3376,45 +3772,107 @@
   }
 
   function renderPath() {
+    const activeTrack = state.track === "eps" ? "eps" : "topik";
     const banner = document.getElementById("unit-banner");
     banner.classList.toggle("hell", state.mode === "hell");
-    document.getElementById("banner-sub").textContent =
-      (state.track === "both" ? "TOPIK II + EPS" : "TOPIK II • TRUNG → CAO CẤP") +
-      (state.mode === "hell" ? " • ĐỊA NGỤC (x2 XP)" : " • CHILL");
-    document.getElementById("banner-title").textContent =
-      state.mode === "hell" ? "Vượt Chặng Sống Sót" : "Chặng Bẫy Thực Chiến";
+    if (activeTrack === "eps") {
+      document.getElementById("banner-sub").textContent =
+        "CHUYÊN ÔN EPS-TOPIK · QUYỂN 2" +
+        (state.mode === "hell" ? " • ĐỊA NGỤC (x2 XP)" : " • CHILL");
+      document.getElementById("banner-title").textContent =
+        state.mode === "hell" ? "Thực Chiến Công Xưởng" : "Bộ 60 Bài · Quyển 2 (31–43)";
+    } else {
+      document.getElementById("banner-sub").textContent =
+        "CHUYÊN ÔN TOPIK II · TRUNG CẤP 3" +
+        (state.mode === "hell" ? " • ĐỊA NGỤC (x2 XP)" : " • CHILL");
+      document.getElementById("banner-title").textContent =
+        state.mode === "hell" ? "Vượt Chặng Sống Sót" : "Học Tới Đâu Mở Tới Đó";
+    }
     document.getElementById("banner-mode-toggle").textContent = state.mode === "hell" ? "💀" : "😌";
 
     document.getElementById("path-mascot-img").src = getMascotImg(state.mode === "hell" ? "combo" : "idle");
     document.getElementById("path-mascot-name").textContent =
       (SPRITES[state.mascot]?.name || "Linh vật").toUpperCase() +
-      (state.mode === "hell" ? " — ĐỊA NGỤC" : " — CHILL");
+      (activeTrack === "eps" ? " — EPS-TOPIK" : (state.mode === "hell" ? " — ĐỊA NGỤC" : " — TOPIK II"));
     document.getElementById("path-mascot-line").textContent = pickLine("idle");
 
     const list = document.getElementById("path-list");
     list.innerHTML = "";
+
+    // v7: 2-Track Switcher (1 tap)
+    const switcher = document.createElement("div");
+    switcher.className = "track-switcher";
+    switcher.innerHTML = `
+      <button type="button" class="track-tab ${activeTrack === "topik" ? "active-topik" : ""}" data-track="topik">🎯 TOPIK II</button>
+      <button type="button" class="track-tab ${activeTrack === "eps" ? "active-eps" : ""}" data-track="eps">🦺 EPS-TOPIK</button>
+    `;
+    switcher.querySelectorAll(".track-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const next = btn.getAttribute("data-track");
+        if (next && next !== activeTrack) {
+          state.track = next;
+          saveState();
+          renderPath();
+          showToast(next === "eps" ? "Đã chuyển sang Chuyên ôn EPS-TOPIK" : "Đã chuyển sang Chuyên ôn TOPIK II", "ok");
+        }
+      });
+    });
+    list.appendChild(switcher);
+
+    // Countdown + 3-slot daily schedule strip (adapted per track)
+    const daysLeft = getDaysToMayExam();
+    const strip = document.createElement("div");
+    strip.className = "plan-strip";
+    if (activeTrack === "eps") {
+      strip.innerHTML = `
+        <div class="plan-strip-top">
+          <span>🦺 Lộ trình EPS-TOPIK · Bộ 60 bài</span>
+          <span class="plan-countdown" style="color:var(--green)">Quyển 2 · 31–43</span>
+        </div>
+        <div class="plan-slots">
+          <div><strong>Lỗi nền</strong>안 · 밖에 · Số</div>
+          <div><strong>Bài 31–43</strong>Công xưởng</div>
+          <div><strong>Vòng lặp</strong>Trị câu sai</div>
+        </div>
+      `;
+    } else {
+      strip.innerHTML = `
+        <div class="plan-strip-top">
+          <span>🗓 TOPIK II tháng 5/2027 (4–5급)</span>
+          <span class="plan-countdown">Còn ~${daysLeft} ngày</span>
+        </div>
+        <div class="plan-slots">
+          <div><strong>Giữa ca sáng</strong>10p · 15–20 SRS</div>
+          <div><strong>Giữa ca chiều</strong>15p · 1 chặng</div>
+          <div><strong>Tối trước ngủ</strong>15p · Nghe / Viết</div>
+        </div>
+      `;
+    }
+    list.appendChild(strip);
+
     const stages = getVisibleStages();
-    const addedTiers = new Set();
-    let addedEpsDivider = false;
+    const addedPhases = new Set();
     let addedCustomDivider = false;
     let firstIncompleteFound = false;
 
-    stages.forEach((st) => {
-      if (st.track === "topik" && !addedTiers.has(st.tier)) {
-        addedTiers.add(st.tier);
-        const meta = TIER_META.find((m) => m.tier === st.tier);
-        const unlocked = isTierUnlocked(st.tier);
-        const th = document.createElement("div");
-        th.className = `tier-header ${unlocked ? "" : "tier-locked"}`;
-        th.innerHTML = `<span>${meta ? meta.title : "Tầng " + st.tier}</span><span class="tier-pill">${unlocked ? "ĐÃ MỞ" : "🔒 KHÓA"}</span>`;
-        list.appendChild(th);
-      }
-      if (st.track === "eps" && !addedEpsDivider) {
-        addedEpsDivider = true;
-        const d = document.createElement("div");
-        d.className = "path-divider";
-        d.textContent = "PHỤ: EPS-TOPIK QUYỂN 2";
-        list.appendChild(d);
+    const weakCount = resolveStageQuestions(activeTrack === "eps" ? "s_weak_loop_eps" : "s_weak_loop").length;
+
+    stages.forEach((st, idx) => {
+      if ((st.track === "topik" || st.track === "eps") && st.phase && !addedPhases.has(st.phase)) {
+        addedPhases.add(st.phase);
+        const pm = ROADMAP_PHASES.find((x) => x.track === activeTrack && x.phase === st.phase);
+        if (pm) {
+          const ph = document.createElement("div");
+          ph.className = "phase-header";
+          ph.innerHTML = `<span>${escapeHtml(pm.title)}</span><span class="phase-time">${escapeHtml(pm.time)}</span>`;
+          list.appendChild(ph);
+          if (pm.note) {
+            const pn = document.createElement("div");
+            pn.className = "phase-note";
+            pn.textContent = pm.note;
+            list.appendChild(pn);
+          }
+        }
       }
       if (st.track === "custom" && !addedCustomDivider) {
         addedCustomDivider = true;
@@ -3424,26 +3882,38 @@
         list.appendChild(d);
       }
 
-      const unlocked = st.track !== "topik" || isTierUnlocked(st.tier);
+      const unlocked = isStageSequentiallyUnlocked(st, idx, stages);
       const done = state.completedStages.includes(st.id);
-      const isCurrent = unlocked && !done && !firstIncompleteFound;
+      const isWeakNode = st.id === "s_weak_loop" || st.id === "s_weak_loop_eps";
+      const isCurrent = unlocked && !done && !firstIncompleteFound && !isWeakNode && !st.action;
       if (isCurrent) firstIncompleteFound = true;
 
       const row = document.createElement("div");
       row.className = `node-row ${st.zigzag}`;
-      let tagClass = st.track === "eps" ? "eps" : (st.track === "custom" ? "custom" : "");
-      let tagLabel = st.track === "eps" ? "EPS Q2" : (st.track === "custom" ? "TỰ NẠP" : `TOPIK ${st.tier + 2}`);
-      if (st.isExam) {
-        tagClass = "exam";
-        tagLabel = `THI CỔNG ≥${st.passScore}%`;
-      }
-      if (!unlocked) {
+      let tagClass = st.track === "custom" ? "custom" : (st.badge ? "exam" : "");
+      let tagLabel = st.badge
+        ? st.badge
+        : (st.track === "custom"
+          ? "TỰ NẠP"
+          : (st.action === "openPackSrs"
+            ? "ĐỌC MẪU SRS"
+            : (st.action === "openExternalUrl"
+              ? "MỞ DRIVE"
+              : (activeTrack === "eps" ? "EPS-TOPIK" : `TOPIK ${st.tier + 2}`))));
+      if (isWeakNode) {
+        tagClass = weakCount > 0 ? "exam" : "locked";
+        tagLabel = weakCount > 0 ? `${weakCount} CÂU YẾU` : "CHƯA CÓ CÂU SAI";
+      } else if (!unlocked && !st.alwaysOpen) {
         tagClass = "locked";
         tagLabel = "🔒 CHƯA MỞ";
       }
 
-      const btnClass = !unlocked ? "locked" : (done ? "done" : st.color);
-      const btnIcon = !unlocked ? "🔒" : (done ? "✓" : st.icon);
+      const canSkip = !done && !st.action && !isWeakNode && (st.track === "topik" || st.track === "eps");
+      const btnClass = (!unlocked && !st.alwaysOpen) ? "locked" : (done ? "done" : st.color);
+      const btnIcon = (!unlocked && !st.alwaysOpen) ? "🔒" : (done ? "✓" : st.icon);
+      const subText = isWeakNode
+        ? (weakCount > 0 ? `${weakCount} câu sai / hay bấm dịch — đúng ≥80% để rút bớt` : "Làm sai hoặc bấm dịch từ trong bài sẽ tự gom về đây")
+        : st.sub;
 
       row.innerHTML = `
         <div class="node-ring ${isCurrent ? "current" : ""}">
@@ -3451,23 +3921,48 @@
             ${btnIcon}
           </button>
         </div>
-        <div class="node-meta ${unlocked ? "" : "locked"}">
+        <div class="node-meta ${unlocked || st.alwaysOpen ? "" : "locked"}">
           <strong>${escapeHtml(st.title)}</strong>
-          <span>${escapeHtml(st.sub)}</span>
+          <span>${escapeHtml(subText)}</span>
           <div><span class="node-tag ${tagClass}">${tagLabel}</span></div>
+          ${canSkip ? `<button type="button" class="node-skip-btn" data-skip="${st.id}">⚡ Học vượt (không dịch)</button>` : ""}
         </div>
       `;
+
       row.querySelector(".node-btn").addEventListener("click", () => {
-        if (!unlocked) {
-          const meta = TIER_META.find((m) => m.tier === st.tier);
-          tone(180, 0.16, "sawtooth", 0, 0.06);
-          showToast(meta?.unlockHint || "Chưa đủ trình để mở tầng này đâu!", "hell");
+        if (st.action === "openPackSrs") {
+          openPackDirectSrs(st.packId);
           return;
         }
-        startStageLesson(st.id, st.title);
+        if (st.action === "openExternalUrl" && st.url) {
+          const w = window.open(st.url, "_blank", "noopener,noreferrer");
+          if (!w) showToast("Nếu trình duyệt chặn popup, mở lại link Drive từ trình duyệt nhé.", "ok");
+          return;
+        }
+        if (!unlocked && !st.alwaysOpen) {
+          tone(180, 0.16, "sawtooth", 0, 0.06);
+          showToast("Xong chặng trước để mở — hoặc bấm ⚡ Học vượt (không dịch) nhé!", "hell");
+          return;
+        }
+        startStageLesson(st.id, st.title, { skipMode: false });
       });
+
+      const skipBtn = row.querySelector("[data-skip]");
+      if (skipBtn) {
+        skipBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          startStageLesson(st.id, st.title, { skipMode: true });
+        });
+      }
+
       list.appendChild(row);
     });
+
+    // Bottom hint
+    const foot = document.createElement("div");
+    foot.style.cssText = "text-align:center;color:var(--muted);font-size:11.5px;margin-top:12px;padding-bottom:10px;";
+    foot.textContent = "Chạm từ có gạch chấm khi học thường để dịch • Học vượt sẽ tắt sạch dịch & gợi ý.";
+    list.appendChild(foot);
   }
 
   function renderPractice() {
@@ -3515,7 +4010,7 @@
 
   function renderProfile() {
     document.getElementById("profile-mascot-img").src = getMascotImg(state.mode === "hell" ? "combo" : "idle");
-    document.getElementById("profile-title").textContent = state.track === "both" ? "Chiến binh TOPIK + EPS" : "Chiến binh TOPIK II";
+    document.getElementById("profile-title").textContent = state.track === "eps" ? "Chiến binh EPS-TOPIK" : "Chiến binh TOPIK II";
     document.getElementById("profile-sub").textContent =
       `${SPRITES[state.mascot]?.name} • Chế độ: ${state.mode === "hell" ? "Địa Ngục (x2 XP)" : "Thường (Chill)"}`;
     document.getElementById("prof-streak").textContent = state.streak;
@@ -3617,17 +4112,17 @@
       onboardContent.innerHTML = `
         ${dots}
         <h2>Chọn thể loại ôn</h2>
-        <p>Mặc định ưu tiên <strong>TOPIK II</strong>. Bạn bè ôn chung vẫn chọn lộ trình riêng được.</p>
+        <p>Chuyển qua lại giữa <strong>TOPIK II</strong> và <strong>EPS-TOPIK</strong> bất cứ lúc nào ngay đầu Đường học.</p>
         <div class="choice-grid-2">
           <button class="choice-card ${obDraft.track === "topik" ? "selected" : ""}" data-track="topik" type="button">
             <span style="font-size:38px;">🎓</span>
             <strong>TOPIK II (2→5)</strong>
             <small>Tập trung câu bẫy &amp; Hán–Hàn trung cấp</small>
           </button>
-          <button class="choice-card ${obDraft.track === "both" ? "selected" : ""}" data-track="both" type="button">
+          <button class="choice-card ${obDraft.track === "eps" ? "selected" : ""}" data-track="eps" type="button">
             <span style="font-size:38px;">🦺</span>
-            <strong>EPS + TOPIK</strong>
-            <small>Kèm thêm 2 chặng công xưởng &amp; luật</small>
+            <strong>Chuyên ôn EPS-TOPIK</strong>
+            <small>Lỗi nền + Quyển 2 bài 31–43 công xưởng</small>
           </button>
         </div>
         <div style="display:flex; gap:8px;">
@@ -3725,25 +4220,21 @@
     }
   }
 
-  function startStageLesson(stageId, title) {
+  function startStageLesson(stageId, title, opts = {}) {
     ensureAudio();
-    const stageMeta = CORE_STAGES.find((s) => s.id === stageId);
-    if (stageMeta && stageMeta.isExam) {
-      const pool = getAllQuestions().filter((q) => stageMeta.sourceStages.includes(q.stage));
-      const shuffled = [...pool].sort(() => Math.random() - 0.5).slice(0, 8);
-      if (!shuffled.length) {
-        showToast("Chưa đủ câu hỏi cho bài thi lên cấp!");
-        return;
-      }
-      beginLessonSession(shuffled, title, stageId, stageMeta);
-      return;
-    }
-    const qs = getAllQuestions().filter((q) => q.stage === stageId);
+    const skipMode = Boolean(opts.skipMode);
+    let qs = resolveStageQuestions(stageId);
     if (!qs.length) {
-      showToast("Chặng này chưa có câu hỏi!");
+      showToast((stageId === "s_weak_loop" || stageId === "s_weak_loop_eps")
+        ? "Bạn chưa có câu sai hay câu bấm dịch nào — cứ học tiếp nhé!"
+        : "Chặng này chưa có câu hỏi!");
       return;
     }
-    beginLessonSession(qs, title, stageId, null);
+    if (skipMode && qs.length > 10) {
+      qs = [...qs].sort(() => Math.random() - 0.5).slice(0, 10);
+    }
+    const examMeta = skipMode ? { isExam: true, skipMode: true, passScore: 80 } : ((stageId === "s_weak_loop" || stageId === "s_weak_loop_eps") ? { isWeakLoop: true, passScore: 80 } : null);
+    beginLessonSession(qs, skipMode ? `⚡ Học vượt: ${title}` : title, stageId, examMeta);
   }
 
   function beginLessonSession(questions, title, stageId = null, examMeta = null) {
@@ -3752,6 +4243,8 @@
       stageId,
       title,
       isExam: Boolean(examMeta && examMeta.isExam),
+      skipMode: Boolean(examMeta && examMeta.skipMode),
+      isWeakLoop: Boolean(examMeta && examMeta.isWeakLoop),
       passScore: examMeta?.passScore || 80,
       unlocksTier: examMeta?.unlocksTier || null,
       queue: questions.map((q) => ({ ...q, isRetry: false })),
@@ -3793,6 +4286,7 @@
       return;
     }
 
+    hideGlossPop();
     const q = lesson.queue[lesson.idx];
     lesson.answered = false;
     lesson.selectedOpt = null;
@@ -3836,18 +4330,21 @@
       `;
     }
 
+    const isSkip = Boolean(lesson.skipMode);
     const canSpeak = /[\uAC00-\uD7A3]/.test(q.prompt);
+    const promptRendered = isSkip ? escapeHtml(stripHtml(q.prompt)) : renderGlossableKorean(stripHtml(q.prompt), true);
     lessonBody.innerHTML = `
+      ${isSkip ? `<div class="skip-banner">⚡ HỌC VƯỢT — Không dịch &amp; không gợi ý (≥${lesson.passScore}% để mở chặng)</div>` : ""}
       <h2 class="q-title">${q.type === "build" ? "Sắp xếp câu đúng ngữ pháp" : "Chọn đáp án chính xác nhất"}</h2>
       <div class="mascot-row">
         <img class="q-mascot ${lesson.combo >= 3 ? "anim-combo" : "anim-idle"}" id="q-mascot" src="${getMascotImg(mPose)}" alt="Linh vật">
         <div class="prompt-bubble">
-          <div class="prompt-kr">${q.prompt}</div>
-          <div class="prompt-hint">${escapeHtml(q.hint || "")}</div>
+          <div class="prompt-kr">${promptRendered}</div>
+          ${isSkip ? "" : `<div class="prompt-hint">${escapeHtml(q.hint || "")}</div>`}
           ${canSpeak ? `
             <div class="audio-controls">
               <button class="audio-btn" id="btn-say-normal" type="button">🔊 Nghe</button>
-              <button class="audio-btn" id="btn-say-slow" type="button">🐢 Chậm</button>
+              ${isSkip ? "" : `<button class="audio-btn" id="btn-say-slow" type="button">🐢 Chậm</button>`}
             </div>
           ` : ""}
         </div>
@@ -3855,9 +4352,19 @@
       ${interactiveHtml}
     `;
 
+    if (!isSkip) {
+      lessonBody.querySelectorAll(".gloss-w").forEach((el) => {
+        el.addEventListener("click", (e) => {
+          e.stopPropagation();
+          showGlossPop(el, el.dataset.gkr, el.dataset.gvi, q.id);
+        });
+      });
+    }
+
     if (canSpeak) {
-      document.getElementById("btn-say-normal").addEventListener("click", () => speakKr(q.prompt, 0.96));
-      document.getElementById("btn-say-slow").addEventListener("click", () => speakKr(q.prompt, 0.65));
+      document.getElementById("btn-say-normal").addEventListener("click", () => speakKr(stripHtml(q.prompt), 0.96));
+      const slowBtn = document.getElementById("btn-say-slow");
+      if (slowBtn) slowBtn.addEventListener("click", () => speakKr(stripHtml(q.prompt), 0.65));
     }
 
     if (q.type === "build") {
@@ -4021,8 +4528,18 @@
     state.xp += earnedXp;
     state.score = Math.min(100, Number((state.score + (acc >= 75 ? 0.3 : 0.1)).toFixed(1)));
 
-    if (examPassed && lesson.stageId && !state.completedStages.includes(lesson.stageId)) {
+    if (examPassed && lesson.stageId && lesson.stageId !== "s_weak_loop" && lesson.stageId !== "s_weak_loop_eps" && !state.completedStages.includes(lesson.stageId)) {
       state.completedStages.push(lesson.stageId);
+    }
+    if (lesson.isWeakLoop && state.peekedQs) {
+      for (const q of lesson.queue) {
+        if (!lesson.retriedIds.has(q.id)) {
+          delete state.peekedQs[q.id];
+          if (Array.isArray(state.mistakes)) {
+            state.mistakes = state.mistakes.filter((mid) => mid !== q.id);
+          }
+        }
+      }
     }
     if (isExam && examPassed && lesson.unlocksTier && state.unlockedTier < lesson.unlocksTier) {
       state.unlockedTier = lesson.unlocksTier;
@@ -5008,6 +5525,40 @@
     renderAll();
   }
 
+
+  function openPackDirectQuiz(packId) {
+    const p = packManifest.find((x) => x.id === packId);
+    const qs = getAllQuestions().filter((q) => q._packId === packId);
+    if (!qs.length) {
+      showToast("Gói này chưa có câu trắc nghiệm.");
+      return;
+    }
+    if (qs.length > 20) {
+      openMockPicker();
+      setTimeout(() => startMockExam("TOPIK_II", packId, p ? p.title : packId), 30);
+    } else {
+      beginLessonSession(qs, p ? p.title : packId, null, null);
+    }
+  }
+
+  function openPackDirectSrs(packId) {
+    const p = packManifest.find((x) => x.id === packId);
+    const fcs = getAllFlashcards().filter((c) => c._packId === packId);
+    if (!fcs.length) {
+      showToast("Gói này chưa có thẻ flashcard.");
+      return;
+    }
+    // Temporarily open SRS on this pack's topic if unique, else open full SRS
+    srsOnlyUnlocked = false;
+    const topics = [...new Set(fcs.map((c) => c.topic || "Chung"))];
+    if (topics.length === 1) {
+      srsSelectedChunkKey = `t:${topics[0]}:0`;
+    } else {
+      srsSelectedChunkKey = "all";
+    }
+    openSrsIntro();
+  }
+
   function renderPackCardHtml(p) {
     const st = packStatuses[p.id] || { ok: false, error: "Đang chờ tải...", fcIds: [] };
     if (p.lazy && !st.cached) {
@@ -5049,7 +5600,11 @@
         <div class="pack-item-meta">${st.qCount ? (st.qCount + " câu hỏi • ") : ""}${total} thẻ (Thuộc ${mastered} · Ôn ${learning} · Mới ${unseen})</div>
         ${total > 0 ? `<div class="pbar-track"><div class="pbar-fill" style="width:${mPct}%"></div></div><div class="pack-bar"><div class="pack-bar-m" style="width:${mPct}%"></div><div class="pack-bar-l" style="width:${lPct}%"></div></div>` : ""}
         ${lowStock ? `<span class="pack-warn">⚠️ Sắp hết thẻ mới — nạp thêm gói nhé!</span>` : ""}
-        ${p.lazy ? `<div class="pack-actions"><button type="button" class="pack-btn danger" data-lazy-rm="${escapeHtml(p.id)}">Xóa cache offline</button></div>` : ""}
+        <div class="pack-actions">
+          ${st.qCount > 0 ? `<button type="button" class="pack-btn primary" data-pack-quiz="${escapeHtml(p.id)}">▶ Học ngay (${st.qCount} câu)</button>` : ""}
+          ${total > 0 ? `<button type="button" class="pack-btn" data-pack-srs="${escapeHtml(p.id)}">🧠 Ôn SRS (${total} thẻ)</button>` : ""}
+          ${p.lazy ? `<button type="button" class="pack-btn danger" data-lazy-rm="${escapeHtml(p.id)}">Xóa cache offline</button>` : ""}
+        </div>
       </div>
     `;
   }
@@ -5082,6 +5637,12 @@
     });
     el.querySelectorAll("[data-lazy-rm]").forEach((btn) => {
       btn.addEventListener("click", () => removeLazyPack(btn.dataset.lazyRm));
+    });
+    el.querySelectorAll("[data-pack-quiz]").forEach((btn) => {
+      btn.addEventListener("click", () => openPackDirectQuiz(btn.dataset.packQuiz));
+    });
+    el.querySelectorAll("[data-pack-srs]").forEach((btn) => {
+      btn.addEventListener("click", () => openPackDirectSrs(btn.dataset.packSrs));
     });
   }
 
@@ -6380,5 +6941,6 @@
     </div>
   </div>
 </div>
+<div id="gloss-pop" role="tooltip" aria-live="polite"><div class="gp-top"><span class="gp-kr" id="gp-kr"></span><button type="button" class="gp-say" id="gp-say">🔊</button></div><div class="gp-vi" id="gp-vi"></div></div>
 </body>
 </html>
