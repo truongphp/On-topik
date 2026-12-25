@@ -1,5 +1,6 @@
 // Cloudflare Pages Function: POST /api/sync
-// Đồng bộ tiến trình cá nhân lên D1 (có xác thực PIN + so sánh updatedAt tránh ghi đè ngược)
+// v9: Đồng bộ tiến trình cá nhân lên D1 với hợp nhất theo từng trường (field-level merge)
+// Tránh ghi đè mất tiến độ khi học trên nhiều thiết bị (iPhone / máy tính).
 
 function jsonResp(data, status = 200) {
   return new Response(JSON.stringify(data), {
@@ -17,6 +18,74 @@ async function hashPin(usernameKey, pin) {
   return Array.from(new Uint8Array(buf))
     .map((b) => b.toString(16).padStart(2, "0"))
     .join("");
+}
+
+export function mergeStates(remote, incoming, existingXp = 0, existingStreak = 0, isIncomingNewer = true) {
+  const r = remote && typeof remote === "object" ? remote : {};
+  const i = incoming && typeof incoming === "object" ? incoming : {};
+  const primary = isIncomingNewer ? i : r;
+  const secondary = isIncomingNewer ? r : i;
+
+  // Union arrays that should never lose progress
+  const unionArr = (a, b) => Array.from(new Set([...(Array.isArray(a) ? a : []), ...(Array.isArray(b) ? b : [])]));
+
+  // Merge SRS cards keeping the card with more progress (reps -> interval -> due)
+  const mergedSrs = {};
+  const rSrs = r.srs && typeof r.srs === "object" && !Array.isArray(r.srs) ? r.srs : {};
+  const iSrs = i.srs && typeof i.srs === "object" && !Array.isArray(i.srs) ? i.srs : {};
+  const cardKeys = new Set([...Object.keys(rSrs), ...Object.keys(iSrs)]);
+  for (const k of cardKeys) {
+    const a = rSrs[k];
+    const b = iSrs[k];
+    if (!a) { mergedSrs[k] = b; continue; }
+    if (!b) { mergedSrs[k] = a; continue; }
+    const aReps = Number(a.reps || 0), bReps = Number(b.reps || 0);
+    if (bReps !== aReps) { mergedSrs[k] = bReps > aReps ? b : a; continue; }
+    const aInt = Number(a.interval || 0), bInt = Number(b.interval || 0);
+    if (bInt !== aInt) { mergedSrs[k] = bInt > aInt ? b : a; continue; }
+    mergedSrs[k] = Number(b.due || 0) >= Number(a.due || 0) ? b : a;
+  }
+
+  // Merge peekedQs keeping max count per question ID
+  const mergedPeeked = {};
+  const rPeek = r.peekedQs && typeof r.peekedQs === "object" ? r.peekedQs : {};
+  const iPeek = i.peekedQs && typeof i.peekedQs === "object" ? i.peekedQs : {};
+  for (const k of new Set([...Object.keys(rPeek), ...Object.keys(iPeek)])) {
+    mergedPeeked[k] = Math.max(Number(rPeek[k] || 0), Number(iPeek[k] || 0));
+  }
+
+  // Merge customStages by id (keep primary version if duplicate)
+  const customMap = new Map();
+  for (const arr of [secondary.customStages, primary.customStages]) {
+    if (!Array.isArray(arr)) continue;
+    for (const cs of arr) {
+      if (cs && cs.id) customMap.set(cs.id, cs);
+    }
+  }
+
+  const safeXp = Math.max(Number(r.xp || 0), Number(i.xp || 0), Number(existingXp || 0));
+  const safeStreak = Math.max(Number(r.streak || 0), Number(i.streak || 0), Number(existingStreak || 0));
+  const safeTier = Math.max(1, Math.min(3, Math.max(Number(r.unlockedTier || 1), Number(i.unlockedTier || 1))));
+
+  // Normalize legacy "both" -> "topik"
+  let safeTrack = primary.track;
+  if (safeTrack !== "topik" && safeTrack !== "eps") safeTrack = "topik";
+
+  return {
+    ...secondary,
+    ...primary,
+    track: safeTrack,
+    xp: safeXp,
+    streak: safeStreak,
+    unlockedTier: safeTier,
+    completedStages: unionArr(r.completedStages, i.completedStages),
+    weekLit: unionArr(r.weekLit, i.weekLit),
+    // Keep newer mistakes list so cleared weak-loop questions stay cleared
+    mistakes: Array.isArray(primary.mistakes) ? primary.mistakes : unionArr(r.mistakes, i.mistakes),
+    peekedQs: mergedPeeked,
+    srs: mergedSrs,
+    customStages: Array.from(customMap.values())
+  };
 }
 
 export async function onRequestPost(context) {
@@ -60,29 +129,32 @@ export async function onRequestPost(context) {
     const incomingState = body?.state && typeof body.state === "object" ? body.state : null;
     const summary = body?.summary && typeof body.summary === "object" ? body.summary : {};
     const incomingUpdatedAt = Number(body?.updatedAt || Date.now());
+    const existingUpdatedAt = Number(existing?.updated_at || 0);
 
-    // Nếu server có bản mới hơn hẳn -> trả về bản server để client không đè mất tiến trình máy khác
-    if (existing && Number(existing.updated_at || 0) > incomingUpdatedAt && existing.state_json && existing.state_json !== "{}") {
-      let remoteState = null;
+    let remoteState = null;
+    if (existing && existing.state_json && existing.state_json !== "{}") {
       try { remoteState = JSON.parse(existing.state_json); } catch {}
-      return jsonResp({
-        ok: true,
-        action: "pull",
-        remoteState,
-        updatedAt: Number(existing.updated_at || 0)
-      });
     }
 
     if (!incomingState) {
+      if (remoteState) {
+        return jsonResp({ ok: true, action: "pull", remoteState, updatedAt: existingUpdatedAt });
+      }
       return jsonResp({ ok: false, error: "Thiếu state để đồng bộ." }, 400);
     }
 
-    // Không bao giờ làm tụt XP/streak nếu lỡ đồng bộ từ máy cũ
-    const safeXp = Math.max(Number(incomingState.xp || 0), Number(existing?.xp || 0));
-    const safeStreak = Math.max(Number(incomingState.streak || 0), Number(existing?.streak || 0));
-    const mergedState = { ...incomingState, xp: safeXp, streak: safeStreak };
-    const stateStr = JSON.stringify(mergedState);
+    const isIncomingNewer = incomingUpdatedAt >= existingUpdatedAt;
+    const mergedState = mergeStates(
+      remoteState,
+      incomingState,
+      existing?.xp || 0,
+      existing?.streak || 0,
+      isIncomingNewer
+    );
+    const mergedUpdatedAt = Math.max(incomingUpdatedAt, existingUpdatedAt, Date.now());
+    mergedState.updatedAt = mergedUpdatedAt;
 
+    const stateStr = JSON.stringify(mergedState);
     if (stateStr.length > 900_000) {
       return jsonResp({ ok: false, error: "Dữ liệu tiến trình vượt ngưỡng an toàn (900KB)." }, 413);
     }
@@ -117,19 +189,31 @@ export async function onRequestPost(context) {
           updated_at = excluded.updated_at
       `)
       .bind(
-        usernameKey, user.display_name, safeXp, safeStreak, unlockedTier,
+        usernameKey, user.display_name, mergedState.xp, mergedState.streak, unlockedTier,
         masteredCount, learningCount, unseenCount, totalCards,
-        lowStock, lastPack, stateStr, incomingUpdatedAt
+        lowStock, lastPack, stateStr, mergedUpdatedAt
       )
       .run();
+
+    // If server had newer data or merged extra stages/cards, return pull so client stays in sync
+    if (!isIncomingNewer && remoteState) {
+      return jsonResp({
+        ok: true,
+        action: "pull",
+        remoteState: mergedState,
+        xp: mergedState.xp,
+        streak: mergedState.streak,
+        updatedAt: mergedUpdatedAt
+      });
+    }
 
     return jsonResp({
       ok: true,
       action: "push",
-      xp: safeXp,
-      streak: safeStreak,
+      xp: mergedState.xp,
+      streak: mergedState.streak,
       lowStock: Boolean(lowStock),
-      updatedAt: incomingUpdatedAt
+      updatedAt: mergedUpdatedAt
     });
   } catch (err) {
     return jsonResp({ ok: false, offline: true, error: "Lỗi đồng bộ D1: " + (err?.message || "unknown") }, 500);
