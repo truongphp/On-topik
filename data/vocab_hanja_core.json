@@ -4,37 +4,261 @@
   "tier": 2,
   "questions": [],
   "flashcards": [
-    { "id": "hj_01", "tier": 2, "topic": "Hán–Hàn", "kr": "불가 (不可)", "vi": "Không thể / bị cấm", "note": "Gốc 不(불) = không. VD: 취소 불가 (không thể hủy)." },
-    { "id": "hj_02", "tier": 2, "topic": "Hán–Hàn", "kr": "부작용 (副作用)", "vi": "Tác dụng phụ / mặt trái", "note": "Hay gặp ở bài đọc công nghệ, SNS & Writing 54." },
-    { "id": "hj_03", "tier": 2, "topic": "Hán–Hàn", "kr": "연장 (延長)", "vi": "Gia hạn / kéo dài", "note": "VD: 비자 연장, 연장 근무." },
-    { "id": "hj_04", "tier": 2, "topic": "Hán–Hàn", "kr": "증가 (增加) ↔ 감소 (減少)", "vi": "Tăng ↔ Giảm", "note": "Cặp bắt buộc thuộc cho câu 53 biểu đồ." },
-    { "id": "hj_05", "tier": 2, "topic": "Hán–Hàn", "kr": "장점 (長點) ↔ 단점 (短點)", "vi": "Ưu điểm ↔ Nhược điểm", "note": "Cặp cốt lõi của Writing câu 54." },
-    { "id": "hj_06", "tier": 2, "topic": "Hán–Hàn", "kr": "신뢰 (信賴)", "vi": "Sự tin tưởng / tín nhiệm", "note": "Collocation: 신뢰를 잃다 / 신뢰를 쌓다." },
-    { "id": "hj_07", "tier": 2, "topic": "Kinh tế", "kr": "물가 (物價)", "vi": "Giá cả thị trường", "note": "물가가 오르다 / 물가 부담이 커지다." },
-    { "id": "hj_08", "tier": 2, "topic": "Kinh tế", "kr": "소비 (消費)", "vi": "Tiêu dùng", "note": "소비자 (người tiêu dùng), 과소비 (tiêu dùng quá mức)." },
-    { "id": "hj_09", "tier": 2, "topic": "Kinh tế", "kr": "비용 (費用)", "vi": "Chi phí", "note": "비용을 절약하다 (tiết kiệm chi phí)." },
-    { "id": "hj_10", "tier": 2, "topic": "Kinh tế", "kr": "수입 (收入) ↔ 지출 (支出)", "vi": "Thu nhập ↔ Chi tiêu", "note": "Cặp hay gặp ở đề Đọc & câu 53." },
-    { "id": "hj_11", "tier": 2, "topic": "Môi trường", "kr": "환경 오염 (環境汚染)", "vi": "Ô nhiễm môi trường", "note": "환경 오염이 심화되다 (trở nên nghiêm trọng)." },
-    { "id": "hj_12", "tier": 2, "topic": "Môi trường", "kr": "일회용품 (一回用品)", "vi": "Đồ dùng một lần", "note": "일회용품 사용을 줄이다 (giảm dùng đồ 1 lần)." },
-    { "id": "hj_13", "tier": 2, "topic": "Môi trường", "kr": "재활용 (再活用)", "vi": "Tái chế", "note": "Gốc 再(재) = lại. VD: 재활용품." },
-    { "id": "hj_14", "tier": 2, "topic": "Xã hội", "kr": "고령화 (高齡化)", "vi": "Già hóa dân số", "note": "Chủ đề cực nóng của TOPIK II." },
-    { "id": "hj_15", "tier": 2, "topic": "Xã hội", "kr": "저출산 (低出産)", "vi": "Tỷ lệ sinh thấp", "note": "저출산 문제 (vấn đề sinh ít ở Hàn)." },
-    { "id": "hj_16", "tier": 2, "topic": "Xã hội", "kr": "인간관계 (人間關係)", "vi": "Quan hệ giữa người với người", "note": "인간관계가 약해지다 / 넓어지다." },
-    { "id": "hj_17", "tier": 2, "topic": "Xã hội", "kr": "스트레스를 해소하다", "vi": "Giải tỏa căng thẳng", "note": "Thay cho chỉ dùng 스트레스를 풀다 trong văn viết." },
-    { "id": "hj_18", "tier": 2, "topic": "Công việc", "kr": "실업률 (失業率)", "vi": "Tỷ lệ thất nghiệp", "note": "Gốc 率(률/율) = tỷ lệ." },
-    { "id": "hj_19", "tier": 2, "topic": "Công việc", "kr": "만족도 (滿足度)", "vi": "Mức độ hài lòng", "note": "Rất hay xuất hiện trong biểu đồ câu 53." },
-    { "id": "hj_20", "tier": 2, "topic": "Công việc", "kr": "효율적 (效率的)", "vi": "Mang tính hiệu quả", "note": "Gốc 的(적) = tính chất." },
-    { "id": "hj_21", "tier": 3, "topic": "Lập luận", "kr": "해결책을 마련하다", "vi": "Đề ra giải pháp", "note": "Collocation chốt điểm cao ở kết bài câu 54." },
-    { "id": "hj_22", "tier": 3, "topic": "Lập luận", "kr": "대책을 세우다", "vi": "Lập biện pháp đối phó", "note": "Đồng nghĩa gần với 해결책을 마련하다." },
-    { "id": "hj_23", "tier": 3, "topic": "Lập luận", "kr": "긍정적 ↔ 부정적", "vi": "Tích cực ↔ Tiêu cực", "note": "긍정적인 영향 / 부정적인 영향." },
-    { "id": "hj_24", "tier": 3, "topic": "Lập luận", "kr": "극복하다 (克服)", "vi": "Khắc phục / vượt qua", "note": "VD: 어려움을 극복하다." },
-    { "id": "hj_25", "tier": 3, "topic": "Lập luận", "kr": "유지되다 (維持)", "vi": "Được duy trì / giữ nguyên", "note": "Dùng tả số liệu đi ngang ở câu 53." },
-    { "id": "hj_26", "tier": 3, "topic": "Lập luận", "kr": "심화되다 (深化)", "vi": "Trở nên sâu sắc / trầm trọng hơn", "note": "VD: 갈등이 심화되다." },
-    { "id": "hj_27", "tier": 3, "topic": "Lập luận", "kr": "초래하다 (招來)", "vi": "Gây ra / dẫn đến (kết quả xấu)", "note": "Từ vựng chuẩn TOPIK 5–6." },
-    { "id": "hj_28", "tier": 3, "topic": "Lập luận", "kr": "기여하다 (寄與)", "vi": "Đóng góp vào", "note": "VD: 사회 발전에 기여하다." },
-    { "id": "hj_29", "tier": 3, "topic": "Lập luận", "kr": "필수적 (必須的)", "vi": "Thiết yếu / bắt buộc", "note": "필수적인 조건." },
-    { "id": "hj_30", "tier": 3, "topic": "Lập luận", "kr": "보편화되다 (普遍化)", "vi": "Trở nên phổ biến rộng rãi", "note": "VD: 스마트폰이 보편화되다." },
-    { "id": "hj_31", "tier": 3, "topic": "Lập luận", "kr": "지속되다 (持續)", "vi": "Được kéo dài liên tục", "note": "VD: 경기 침체가 지속되다." },
-    { "id": "hj_32", "tier": 3, "topic": "Lập luận", "kr": "방지하다 (防止)", "vi": "Phòng ngừa / ngăn chặn", "note": "VD: 사고를 방지하다." }
+    {
+      "id": "hj_01",
+      "tier": 2,
+      "topic": "Hán–Hàn",
+      "kr": "불가",
+      "vi": "Không thể / bị cấm",
+      "note": "Gốc (불) = không. VD: 취소 불가 (không thể hủy)."
+    },
+    {
+      "id": "hj_02",
+      "tier": 2,
+      "topic": "Hán–Hàn",
+      "kr": "부작용",
+      "vi": "Tác dụng phụ / mặt trái",
+      "note": "Hay gặp ở bài đọc công nghệ, SNS & Writing 54."
+    },
+    {
+      "id": "hj_03",
+      "tier": 2,
+      "topic": "Hán–Hàn",
+      "kr": "연장",
+      "vi": "Gia hạn / kéo dài",
+      "note": "VD: 비자 연장, 연장 근무."
+    },
+    {
+      "id": "hj_04",
+      "tier": 2,
+      "topic": "Hán–Hàn",
+      "kr": "증가 ↔ 감소",
+      "vi": "Tăng ↔ Giảm",
+      "note": "Cặp bắt buộc thuộc cho câu 53 biểu đồ."
+    },
+    {
+      "id": "hj_05",
+      "tier": 2,
+      "topic": "Hán–Hàn",
+      "kr": "장점 ↔ 단점",
+      "vi": "Ưu điểm ↔ Nhược điểm",
+      "note": "Cặp cốt lõi của Writing câu 54."
+    },
+    {
+      "id": "hj_06",
+      "tier": 2,
+      "topic": "Hán–Hàn",
+      "kr": "신뢰",
+      "vi": "Sự tin tưởng / tín nhiệm",
+      "note": "Collocation: 신뢰를 잃다 / 신뢰를 쌓다."
+    },
+    {
+      "id": "hj_07",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "물가",
+      "vi": "Giá cả thị trường",
+      "note": "물가가 오르다 / 물가 부담이 커지다."
+    },
+    {
+      "id": "hj_08",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "소비",
+      "vi": "Tiêu dùng",
+      "note": "소비자 (người tiêu dùng), 과소비 (tiêu dùng quá mức)."
+    },
+    {
+      "id": "hj_09",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "비용",
+      "vi": "Chi phí",
+      "note": "비용을 절약하다 (tiết kiệm chi phí)."
+    },
+    {
+      "id": "hj_10",
+      "tier": 2,
+      "topic": "Kinh tế",
+      "kr": "수입 ↔ 지출",
+      "vi": "Thu nhập ↔ Chi tiêu",
+      "note": "Cặp hay gặp ở đề Đọc & câu 53."
+    },
+    {
+      "id": "hj_11",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "환경 오염",
+      "vi": "Ô nhiễm môi trường",
+      "note": "환경 오염이 심화되다 (trở nên nghiêm trọng)."
+    },
+    {
+      "id": "hj_12",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "일회용품",
+      "vi": "Đồ dùng một lần",
+      "note": "일회용품 사용을 줄이다 (giảm dùng đồ 1 lần)."
+    },
+    {
+      "id": "hj_13",
+      "tier": 2,
+      "topic": "Môi trường",
+      "kr": "재활용",
+      "vi": "Tái chế",
+      "note": "Gốc (재) = lại. VD: 재활용품."
+    },
+    {
+      "id": "hj_14",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "고령화",
+      "vi": "Già hóa dân số",
+      "note": "Chủ đề cực nóng của TOPIK II."
+    },
+    {
+      "id": "hj_15",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "저출산",
+      "vi": "Tỷ lệ sinh thấp",
+      "note": "저출산 문제 (vấn đề sinh ít ở Hàn)."
+    },
+    {
+      "id": "hj_16",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "인간관계",
+      "vi": "Quan hệ giữa người với người",
+      "note": "인간관계가 약해지다 / 넓어지다."
+    },
+    {
+      "id": "hj_17",
+      "tier": 2,
+      "topic": "Xã hội",
+      "kr": "스트레스를 해소하다",
+      "vi": "Giải tỏa căng thẳng",
+      "note": "Thay cho chỉ dùng 스트레스를 풀다 trong văn viết."
+    },
+    {
+      "id": "hj_18",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "실업률",
+      "vi": "Tỷ lệ thất nghiệp",
+      "note": "Gốc (률/율) = tỷ lệ."
+    },
+    {
+      "id": "hj_19",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "만족도",
+      "vi": "Mức độ hài lòng",
+      "note": "Rất hay xuất hiện trong biểu đồ câu 53."
+    },
+    {
+      "id": "hj_20",
+      "tier": 2,
+      "topic": "Công việc",
+      "kr": "효율적",
+      "vi": "Mang tính hiệu quả",
+      "note": "Gốc (적) = tính chất."
+    },
+    {
+      "id": "hj_21",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "해결책을 마련하다",
+      "vi": "Đề ra giải pháp",
+      "note": "Collocation chốt điểm cao ở kết bài câu 54."
+    },
+    {
+      "id": "hj_22",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "대책을 세우다",
+      "vi": "Lập biện pháp đối phó",
+      "note": "Đồng nghĩa gần với 해결책을 마련하다."
+    },
+    {
+      "id": "hj_23",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "긍정적 ↔ 부정적",
+      "vi": "Tích cực ↔ Tiêu cực",
+      "note": "긍정적인 영향 / 부정적인 영향."
+    },
+    {
+      "id": "hj_24",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "극복하다",
+      "vi": "Khắc phục / vượt qua",
+      "note": "VD: 어려움을 극복하다."
+    },
+    {
+      "id": "hj_25",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "유지되다",
+      "vi": "Được duy trì / giữ nguyên",
+      "note": "Dùng tả số liệu đi ngang ở câu 53."
+    },
+    {
+      "id": "hj_26",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "심화되다",
+      "vi": "Trở nên sâu sắc / trầm trọng hơn",
+      "note": "VD: 갈등이 심화되다."
+    },
+    {
+      "id": "hj_27",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "초래하다",
+      "vi": "Gây ra / dẫn đến (kết quả xấu)",
+      "note": "Từ vựng chuẩn TOPIK 5–6."
+    },
+    {
+      "id": "hj_28",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "기여하다",
+      "vi": "Đóng góp vào",
+      "note": "VD: 사회 발전에 기여하다."
+    },
+    {
+      "id": "hj_29",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "필수적",
+      "vi": "Thiết yếu / bắt buộc",
+      "note": "필수적인 조건."
+    },
+    {
+      "id": "hj_30",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "보편화되다",
+      "vi": "Trở nên phổ biến rộng rãi",
+      "note": "VD: 스마트폰이 보편화되다."
+    },
+    {
+      "id": "hj_31",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "지속되다",
+      "vi": "Được kéo dài liên tục",
+      "note": "VD: 경기 침체가 지속되다."
+    },
+    {
+      "id": "hj_32",
+      "tier": 3,
+      "topic": "Lập luận",
+      "kr": "방지하다",
+      "vi": "Phòng ngừa / ngăn chặn",
+      "note": "VD: 사고를 방지하다."
+    }
   ]
 }

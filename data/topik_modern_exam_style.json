@@ -332,7 +332,7 @@
       "type": "mcq",
       "trap": false,
       "prompt": "안내문: '신분증 미지참 시 응시 불가'. Nghĩa là gì?",
-      "hint": "Chú ý gốc Hán 미(未) và 불(不).",
+      "hint": "Chú ý gốc Hán 미 và 불.",
       "options": [
         "Không mang giấy tờ tùy thân thì không được thi",
         "Thi xong mới nộp giấy tờ",
@@ -341,7 +341,7 @@
       ],
       "answer": 0,
       "why": "<code>미지참</code> (chưa/không mang theo), <code>응시 불가</code> (không thể dự thi).",
-      "tip": "Gốc 未(미) = chưa/không, 不可(불가) = cấm/không thể."
+      "tip": "Gốc (미) = chưa/không, (불가) = cấm/không thể."
     },
     {
       "id": "mod_21",
@@ -518,8 +518,8 @@
       "stage": "s1",
       "type": "mcq",
       "trap": false,
-      "prompt": "[EPS] Biển báo xưởng ghi '금연 (禁煙)'. Nghĩa là gì?",
-      "hint": "Gốc 禁(금) = cấm.",
+      "prompt": "[EPS] Biển báo xưởng ghi '금연'. Nghĩa là gì?",
+      "hint": "Gốc (금) = cấm.",
       "options": [
         "Cấm hút thuốc",
         "Cấm quay phim",
@@ -535,7 +535,7 @@
       "stage": "s1",
       "type": "mcq",
       "trap": false,
-      "prompt": "[EPS] Biển '출입 금지 (出入禁止)'. Nghĩa là gì?",
+      "prompt": "[EPS] Biển '출입 금지'. Nghĩa là gì?",
       "hint": "Xuất nhập = ra vào.",
       "options": [
         "Cấm ra vào",
@@ -569,7 +569,7 @@
       "stage": "s1",
       "type": "mcq",
       "trap": false,
-      "prompt": "[EPS] Biển '화기 엄금 (火氣嚴禁)'. Nghĩa là gì?",
+      "prompt": "[EPS] Biển '화기 엄금'. Nghĩa là gì?",
       "hint": "화기 = lửa / nguồn nhiệt.",
       "options": [
         "Nghiêm cấm lửa",
@@ -579,7 +579,7 @@
       ],
       "answer": 0,
       "why": "<strong>화기 엄금</strong> = tuyệt đối cấm lửa / chất dễ cháy.",
-      "tip": "火(화) = lửa (như 화재 = hỏa hoạn)."
+      "tip": "(화) = lửa (như 화재 = hỏa hoạn)."
     },
     {
       "id": "eps_05",
