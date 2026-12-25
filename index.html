@@ -2554,6 +2554,92 @@
     border: 1px solid #cbd3dc;
     margin-bottom: 10px;
   }
+
+  /* === v10: Gen-Z Minimal Corner HUD, Touch-Safe Modals, Random Buttons === */
+  #view-path .unit-banner,
+  #view-path .path-mascot-card,
+  #view-path .phase-note,
+  #view-path .track-switcher,
+  #view-path .plan-strip,
+  #view-path .v9-quick-bar { display: none !important; }
+  .gz-hud {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 4px 0 12px;
+    padding: 0;
+  }
+  .gz-hud-group { display: flex; align-items: center; gap: 6px; flex-wrap: nowrap; }
+  .gz-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 7px 11px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(255,255,255,0.06);
+    color: var(--text, #f5f7fa);
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+    min-height: 36px;
+    touch-action: manipulation;
+  }
+  .gz-pill.active {
+    background: linear-gradient(135deg, #2563eb, #0ea5e9);
+    border-color: transparent;
+    color: #fff;
+  }
+  .v9-wongo-close-btn,
+  #v9-wongo-close,
+  #sc-preview-close {
+    min-width: 44px;
+    min-height: 40px;
+    touch-action: manipulation;
+    cursor: pointer;
+  }
+  .qz-start-row,
+  .srs-start-row {
+    display: flex;
+    gap: 8px;
+    align-items: stretch;
+  }
+  .qz-start-row .btn-primary,
+  .srs-start-row .btn-primary {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .btn-random {
+    flex: 0 0 auto;
+    padding: 0 14px;
+    border-radius: 14px;
+    border: 1px solid rgba(56,189,248,0.45);
+    background: rgba(56,189,248,0.14);
+    color: #7dd3fc;
+    font-size: 13px;
+    font-weight: 900;
+    cursor: pointer;
+    white-space: nowrap;
+    min-height: 46px;
+    touch-action: manipulation;
+  }
+  .btn-random:active { transform: scale(0.97); }
+  .qz-prompt-note.v10-hidden { display: none; }
+  .bank-more-btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.14);
+    background: rgba(255,255,255,0.06);
+    color: var(--text, #f5f7fa);
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+
 </style>
 </head>
 <body>
@@ -2970,7 +3056,57 @@
   </div>
 </section>
 
+
+<div id="sc-preview-modal" class="sc-preview-modal" aria-label="Xem trước phiếu điểm PNG">
+  <div class="sc-preview-box">
+    <div style="font-size:14px;font-weight:900;margin-bottom:8px;">Ảnh phiếu điểm TOPIK (Mô phỏng)</div>
+    <img id="sc-preview-img" alt="Phiếu điểm mô phỏng">
+    <p style="font-size:12px;color:var(--muted);margin:0 0 10px;">Trên iPhone Safari: nhấn giữ vào ảnh → <strong>Lưu vào Ảnh</strong>.</p>
+    <div style="display:flex;gap:8px;">
+      <a id="sc-preview-dl" class="btn btn-primary btn-sm" style="flex:1;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;" download="topik-scorecard.png">Tải PNG</a>
+      <button type="button" class="btn btn-sm" id="sc-preview-close" style="flex:1;">Đóng</button>
+    </div>
+  </div>
+</div>
+<div id="gloss-pop" role="tooltip" aria-live="polite"><div class="gp-top"><span class="gp-kr" id="gp-kr"></span><button type="button" class="gp-say" id="gp-say">🔊</button></div><div class="gp-vi" id="gp-vi"></div></div>
+  <!-- v9: Quick 원고지 Writing Counter Modal (Q53 / Q54) -->
+  <div class="v9-modal-back" id="v9-wongo-modal" aria-hidden="true">
+    <div class="v9-modal" role="dialog" aria-label="Luyện viết 원고지 TOPIK II">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong style="font-size:15px;">✍️ Ô luyện viết 원고지 (đếm ký tự chuẩn)</strong>
+        <button class="v9-tool-chip" id="v9-wongo-close" type="button">✕ Đóng</button>
+      </div>
+      <div class="v9-wongo-tabs">
+        <button class="v9-wongo-tab active" data-wmode="53" type="button">Q53 · Biểu đồ (200–300자)</button>
+        <button class="v9-wongo-tab" data-wmode="54" type="button">Q54 · Nghị luận (600–700자)</button>
+      </div>
+      <textarea class="v9-wongo-ta" id="v9-wongo-text" placeholder="Nhập bài viết tiếng Hàn (dùng đuôi -(으)ㄴ/는다). Dấu cách &amp; dấu câu đều được đếm giống giấy thi 원고지..."></textarea>
+      <div class="v9-wongo-meter">
+        <span id="v9-wongo-count" class="warn">0 / 200–300자</span>
+        <span id="v9-wongo-hint" style="font-size:11px; color:var(--muted);">Chưa đủ độ dài tối thiểu</span>
+      </div>
+      <div class="v9-checklist">
+        <label><input type="checkbox"> Bố cục rõ ràng</label>
+        <label><input type="checkbox"> Đuôi văn viết -(으)ㄴ다</label>
+        <label><input type="checkbox"> Từ vựng số liệu/lập luận</label>
+        <label><input type="checkbox"> Đúng khoảng ký tự</label>
+      </div>
+      <button class="btn btn-primary btn-full" id="v9-wongo-grade" type="button">🤖 Chép bài &amp; mở AI chấm Writing</button>
+    </div>
+  </div>
+
 <script>
+
+  function stripHanja(str) {
+    if (str == null) return "";
+    return String(str)
+      .replace(/\s*\([^)]*[\u2E80-\u2EFF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF][^)]*\)/g, "")
+      .replace(/[\u2E80-\u2EFF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]+/g, "")
+      .replace(/\(\s*\)/g, "")
+      .replace(/[ \t]{2,}/g, " ")
+      .trim();
+  }
+
 (function () {
   // =========================================================================
   // 1. DỮ LIỆU TÁCH BIỆT — BẠN DỄ DÀNG TỰ SỬA CÂU CHỬI, CHẶNG & CÂU HỎI TẠI ĐÂY
@@ -3227,12 +3363,12 @@
     },
     {
       id: "c4_4", stage: "s4", type: "mcq", trap: true,
-      prompt: "Nghĩa chính xác của từ Hán–Hàn <strong>연장</strong> (延長) trong TOPIK II là:",
+      prompt: "Nghĩa chính xác của từ Hán–Hàn <strong>연장</strong> trong TOPIK II là:",
       hint: "Hay gặp ở cả văn bản hợp đồng lẫn tin tức.",
       options: ["Gia hạn / kéo dài", "Giảm giá", "Hủy bỏ", "Khởi đầu"],
       answer: 0,
-      why: "<strong>연장 (延長)</strong> nghĩa là <strong>kéo dài / gia hạn</strong> (VD: <code>비자 연장</code> = gia hạn visa, <code>연장 근무</code> = làm thêm giờ).",
-      tip: "Mẹo: Trường (長) = dài → 연장 = kéo dài."
+      why: "<strong>연장</strong> nghĩa là <strong>kéo dài / gia hạn</strong> (VD: <code>비자 연장</code> = gia hạn visa, <code>연장 근무</code> = làm thêm giờ).",
+      tip: "Mẹo: 연장 = kéo dài / gia hạn."
     },
     {
       id: "c4_5", stage: "s4", type: "mcq", trap: true,
@@ -3340,11 +3476,11 @@
     },
     {
       id: "c6_5", stage: "s6", type: "mcq", trap: true,
-      prompt: "Nghĩa chính xác của từ cao cấp <strong>부작용</strong> (副作用) trong đề TOPIK 5 là:",
+      prompt: "Nghĩa chính xác của từ cao cấp <strong>부작용</strong> trong đề TOPIK 5 là:",
       hint: "Rất hay đi kèm với 기술 발전 (phát triển công nghệ) hoặc SNS.",
       options: ["Tác dụng phụ / hệ lụy tiêu cực", "Giải pháp thay thế", "Lợi ích kinh tế", "Nguyên nhân ban đầu"],
       answer: 0,
-      why: "<strong>부작용 (副作用)</strong> = tác dụng phụ / mặt trái / hệ lụy tiêu cực (VD: <code>스마트폰의 부작용</code>).",
+      why: "<strong>부작용</strong> = tác dụng phụ / mặt trái / hệ lụy tiêu cực (VD: <code>스마트폰의 부작용</code>).",
       tip: "Mẹo: 장점 (ưu điểm) ↔ 단점 / 부작용 (nhược điểm / hệ lụy)."
     },
     {
@@ -3373,7 +3509,7 @@
       hint: "Biển báo phổ biến nhất trong công xưởng.",
       options: ["Cấm ra vào", "Cấm hút thuốc", "Chú ý trơn trượt", "Cấm sờ tay"],
       answer: 0,
-      why: "<strong>출입 (出입)</strong> = ra vào, <strong>금지</strong> = cấm. Hay đi kèm các biển khác như <code>금연</code> (cấm hút thuốc), <code>접근 금지</code> (cấm lại gần).",
+      why: "<strong>출입</strong> = ra vào, <strong>금지</strong> = cấm. Hay đi kèm các biển khác như <code>금연</code> (cấm hút thuốc), <code>접근 금지</code> (cấm lại gần).",
       tip: "Mẹo: 금지 ở cuối = CẤM."
     },
     {
@@ -3472,8 +3608,8 @@
     { id: "fc_13", tier: 2, kr: "따라서 / 그러므로", vi: "Do đó / vì vậy", note: "Từ nối hệ quả rất hay xuất hiện ở TOPIK II." },
     { id: "fc_14", tier: 2, kr: "반면에", vi: "Ngược lại / mặt khác", note: "So sánh 2 mặt đối lập giữa A và B." },
     { id: "fc_15", tier: 2, kr: "-(으)ㅁ에도 불구하고", vi: "Mặc dù...", note: "Cấu trúc nhượng bộ cố định cao cấp." },
-    { id: "fc_16", tier: 2, kr: "연장 (延長)", vi: "Gia hạn / kéo dài", note: "VD: 비자 연장, 연장 근무." },
-    { id: "fc_17", tier: 2, kr: "신뢰 (信賴)", vi: "Sự tin tưởng / tín nhiệm", note: "Collocation: 신뢰를 잃다 (mất lòng tin)." },
+    { id: "fc_16", tier: 2, kr: "연장", vi: "Gia hạn / kéo dài", note: "VD: 비자 연장, 연장 근무." },
+    { id: "fc_17", tier: 2, kr: "신뢰", vi: "Sự tin tưởng / tín nhiệm", note: "Collocation: 신뢰를 잃다 (mất lòng tin)." },
     { id: "fc_18", tier: 2, kr: "대상으로 조사한 결과", vi: "Kết quả khảo sát đối tượng...", note: "Câu mở bài chuẩn mực của Writing câu 53." },
     { id: "fc_19", tier: 2, kr: "에 비해(서)", vi: "So với...", note: "Dùng đối chiếu số liệu hai mốc thời gian." },
     { id: "fc_20", tier: 2, kr: "비율을 차지하다", vi: "Chiếm tỷ lệ (%)", note: "VD: 45%로 가장 높은 비율을 차지했다." },
@@ -3482,7 +3618,7 @@
     { id: "fc_23", tier: 3, kr: "-(으)ㄹ 뿐만 아니라", vi: "Không những... mà còn...", note: "Bổ sung luận điểm cùng chiều trong câu 54." },
     { id: "fc_24", tier: 3, kr: "-기 마련이다", vi: "Đương nhiên / tất yếu sẽ...", note: "Dùng khẳng định quy luật trong văn nghị luận." },
     { id: "fc_25", tier: 3, kr: "-(으)ㄴ/는 데 반해", vi: "Trái ngược với việc...", note: "Đối lập ưu điểm – nhược điểm ở câu 54." },
-    { id: "fc_26", tier: 3, kr: "부작용 (副作用)", vi: "Tác dụng phụ / hệ lụy", note: "Trái với 장점 (ưu điểm)." },
+    { id: "fc_26", tier: 3, kr: "부작용", vi: "Tác dụng phụ / hệ lụy", note: "Trái với 장점 (ưu điểm)." },
     { id: "fc_27", tier: 3, kr: "해결책을 마련하다", vi: "Đề ra giải pháp", note: "Collocation kết bài chuẩn điểm cao TOPIK 5." }
   ];
 
@@ -3896,8 +4032,8 @@
     if (!pop) return;
     document.querySelectorAll(".gloss-w.active").forEach((x) => x.classList.remove("active"));
     el.classList.add("active");
-    document.getElementById("gp-kr").textContent = kr;
-    document.getElementById("gp-vi").textContent = vi;
+    document.getElementById("gp-kr").textContent = stripHanja(kr);
+    document.getElementById("gp-vi").textContent = stripHanja(vi);
     const sayBtn = document.getElementById("gp-say");
     sayBtn.onclick = (e) => { e.stopPropagation(); speakKr(kr, 0.9); };
 
@@ -4045,6 +4181,7 @@
 
     // v7: 2-Track Switcher (1 tap)
     const switcher = document.createElement("div");
+    if (window._syncGzHud) window._syncGzHud();
     switcher.className = "track-switcher";
     switcher.innerHTML = `
       <button type="button" class="track-tab ${activeTrack === "topik" ? "active-topik" : ""}" data-track="topik">🎯 TOPIK II</button>
@@ -4251,20 +4388,28 @@
       list.innerHTML = `<p style="font-size:13px; color:var(--muted); margin:0;">Không tìm thấy câu khớp từ khóa.</p>`;
       return;
     }
-    list.innerHTML = all.slice(0, 40).map((item) => `
+    const shownLimit = window._v10BankLimit || 40;
+    const shown = all.slice(0, shownLimit);
+    list.innerHTML = `
+      <div style="font-size:12px; color:var(--muted); margin:0 0 8px;">Hiển thị ${shown.length} / ${all.length} câu</div>
+    ` + shown.map((item) => `
       <div class="vocab-item">
-        <div class="kr">${escapeHtml(stripHtml(item.prompt))}</div>
-        <div class="vi">✅ ${item.type === "build" ? escapeHtml(item.answerTokens.join(" ")) : escapeHtml(item.options[item.answer])}</div>
-        <div class="note">${item.tip ? escapeHtml(item.tip) : ""}</div>
+        <div class="kr">${escapeHtml(stripHanja(stripHtml(item.prompt)))}</div>
+        <div class="vi">✅ ${escapeHtml(stripHanja(item.type === "build" ? item.answerTokens.join(" ") : item.options[item.answer]))}</div>
+        <div class="note">${item.tip ? escapeHtml(stripHanja(item.tip)) : ""}</div>
       </div>
-    `).join("");
+    `).join("") + (all.length > shown.length
+      ? `<button type="button" class="bank-more-btn" id="btn-bank-more">Xem thêm (+40) • còn ${all.length - shown.length} câu</button>`
+      : "");
+    const moreBtn = document.getElementById("btn-bank-more");
+    if (moreBtn) moreBtn.addEventListener("click", () => { window._v10BankLimit = shownLimit + 40; renderBank(); });
   }
 
   function renderProfile() {
     document.getElementById("profile-mascot-img").src = getMascotImg(state.mode === "hell" ? "combo" : "idle");
-    document.getElementById("profile-title").textContent = state.track === "eps" ? "Chiến binh EPS-TOPIK" : "Chiến binh TOPIK II";
+    document.getElementById("profile-title").textContent = (typeof auth !== "undefined" && auth && auth.displayName) ? auth.displayName : "Khách (Chưa đăng nhập)";
     document.getElementById("profile-sub").textContent =
-      `${SPRITES[state.mascot]?.name} • Chế độ: ${state.mode === "hell" ? "Địa Ngục (x2 XP)" : "Thường (Chill)"}`;
+      `${state.track === "eps" ? "🦺 EPS-TOPIK" : "🎯 TOPIK II"} • ${SPRITES[state.mascot]?.name} • ${state.mode === "hell" ? "Địa Ngục (x2 XP)" : "Thường (Chill)"}`;
     document.getElementById("prof-streak").textContent = state.streak;
     document.getElementById("prof-xp").textContent = state.xp;
     document.getElementById("prof-mistakes").textContent = state.mistakes.length;
@@ -5237,9 +5382,12 @@
           <input type="checkbox" id="srs-only-unlocked" ${srsOnlyUnlocked ? "checked" : ""}>
           <span>Chỉ ôn thẻ thuộc tầng đã mở</span>
         </label>
-        <button class="btn btn-primary btn-full" id="btn-srs-start" type="button" ${active.total === 0 ? "disabled" : ""}>
-          ${active.total === 0 ? "CHƯA CÓ THẺ TRONG TẦNG NÀY" : `BẮT ĐẦU (${startCount} THẺ)`}
-        </button>
+        <div class="srs-start-row">
+          <button class="btn btn-primary" id="btn-srs-start" type="button" ${active.total === 0 ? "disabled" : ""}>
+            ${active.total === 0 ? "CHƯA CÓ THẺ TRONG TẦNG NÀY" : `BẮT ĐẦU • ${startCount}/${active.total} (${escapeHtml(active.label)})`}
+          </button>
+          <button class="btn-random" id="btn-srs-random" type="button" title="Trộn ngẫu nhiên toàn bộ">🎲 Random</button>
+        </div>
       </div>
     `;
     srsOverlay.classList.add("open");
@@ -5261,6 +5409,16 @@
         srsBatchSize = Number(btn.dataset.batch) || 200;
         openSrsIntro();
       });
+    });
+    const srsRndBtn = document.getElementById("btn-srs-random");
+    if (srsRndBtn) srsRndBtn.addEventListener("click", () => {
+      const pool = getAllFlashcards().filter((c) => c && c.kr && c.vi && (state.showPendingVi || !c.viPending));
+      if (!pool.length) return showToast("Chưa có thẻ từ để random!");
+      srsQueue = [...pool].sort(() => Math.random() - 0.5).slice(0, srsBatchSize);
+      srsIndex = 0;
+      srsFlipped = false;
+      srsOverlay.classList.add("open");
+      if (typeof renderSrsCard === "function") renderSrsCard();
     });
     const filterCb = document.getElementById("srs-only-unlocked");
     if (filterCb) {
@@ -5362,14 +5520,14 @@
         <div class="srs-card" id="srs-card">
           <div class="srs-face srs-front">
             <span class="srs-tag">${escapeHtml(tagTxt)}</span>
-            <div class="srs-word">${escapeHtml(card.kr)}</div>
+            <div class="srs-word">${escapeHtml(stripHanja(card.kr))}</div>
             <button class="audio-btn" id="srs-audio-btn" type="button">🔊 Nghe phát âm</button>
             <span class="srs-hint-tap">Chạm để lật · Vuốt trái/phải</span>
           </div>
           <div class="srs-face srs-back">
             <span class="srs-tag">NGHĨA &amp; MẸO</span>
-            <div class="srs-meaning">${escapeHtml(card.vi)}</div>
-            <div class="srs-note">${escapeHtml(card.note || "")}</div>
+            <div class="srs-meaning">${escapeHtml(stripHanja(card.vi))}</div>
+            <div class="srs-note">${escapeHtml(stripHanja(card.note || ""))}</div>
             <span class="srs-hint-tap">Chọn mức nhớ bên dưới hoặc vuốt</span>
           </div>
         </div>
@@ -5513,9 +5671,12 @@
             ${[10, 20, 50, 200].map((n) => `<button type="button" class="batch-pill ${qzBatchSize === n ? "active" : ""}" data-batch="${n}">${n === 200 ? "200 (trọn)" : n + " câu"}</button>`).join("")}
           </div>
         </div>
-        <button class="btn btn-primary btn-full" id="btn-qz-start" type="button" ${active.total === 0 ? "disabled" : ""}>
-          BẮT ĐẦU (${runCount} CÂU)
-        </button>
+        <div class="qz-start-row">
+          <button class="btn btn-primary" id="btn-qz-start" type="button" ${active.total === 0 ? "disabled" : ""}>
+            BẮT ĐẦU • ${runCount}/${active.total} (${escapeHtml(active.label)})
+          </button>
+          <button class="btn-random" id="btn-qz-random" type="button" title="Trộn ngẫu nhiên toàn bộ">🎲 Random</button>
+        </div>
       </div>
     `;
     qzOverlay.classList.add("open");
@@ -5534,6 +5695,20 @@
     });
     const startBtn = document.getElementById("btn-qz-start");
     if (startBtn) startBtn.addEventListener("click", startQuizletLearn);
+    const qzRndBtn = document.getElementById("btn-qz-random");
+    if (qzRndBtn) qzRndBtn.addEventListener("click", () => {
+      ensureAudio();
+      clearQzTimer();
+      const allCards = getAllFlashcards().filter((c) => c && c.kr && c.vi && (state.showPendingVi || !c.viPending));
+      if (!allCards.length) return showToast("Chưa có thẻ từ để random!");
+      const _short = allCards.filter((c) => String(c.vi || "").length <= 160);
+      qzPoolCache = _short.length >= 4 ? _short : allCards;
+      qzQueue = [...allCards].sort(() => Math.random() - 0.5).slice(0, qzBatchSize);
+      qzIndex = 0;
+      qzCorrect = 0;
+      qzOverlay.classList.add("open");
+      renderQzQuestion();
+    });
   }
 
   function startQuizletLearn() {
@@ -5586,11 +5761,11 @@
     qzContent.innerHTML = `
       <div class="qz-prompt-card">
         <small>CHỌN TIẾNG HÀN ĐÚNG • ${escapeHtml(item.topic || "TẦNG " + (item.tier || 1))}</small>
-        <div class="qz-prompt-vi">${escapeHtml(item.vi)}</div>
-        <div class="qz-prompt-note">${escapeHtml(item.note || "")}</div>
+        <div class="qz-prompt-vi">${escapeHtml(stripHanja(item.vi))}</div>
+        <div class="qz-prompt-note v10-hidden" id="qz-note-after">${escapeHtml(stripHanja(item.note || ""))}</div>
       </div>
       <div class="qz-opts">
-        ${options.map((opt) => `<button class="qz-opt" data-oid="${escapeHtml(opt.id)}" type="button">${escapeHtml(opt.kr)}</button>`).join("")}
+        ${options.map((opt) => `<button class="qz-opt" data-oid="${escapeHtml(opt.id)}" type="button">${escapeHtml(stripHanja(opt.kr))}</button>`).join("")}
       </div>
     `;
 
@@ -5613,10 +5788,13 @@
           sfxBad();
         }
         qzContent.querySelectorAll(".qz-opt").forEach((b) => { b.disabled = true; });
+        const noteEl = document.getElementById("qz-note-after");
+        const hasNote = Boolean(noteEl && noteEl.textContent.trim());
+        if (hasNote) noteEl.classList.remove("v10-hidden");
         qzTimer = setTimeout(() => {
           qzIndex += 1;
           renderQzQuestion();
-        }, 550);
+        }, hasNote ? 900 : 550);
       });
     });
   }
@@ -6924,8 +7102,8 @@
       <div class="exam-pills">${pills}</div>
       <div class="card">
         <div style="font-size:11.5px;color:var(--muted);font-weight:800;margin-bottom:8px;">Câu ${idx + 1} / ${questions.length} • Đã chọn ${answeredCount}/${questions.length}</div>
-        <div class="${questionText ? "mock-passage" : ""}" style="${questionText ? "" : "font-size:15.5px;font-weight:800;line-height:1.6;margin-bottom:8px;white-space:pre-line;word-break:keep-all;"}">${escapeHtml(passageText)}</div>
-        ${questionText ? `<div class="mock-q-box">❓ ${escapeHtml(questionText)}</div>` : ""}
+        <div class="${questionText ? "mock-passage" : ""}" style="${questionText ? "" : "font-size:15.5px;font-weight:800;line-height:1.6;margin-bottom:8px;white-space:pre-line;word-break:keep-all;"}">${escapeHtml(stripHanja(passageText))}</div>
+        ${questionText ? `<div class="mock-q-box">❓ ${escapeHtml(stripHanja(questionText))}</div>` : ""}
         ${q.hint ? `<div style="font-size:12px;color:var(--muted);margin-bottom:12px;">${escapeHtml(stripHtml(q.hint))}</div>` : `<div style="height:6px;"></div>`}
         ${choicesHtml}
       </div>
@@ -7348,10 +7526,7 @@
     modal.classList.remove("open");
     modal.setAttribute("aria-hidden", "true");
   }
-  document.getElementById("v9-wongo-close")?.addEventListener("click", closeWongoModal);
-  document.getElementById("v9-wongo-modal")?.addEventListener("click", (e) => {
-    if (e.target.id === "v9-wongo-modal") closeWongoModal();
-  });
+  // v10: wongo close handled via document-level delegation below
   document.querySelectorAll(".v9-wongo-tab").forEach((btn) => {
     btn.addEventListener("click", () => {
       _wongoMode = btn.dataset.wmode || "53";
@@ -7397,44 +7572,82 @@
     showToast(state.showPendingVi ? "Đã bật hiển thị từ đang chờ nghĩa Việt" : "Chỉ hiện từ đã có nghĩa tiếng Việt", "ok");
   });
   setTimeout(refreshPendingViToggle, 400);
+
+  // === v10: Document-level delegation for modals + Escape key + Gen-Z HUD ===
+  (function initV10Fixes() {
+    document.addEventListener("click", (e) => {
+      const t = e.target;
+      if (!t || !t.closest) return;
+      if (t.closest("#v9-wongo-close") || t.id === "v9-wongo-modal") {
+        if (typeof closeWongoModal === "function") closeWongoModal();
+        else {
+          const m = document.getElementById("v9-wongo-modal");
+          if (m) { m.classList.remove("open"); m.setAttribute("aria-hidden", "true"); }
+        }
+        return;
+      }
+      if (t.closest("#sc-preview-close") || t.id === "sc-preview-modal") {
+        const sm = document.getElementById("sc-preview-modal");
+        if (sm) sm.classList.remove("open");
+        return;
+      }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape") return;
+      const wm = document.getElementById("v9-wongo-modal");
+      if (wm && wm.classList.contains("open")) { wm.classList.remove("open"); wm.setAttribute("aria-hidden", "true"); }
+      const sm = document.getElementById("sc-preview-modal");
+      if (sm && sm.classList.contains("open")) sm.classList.remove("open");
+    });
+
+    // Replace cluttered vertical path controls with compact Gen-Z top-corner HUD
+    const vp = document.getElementById("view-path");
+    if (vp && !document.getElementById("gz-hud")) {
+      const hud = document.createElement("div");
+      hud.id = "gz-hud";
+      hud.className = "gz-hud";
+      const daysLeft = (typeof getDaysToMayExam === "function") ? getDaysToMayExam() : Math.max(0, Math.ceil((new Date("2027-05-16T00:00:00+07:00") - Date.now()) / 86400000));
+      const curTrack = (typeof state !== "undefined" && state.track === "eps") ? "eps" : "topik";
+      hud.innerHTML = `
+        <div class="gz-hud-group">
+          <button type="button" class="gz-pill ${curTrack === "topik" ? "active" : ""}" data-gz-track="topik">🎯 TOPIK II</button>
+          <button type="button" class="gz-pill ${curTrack === "eps" ? "active" : ""}" data-gz-track="eps">🦺 EPS</button>
+        </div>
+        <div class="gz-hud-group">
+          <span class="gz-pill" style="cursor:default;">⏳ ${daysLeft}d</span>
+          <button type="button" class="gz-pill" id="gz-open-wongo">✍️ Q53/54</button>
+        </div>
+      `;
+      vp.insertBefore(hud, vp.firstChild);
+      // Sync .gz-hud active state whenever track changes elsewhere
+      window._syncGzHud = () => {
+        const active = (typeof state !== "undefined" && state.track === "eps") ? "eps" : "topik";
+        hud.querySelectorAll("[data-gz-track]").forEach((b) => b.classList.toggle("active", b.dataset.gzTrack === active));
+      };
+      hud.querySelectorAll("[data-gz-track]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const next = btn.dataset.gzTrack;
+          if (typeof state !== "undefined" && state.track !== next) {
+            state.track = next;
+            if (typeof saveState === "function") saveState();
+          }
+          hud.querySelectorAll("[data-gz-track]").forEach((b) => b.classList.toggle("active", b.dataset.gzTrack === next));
+          if (typeof renderAll === "function") renderAll();
+        });
+      });
+      const wBtn = document.getElementById("gz-open-wongo");
+      if (wBtn) wBtn.addEventListener("click", () => {
+        if (typeof openWongoModal === "function") openWongoModal();
+        else {
+          const m = document.getElementById("v9-wongo-modal");
+          if (m) { m.classList.add("open"); m.setAttribute("aria-hidden", "false"); }
+        }
+      });
+    }
+  })();
+
 </script>
 
-<div id="sc-preview-modal" class="sc-preview-modal" aria-label="Xem trước phiếu điểm PNG">
-  <div class="sc-preview-box">
-    <div style="font-size:14px;font-weight:900;margin-bottom:8px;">Ảnh phiếu điểm TOPIK (Mô phỏng)</div>
-    <img id="sc-preview-img" alt="Phiếu điểm mô phỏng">
-    <p style="font-size:12px;color:var(--muted);margin:0 0 10px;">Trên iPhone Safari: nhấn giữ vào ảnh → <strong>Lưu vào Ảnh</strong>.</p>
-    <div style="display:flex;gap:8px;">
-      <a id="sc-preview-dl" class="btn btn-primary btn-sm" style="flex:1;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;" download="topik-scorecard.png">Tải PNG</a>
-      <button type="button" class="btn btn-sm" id="sc-preview-close" style="flex:1;">Đóng</button>
-    </div>
-  </div>
-</div>
-<div id="gloss-pop" role="tooltip" aria-live="polite"><div class="gp-top"><span class="gp-kr" id="gp-kr"></span><button type="button" class="gp-say" id="gp-say">🔊</button></div><div class="gp-vi" id="gp-vi"></div></div>
-  <!-- v9: Quick 원고지 Writing Counter Modal (Q53 / Q54) -->
-  <div class="v9-modal-back" id="v9-wongo-modal" aria-hidden="true">
-    <div class="v9-modal" role="dialog" aria-label="Luyện viết 원고지 TOPIK II">
-      <div style="display:flex; justify-content:space-between; align-items:center;">
-        <strong style="font-size:15px;">✍️ Ô luyện viết 원고지 (đếm ký tự chuẩn)</strong>
-        <button class="v9-tool-chip" id="v9-wongo-close" type="button">✕ Đóng</button>
-      </div>
-      <div class="v9-wongo-tabs">
-        <button class="v9-wongo-tab active" data-wmode="53" type="button">Q53 · Biểu đồ (200–300자)</button>
-        <button class="v9-wongo-tab" data-wmode="54" type="button">Q54 · Nghị luận (600–700자)</button>
-      </div>
-      <textarea class="v9-wongo-ta" id="v9-wongo-text" placeholder="Nhập bài viết tiếng Hàn (dùng đuôi -(으)ㄴ/는다). Dấu cách &amp; dấu câu đều được đếm giống giấy thi 원고지..."></textarea>
-      <div class="v9-wongo-meter">
-        <span id="v9-wongo-count" class="warn">0 / 200–300자</span>
-        <span id="v9-wongo-hint" style="font-size:11px; color:var(--muted);">Chưa đủ độ dài tối thiểu</span>
-      </div>
-      <div class="v9-checklist">
-        <label><input type="checkbox"> Bố cục rõ ràng</label>
-        <label><input type="checkbox"> Đuôi văn viết -(으)ㄴ다</label>
-        <label><input type="checkbox"> Từ vựng số liệu/lập luận</label>
-        <label><input type="checkbox"> Đúng khoảng ký tự</label>
-      </div>
-      <button class="btn btn-primary btn-full" id="v9-wongo-grade" type="button">🤖 Chép bài &amp; mở AI chấm Writing</button>
-    </div>
-  </div>
+
 </body>
 </html>
