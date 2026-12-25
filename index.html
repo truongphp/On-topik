@@ -1491,7 +1491,171 @@
     color: #fff;
     box-shadow: 0 3px 0 #3f8a00;
   }
-  .phase-sub-note {
+  /* v9: Reading toolbar, Inline Audio Player, 원고지 Writing Modal, Pending-VI Toggle */
+  .v9-quick-bar {
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto 10px;
+    display: flex;
+    gap: 8px;
+  }
+  .v9-quick-btn {
+    flex: 1;
+    border: 2px solid var(--border);
+    background: var(--surface);
+    color: #fff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 9px 10px;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+  }
+  .v9-quick-btn:active { transform: scale(0.97); }
+  .v9-quick-btn.writing { border-color: var(--orange); color: var(--orange); }
+  .v9-read-tools {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+  .v9-tool-chip {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .v9-tool-chip.active { border-color: var(--blue); color: var(--blue); }
+  .prompt-kr.keep-all { word-break: keep-all; overflow-wrap: break-word; }
+  .v9-audio-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 8px 10px;
+    margin: 8px 0 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .v9-audio-row {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+  .v9-audio-row input[type="url"] {
+    flex: 1;
+    min-width: 0;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: #fff;
+    border-radius: 8px;
+    padding: 6px 8px;
+    font-size: 11.5px;
+    font-family: inherit;
+  }
+  .v9-audio-box audio {
+    width: 100%;
+    height: 34px;
+  }
+  .v9-pending-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 700;
+  }
+  .v9-modal-back {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.72);
+    z-index: 950;
+    display: none;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 12px;
+  }
+  .v9-modal-back.open { display: flex; }
+  .v9-modal {
+    width: 100%;
+    max-width: 480px;
+    max-height: 88vh;
+    overflow-y: auto;
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 20px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .v9-wongo-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .v9-wongo-tab {
+    border: 2px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    font-family: inherit;
+    font-weight: 900;
+    font-size: 12.5px;
+    padding: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .v9-wongo-tab.active { border-color: var(--orange); color: #fff; background: rgba(255,150,0,.15); }
+  .v9-wongo-ta {
+    width: 100%;
+    min-height: 180px;
+    background: var(--bg);
+    color: #fff;
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.65;
+    resize: vertical;
+  }
+  .v9-wongo-meter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12.5px;
+    font-weight: 900;
+  }
+  .v9-wongo-meter .ok { color: var(--green); }
+  .v9-wongo-meter .warn { color: var(--yellow); }
+  .v9-wongo-meter .over { color: var(--red); }
+  .v9-checklist {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .v9-checklist label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 8px;
+    cursor: pointer;
+  }
+    .phase-sub-note {
     width: 100%;
     max-width: 440px;
     margin: -2px auto 10px;
@@ -2459,6 +2623,10 @@
       <div id="sync-badge-bank" class="sync-pill offline">⏳ Đang kiểm tra gói...</div>
       <div id="pack-list"></div>
       <button class="btn btn-sm btn-full" id="btn-reload-packs" type="button">🔄 Tải lại gói từ manifest.json</button>
+        <div class="v9-pending-row">
+          <span id="v9-pending-label">Chỉ học từ đã có nghĩa Việt</span>
+          <button class="v9-tool-chip" id="v9-toggle-pending-vi" type="button">Hiện từ chờ dịch (EN)</button>
+        </div>
     </div>
 
     <div class="card">
@@ -3298,7 +3466,11 @@
     unlockAllDebug: false,
     srs: {},             // { [cardId]: { interval, ease, reps, due } }
     updatedAt: 0,
-    sound: true
+    sound: true,
+    showPendingVi: false,
+    krFontScale: 100,
+    krKeepAll: true,
+    customAudioUrl: ""
   };
 
   let state = loadState();
@@ -3564,7 +3736,7 @@
 
   function getSrsStats() {
     const now = Date.now();
-    const cards = getAllFlashcards();
+    const cards = getAllFlashcards().filter((c) => state.showPendingVi || !c.viPending);
     let due = 0, mastered = 0, learning = 0;
     for (const c of cards) {
       const rec = state.srs[c.id];
@@ -3849,6 +4021,13 @@
       `;
     }
     list.appendChild(strip);
+    if (activeTrack === "topik") {
+      const qbar = document.createElement("div");
+      qbar.className = "v9-quick-bar";
+      qbar.innerHTML = `<button type="button" class="v9-quick-btn writing" id="v9-open-wongo">✍️ Luyện viết Q53/54 · Đếm chữ 원고지</button>`;
+      list.appendChild(qbar);
+      qbar.querySelector("#v9-open-wongo").addEventListener("click", () => openWongoModal());
+    }
 
     const stages = getVisibleStages();
     const addedPhases = new Set();
@@ -3989,6 +4168,7 @@
   }
 
   function renderBank() {
+    if (typeof refreshPendingViToggle === "function") refreshPendingViToggle();
     const q = (document.getElementById("bank-search").value || "").trim().toLowerCase();
     const list = document.getElementById("bank-list");
     const all = getAllQuestions().filter((item) => {
@@ -4335,11 +4515,28 @@
     const promptRendered = isSkip ? escapeHtml(stripHtml(q.prompt)) : renderGlossableKorean(stripHtml(q.prompt), true);
     lessonBody.innerHTML = `
       ${isSkip ? `<div class="skip-banner">⚡ HỌC VƯỢT — Không dịch &amp; không gợi ý (≥${lesson.passScore}% để mở chặng)</div>` : ""}
+      <div class="v9-read-tools">
+        <button class="v9-tool-chip" id="v9-font-dec" type="button" aria-label="Giảm cỡ chữ">A-</button>
+        <button class="v9-tool-chip" id="v9-font-inc" type="button" aria-label="Tăng cỡ chữ">A+</button>
+        <button class="v9-tool-chip ${state.krKeepAll !== false ? "active" : ""}" id="v9-keep-all" type="button">keep-all</button>
+      </div>
+      ${String(lesson.stageId || "").startsWith("s_l83_") ? `
+        <div class="v9-audio-box">
+          <div class="v9-audio-row">
+            <input type="url" id="v9-audio-url" placeholder="Dán link MP3 trực tiếp (hoặc chọn file bên cạnh)" value="${escapeHtml(state.customAudioUrl || "")}">
+            <label class="v9-tool-chip" style="cursor:pointer; margin:0;">
+              📁 MP3
+              <input type="file" id="v9-audio-file" accept="audio/*" style="display:none;">
+            </label>
+          </div>
+          <audio id="v9-audio-el" controls preload="none" ${state.customAudioUrl ? `src="${escapeHtml(state.customAudioUrl)}"` : ""}></audio>
+        </div>
+      ` : ""}
       <h2 class="q-title">${q.type === "build" ? "Sắp xếp câu đúng ngữ pháp" : "Chọn đáp án chính xác nhất"}</h2>
       <div class="mascot-row">
         <img class="q-mascot ${lesson.combo >= 3 ? "anim-combo" : "anim-idle"}" id="q-mascot" src="${getMascotImg(mPose)}" alt="Linh vật">
         <div class="prompt-bubble">
-          <div class="prompt-kr">${promptRendered}</div>
+          <div class="prompt-kr ${state.krKeepAll !== false ? "keep-all" : ""}" id="v9-prompt-kr" style="font-size:${Math.round((Number(state.krFontScale) || 100) * 0.16)}px;">${promptRendered}</div>
           ${isSkip ? "" : `<div class="prompt-hint">${escapeHtml(q.hint || "")}</div>`}
           ${canSpeak ? `
             <div class="audio-controls">
@@ -4352,6 +4549,49 @@
       ${interactiveHtml}
     `;
 
+    const pkrEl = document.getElementById("v9-prompt-kr");
+    document.getElementById("v9-font-dec")?.addEventListener("click", () => {
+      state.krFontScale = Math.max(85, (Number(state.krFontScale) || 100) - 10);
+      if (pkrEl) pkrEl.style.fontSize = Math.round(state.krFontScale * 0.16) + "px";
+      saveState(true);
+    });
+    document.getElementById("v9-font-inc")?.addEventListener("click", () => {
+      state.krFontScale = Math.min(145, (Number(state.krFontScale) || 100) + 10);
+      if (pkrEl) pkrEl.style.fontSize = Math.round(state.krFontScale * 0.16) + "px";
+      saveState(true);
+    });
+    document.getElementById("v9-keep-all")?.addEventListener("click", (e) => {
+      state.krKeepAll = !(state.krKeepAll !== false);
+      e.currentTarget.classList.toggle("active", state.krKeepAll);
+      pkrEl?.classList.toggle("keep-all", state.krKeepAll);
+      saveState(true);
+    });
+    const audioUrlInput = document.getElementById("v9-audio-url");
+    const audioFileInput = document.getElementById("v9-audio-file");
+    const audioEl = document.getElementById("v9-audio-el");
+    if (audioEl && !state.customAudioUrl && window._v9ObjUrl) {
+      audioEl.src = window._v9ObjUrl;
+    }
+    audioUrlInput?.addEventListener("change", () => {
+      const u = audioUrlInput.value.trim();
+      state.customAudioUrl = u;
+      if (u && window._v9ObjUrl) { URL.revokeObjectURL(window._v9ObjUrl); window._v9ObjUrl = ""; }
+      if (audioEl) {
+        if (u) audioEl.src = u;
+        else audioEl.removeAttribute("src");
+      }
+      saveState(true);
+    });
+    audioFileInput?.addEventListener("change", () => {
+      const f = audioFileInput.files && audioFileInput.files[0];
+      if (f && audioEl) {
+        if (window._v9ObjUrl) URL.revokeObjectURL(window._v9ObjUrl);
+        window._v9ObjUrl = URL.createObjectURL(f);
+        audioEl.src = window._v9ObjUrl;
+        audioEl.load();
+        showToast(`Đã nạp file nghe: ${f.name}`, "ok");
+      }
+    });
     if (!isSkip) {
       lessonBody.querySelectorAll(".gloss-w").forEach((el) => {
         el.addEventListener("click", (e) => {
@@ -4789,7 +5029,8 @@
 
   function getFilteredBaseCards(onlyUnlocked) {
     const pool = getAllFlashcards();
-    return onlyUnlocked ? pool.filter((c) => c._lazy || isTierUnlocked(c.tier || 1)) : pool;
+    const viReady = state.showPendingVi ? pool : pool.filter((c) => !c.viPending);
+    return onlyUnlocked ? viReady.filter((c) => c._lazy || isTierUnlocked(c.tier || 1)) : viReady;
   }
 
   // Dynamically builds topic groups and auto-splits topics > 200 cards into "Chủ đề 1", "Chủ đề 2"...
@@ -6928,6 +7169,97 @@
     openOnboarding(1);
   }
 })();
+
+  // =========================================================================
+  // v9: 원고지 WRITING COUNTER MODAL & PENDING-VI FILTER TOGGLE
+  // =========================================================================
+  let _wongoMode = "53";
+  function updateWongoMeter() {
+    const ta = document.getElementById("v9-wongo-text");
+    const cntEl = document.getElementById("v9-wongo-count");
+    const hintEl = document.getElementById("v9-wongo-hint");
+    if (!ta || !cntEl || !hintEl) return;
+    const len = ta.value.replace(/\r?\n/g, "").length;
+    const min = _wongoMode === "53" ? 200 : 600;
+    const max = _wongoMode === "53" ? 300 : 700;
+    cntEl.textContent = `${len} / ${min}–${max}자`;
+    if (len < min) {
+      cntEl.className = "warn";
+      hintEl.textContent = `Thiếu ${min - len} ký tự để đạt chuẩn`;
+    } else if (len <= max) {
+      cntEl.className = "ok";
+      hintEl.textContent = "Đạt chuẩn độ dài giấy thi 원고지!";
+    } else {
+      cntEl.className = "over";
+      hintEl.textContent = `Vượt ${len - max} ký tự — nên cắt gọn`;
+    }
+  }
+  function openWongoModal(mode) {
+    if (mode === "53" || mode === "54") _wongoMode = mode;
+    const modal = document.getElementById("v9-wongo-modal");
+    if (!modal) return;
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    modal.querySelectorAll(".v9-wongo-tab").forEach((b) => {
+      b.classList.toggle("active", b.dataset.wmode === _wongoMode);
+    });
+    updateWongoMeter();
+  }
+  function closeWongoModal() {
+    const modal = document.getElementById("v9-wongo-modal");
+    if (!modal) return;
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+  }
+  document.getElementById("v9-wongo-close")?.addEventListener("click", closeWongoModal);
+  document.getElementById("v9-wongo-modal")?.addEventListener("click", (e) => {
+    if (e.target.id === "v9-wongo-modal") closeWongoModal();
+  });
+  document.querySelectorAll(".v9-wongo-tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      _wongoMode = btn.dataset.wmode || "53";
+      document.querySelectorAll(".v9-wongo-tab").forEach((b) => b.classList.toggle("active", b === btn));
+      updateWongoMeter();
+    });
+  });
+  document.getElementById("v9-wongo-text")?.addEventListener("input", updateWongoMeter);
+  document.getElementById("v9-wongo-grade")?.addEventListener("click", () => {
+    const text = (document.getElementById("v9-wongo-text")?.value || "").trim();
+    if (text && navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).catch(() => {});
+    }
+    closeWongoModal();
+    const aiTabBtn = document.querySelector('.nav-btn[data-tab="practice"]');
+    if (aiTabBtn) aiTabBtn.click();
+    showToast(text ? "Đã chép bài viết — dán vào ô chấm AI nhé!" : "Đã mở mục luyện tập & chấm AI!", "ok");
+  });
+
+  function refreshPendingViToggle() {
+    const allFcs = getAllFlashcards();
+    const pendingCnt = allFcs.filter((c) => c.viPending).length;
+    const readyCnt = allFcs.length - pendingCnt;
+    const lbl = document.getElementById("v9-pending-label");
+    const btn = document.getElementById("v9-toggle-pending-vi");
+    if (lbl) {
+      lbl.textContent = state.showPendingVi
+        ? `Đang hiện cả từ chờ dịch (${readyCnt} VI + ${pendingCnt} chờ)`
+        : `Chỉ học từ đã Việt hóa (${readyCnt} thẻ • ẩn ${pendingCnt} thẻ chờ)`;
+    }
+    if (btn) {
+      btn.textContent = state.showPendingVi ? "Ẩn từ chờ dịch" : "Hiện từ chờ dịch (EN)";
+      btn.classList.toggle("active", Boolean(state.showPendingVi));
+    }
+  }
+  document.getElementById("v9-toggle-pending-vi")?.addEventListener("click", () => {
+    state.showPendingVi = !state.showPendingVi;
+    saveState(true);
+    refreshPendingViToggle();
+    if (typeof renderBank === "function") renderBank();
+    if (typeof renderPackList === "function") renderPackList();
+    if (typeof renderPractice === "function") renderPractice();
+    showToast(state.showPendingVi ? "Đã bật hiển thị từ đang chờ nghĩa Việt" : "Chỉ hiện từ đã có nghĩa tiếng Việt", "ok");
+  });
+  setTimeout(refreshPendingViToggle, 400);
 </script>
 
 <div id="sc-preview-modal" class="sc-preview-modal" aria-label="Xem trước phiếu điểm PNG">
@@ -6942,5 +7274,30 @@
   </div>
 </div>
 <div id="gloss-pop" role="tooltip" aria-live="polite"><div class="gp-top"><span class="gp-kr" id="gp-kr"></span><button type="button" class="gp-say" id="gp-say">🔊</button></div><div class="gp-vi" id="gp-vi"></div></div>
+  <!-- v9: Quick 원고지 Writing Counter Modal (Q53 / Q54) -->
+  <div class="v9-modal-back" id="v9-wongo-modal" aria-hidden="true">
+    <div class="v9-modal" role="dialog" aria-label="Luyện viết 원고지 TOPIK II">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong style="font-size:15px;">✍️ Ô luyện viết 원고지 (đếm ký tự chuẩn)</strong>
+        <button class="v9-tool-chip" id="v9-wongo-close" type="button">✕ Đóng</button>
+      </div>
+      <div class="v9-wongo-tabs">
+        <button class="v9-wongo-tab active" data-wmode="53" type="button">Q53 · Biểu đồ (200–300자)</button>
+        <button class="v9-wongo-tab" data-wmode="54" type="button">Q54 · Nghị luận (600–700자)</button>
+      </div>
+      <textarea class="v9-wongo-ta" id="v9-wongo-text" placeholder="Nhập bài viết tiếng Hàn (dùng đuôi -(으)ㄴ/는다). Dấu cách &amp; dấu câu đều được đếm giống giấy thi 원고지..."></textarea>
+      <div class="v9-wongo-meter">
+        <span id="v9-wongo-count" class="warn">0 / 200–300자</span>
+        <span id="v9-wongo-hint" style="font-size:11px; color:var(--muted);">Chưa đủ độ dài tối thiểu</span>
+      </div>
+      <div class="v9-checklist">
+        <label><input type="checkbox"> Bố cục rõ ràng</label>
+        <label><input type="checkbox"> Đuôi văn viết -(으)ㄴ다</label>
+        <label><input type="checkbox"> Từ vựng số liệu/lập luận</label>
+        <label><input type="checkbox"> Đúng khoảng ký tự</label>
+      </div>
+      <button class="btn btn-primary btn-full" id="v9-wongo-grade" type="button">🤖 Chép bài &amp; mở AI chấm Writing</button>
+    </div>
+  </div>
 </body>
 </html>
