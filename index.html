@@ -3593,6 +3593,32 @@
     </div>
   </div>
 
+<!-- v13: Compact Lofi Chill / Motivation Music Drawer -->
+<div id="v13-music-backdrop" class="modal-backdrop">
+  <div class="modal-card v13-music-card">
+    <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+      <h2 style="margin:0; font-size:17px;">🎧 Nhạc nền ôn thi</h2>
+      <button type="button" class="icon-x" id="v13-music-close" aria-label="Đóng">✕</button>
+    </div>
+    <p style="font-size:12.5px; color:var(--muted); margin:0 0 12px;">Nhạc nền tạo trực tiếp trên máy (chạy offline, không ngắt giọng đọc tiếng Hàn trên iPhone).</p>
+    <div class="v13-music-modes">
+      <button type="button" class="v13-music-btn" data-m="lofi" id="v13-m-lofi">☕ Lofi Chill</button>
+      <button type="button" class="v13-music-btn" data-m="hype" id="v13-m-hype">🔥 Động lực</button>
+      <button type="button" class="v13-music-btn stop" data-m="off" id="v13-m-off">⏹ Tắt</button>
+    </div>
+    <div class="v13-vol-row">
+      <span>🔊 Âm lượng</span>
+      <input type="range" id="v13-music-vol" min="0" max="100" value="35">
+      <strong id="v13-vol-val">35%</strong>
+    </div>
+    <div class="v13-ext-links">
+      <a href="https://www.youtube.com/results?search_query=lofi+hip+hop+radio+beats+to+relax+study" target="_blank" rel="noopener">▶️ YouTube Lofi</a>
+      <a href="https://open.spotify.com/search/lofi%20study%20beats" target="_blank" rel="noopener">🟢 Spotify Chill</a>
+      <a href="https://soundcloud.com/search?q=lofi%20study%20beats" target="_blank" rel="noopener">🟠 SoundCloud</a>
+    </div>
+  </div>
+</div>
+
 <script>
 
   // === v11: Streak Freeze helper (pure & unit-testable) ===
@@ -8674,34 +8700,6 @@
   })();
 
 </script>
-
-
-
-<!-- v13: Compact Lofi Chill / Motivation Music Drawer -->
-<div id="v13-music-backdrop" class="modal-backdrop">
-  <div class="modal-card v13-music-card">
-    <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
-      <h2 style="margin:0; font-size:17px;">🎧 Nhạc nền ôn thi</h2>
-      <button type="button" class="icon-x" id="v13-music-close" aria-label="Đóng">✕</button>
-    </div>
-    <p style="font-size:12.5px; color:var(--muted); margin:0 0 12px;">Nhạc nền tạo trực tiếp trên máy (chạy offline, không ngắt giọng đọc tiếng Hàn trên iPhone).</p>
-    <div class="v13-music-modes">
-      <button type="button" class="v13-music-btn" data-m="lofi" id="v13-m-lofi">☕ Lofi Chill</button>
-      <button type="button" class="v13-music-btn" data-m="hype" id="v13-m-hype">🔥 Động lực</button>
-      <button type="button" class="v13-music-btn stop" data-m="off" id="v13-m-off">⏹ Tắt</button>
-    </div>
-    <div class="v13-vol-row">
-      <span>🔊 Âm lượng</span>
-      <input type="range" id="v13-music-vol" min="0" max="100" value="35">
-      <strong id="v13-vol-val">35%</strong>
-    </div>
-    <div class="v13-ext-links">
-      <a href="https://www.youtube.com/results?search_query=lofi+hip+hop+radio+beats+to+relax+study" target="_blank" rel="noopener">▶️ YouTube Lofi</a>
-      <a href="https://open.spotify.com/search/lofi%20study%20beats" target="_blank" rel="noopener">🟢 Spotify Chill</a>
-      <a href="https://soundcloud.com/search?q=lofi%20study%20beats" target="_blank" rel="noopener">🟠 SoundCloud</a>
-    </div>
-  </div>
-</div>
 
 </body>
 </html>
