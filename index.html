@@ -2760,11 +2760,6 @@
   }
   html[data-theme="light"] body { background: var(--bg); color: var(--text); }
   html[data-theme="light"] .unit-banner { color: #FFFFFF; }
-  html[data-theme="light"] .v12-login-hero {
-    background: linear-gradient(135deg, #E6F4FE 0%, #EDF9E3 100%);
-    border-color: #9AD2F9;
-  }
-  html[data-theme="light"] .v12-login-hero strong { color: #13222B; }
   html[data-theme="light"] .v12-roadmap { background: #FFFFFF; border-color: #D2DCE6; }
   html[data-theme="light"] .v12-lv-pill { background: #F0F5F9; color: #364B58; border-color: #D2DCE6; }
   html[data-theme="light"] .v12-stage-chip { background: #F4F7FA; border-color: #D2DCE6; color: #243946; }
@@ -2786,47 +2781,12 @@
   html[data-theme="light"] .feedback-sheet.bad { background: #FEEBEC; color: #8E1A22; border-color: #F3A5AA; }
   html[data-theme="light"] #gloss-pop { background: #FFFFFF; color: #13222B; border-color: #1CB0F6; box-shadow: 0 8px 24px rgba(19,34,43,0.16); }
   html[data-theme="light"] .pack-bar { background: #EAF0F6; color: #13222B; border-color: #D2DCE6; }
+  html[data-theme="light"] .top-bar { background: rgba(255, 255, 255, 0.94); border-bottom-color: #D2DCE6; }
+  html[data-theme="light"] .phase-header { background: #FFFFFF; border-color: #D2DCE6; color: #13222B; }
+  html[data-theme="light"] .node-meta strong { color: #13222B; }
+  html[data-theme="light"] .node-meta span { color: #526877; }
+  html[data-theme="light"] .v11-freeze-row { border-top-color: rgba(19, 34, 43, 0.12); }
   .srs-back { overflow-y: auto; -webkit-overflow-scrolling: touch; padding-bottom: 44px; justify-content: flex-start; padding-top: 48px; }
-
-  .v12-login-hero {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 12px 14px;
-    margin: 0 0 12px;
-    border-radius: 16px;
-    background: linear-gradient(135deg, rgba(28,176,246,0.18) 0%, rgba(88,204,2,0.14) 100%);
-    border: 1.5px solid rgba(28,176,246,0.48);
-  }
-  .v12-login-hero-copy { flex: 1; min-width: 0; }
-  .v12-login-hero strong {
-    display: block;
-    font-size: 14px;
-    line-height: 1.25;
-    color: var(--text);
-    margin-bottom: 2px;
-  }
-  .v12-login-hero small {
-    display: block;
-    font-size: 12px;
-    color: var(--muted);
-    line-height: 1.3;
-  }
-  .v12-login-btn {
-    flex-shrink: 0;
-    background: #1CB0F6;
-    color: #FFFFFF;
-    border: none;
-    border-bottom: 3px solid #1899D6;
-    border-radius: 12px;
-    padding: 9px 14px;
-    font-size: 13px;
-    font-weight: 800;
-    cursor: pointer;
-    white-space: nowrap;
-  }
-  .v12-login-btn:active { transform: translateY(1px); border-bottom-width: 2px; }
 
   .v12-roadmap {
     background: var(--bg-card);
@@ -3003,6 +2963,36 @@
   html[data-theme="light"] .v13-profile-username { color: #13222B; }
   html[data-theme="light"] .v13-music-btn { background: #F0F5F9; color: #13222B; border-color: #D2DCE6; }
   html[data-theme="light"] .v13-ext-links a { background: #F0F5F9; color: #13222B; border-color: #D2DCE6; }
+
+  /* v13-patch: Light Mode soft 3D shadows (replaces hardcoded dark #101A1F / #1A272E) */
+  html[data-theme="light"] .btn,
+  html[data-theme="light"] .menu-row,
+  html[data-theme="light"] .opt-btn,
+  html[data-theme="light"] .choice-card { box-shadow: 0 4px 0 #B8C8D6; }
+  html[data-theme="light"] .btn:active:not(:disabled) { box-shadow: 0 1px 0 #B8C8D6; }
+  html[data-theme="light"] .btn-sm,
+  html[data-theme="light"] .token { box-shadow: 0 3px 0 #B8C8D6; }
+  html[data-theme="light"] .menu-row:active,
+  html[data-theme="light"] .opt-btn:active:not(:disabled),
+  html[data-theme="light"] .audio-btn { box-shadow: 0 2px 0 #B8C8D6; }
+  html[data-theme="light"] .token:active { box-shadow: 0 1px 0 #B8C8D6; }
+  html[data-theme="light"] .node-btn.locked { box-shadow: 0 7px 0 #C4D2DF; }
+  html[data-theme="light"] .node-btn.locked:active { box-shadow: 0 2px 0 #C4D2DF; }
+  html[data-theme="light"] .btn-teal { box-shadow: 0 4px 0 #008B81; }
+  html[data-theme="light"] .unit-banner { box-shadow: 0 5px 0 #0F6FA3; }
+  html[data-theme="light"] .opt-btn.selected { box-shadow: 0 4px 0 #126F9C; }
+  html[data-theme="light"] .track-tab.active-topik { box-shadow: 0 3px 0 #1382bd; }
+  html[data-theme="light"] .v13-profile-hero { background: #FFFFFF; border-color: #D2DCE6; }
+
+  /* v13-patch: Prevent iOS Safari auto-zoom on input focus (<16px triggers zoom) */
+  input[type="text"],
+  input[type="tel"],
+  input[type="password"],
+  input[type="url"],
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
 
   .v13-profile-hero {
     display: flex;
@@ -8474,14 +8464,28 @@
         return "tok_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 10);
       }
     }
+    function loadSessionToken() {
+      try {
+        const raw = localStorage.getItem(TOKEN_KEY);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== "object" || !parsed.token || !parsed.displayName) return null;
+        return parsed;
+      } catch (e) {
+        return null;
+      }
+    }
     function saveSessionToken(a) {
       if (!a || !a.displayName) return;
+      const uname = String(a.username || a.displayName);
+      const dname = String(a.displayName);
       try {
-        const existing = JSON.parse(localStorage.getItem(TOKEN_KEY) || "null");
-        if (existing && existing.displayName === a.displayName && existing.token) return;
+        const existing = loadSessionToken();
+        if (existing && existing.username === uname && existing.displayName === dname && existing.token) return;
         localStorage.setItem(TOKEN_KEY, JSON.stringify({
           token: genToken(),
-          displayName: a.displayName,
+          username: uname,
+          displayName: dname,
           savedAt: Date.now()
         }));
       } catch (e) {}
@@ -8545,13 +8549,25 @@
     let mCtx = null, mGain = null, mTimer = null, mMode = "off";
     let mVol = 35;
     try {
-      const sv = Number(localStorage.getItem(VOL_KEY));
-      if (!Number.isNaN(sv) && sv >= 0 && sv <= 100) mVol = sv;
+      const rawVol = localStorage.getItem(VOL_KEY);
+      if (rawVol !== null && rawVol !== "") {
+        const sv = Number(rawVol);
+        if (!Number.isNaN(sv) && sv >= 0 && sv <= 100) mVol = sv;
+      }
     } catch (e) {}
 
     function stopMusic() {
       if (mTimer) { clearInterval(mTimer); mTimer = null; }
       mMode = "off";
+      if (mGain && mCtx) {
+        try {
+          mGain.gain.cancelScheduledValues(mCtx.currentTime);
+          mGain.gain.setValueAtTime(0, mCtx.currentTime);
+        } catch (e) {}
+      }
+      if (mCtx && mCtx.state === "running") {
+        try { mCtx.suspend(); } catch (e) {}
+      }
       updateMusicUI();
     }
     function playChord(freqs, dur, type) {
@@ -8653,6 +8669,7 @@
     }
     const _btnProfMusic = document.getElementById("btn-prof-music");
     if (_btnProfMusic) _btnProfMusic.addEventListener("click", () => window._v13OpenMusic());
+    window.addEventListener("pagehide", stopMusic);
     updateMusicUI();
   })();
 
