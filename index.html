@@ -515,8 +515,9 @@
     transform: translateX(-50%);
     width: 100%;
     max-width: 520px;
-    background: rgba(19, 31, 36, 0.96);
+    background: #131F24;
     border-top: 2px solid var(--border);
+    box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.32);
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 2px;
@@ -2989,6 +2990,139 @@
   .v12-ex-block .v12-ex-kr { color: var(--text); font-weight: 600; word-break: keep-all; }
   .v12-ex-block .v12-ex-vi { color: var(--muted); font-size: 12px; margin-top: 3px; }
 
+
+  /* === v13: Profile Hero, Opaque Nav, Gate Auth, Music Drawer === */
+  html[data-theme="light"] .bottom-nav {
+    background: #FFFFFF;
+    border-top-color: #D2DCE6;
+    box-shadow: 0 -6px 18px rgba(19, 34, 43, 0.08);
+  }
+  html[data-theme="light"] .card { background: #FFFFFF; border-color: #D2DCE6; color: #13222B; }
+  html[data-theme="light"] .profile-item { background: transparent; border-color: #E2EAF1; color: #13222B; }
+  html[data-theme="light"] .modal-card { background: #FFFFFF; color: #13222B; border-color: #D2DCE6; }
+  html[data-theme="light"] .v13-profile-username { color: #13222B; }
+  html[data-theme="light"] .v13-music-btn { background: #F0F5F9; color: #13222B; border-color: #D2DCE6; }
+  html[data-theme="light"] .v13-ext-links a { background: #F0F5F9; color: #13222B; border-color: #D2DCE6; }
+
+  .v13-profile-hero {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+  }
+  .v13-avatar-wrap {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    background: var(--bg-elev);
+    border: 2.5px solid var(--green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .v13-avatar-wrap img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    display: block;
+  }
+  .v13-profile-meta {
+    flex: 1;
+    min-width: 0;
+  }
+  .v13-profile-username {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .v13-profile-role {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--muted);
+    margin: 3px 0 8px;
+  }
+  .v13-profile-bar-track {
+    width: 100%;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(147, 168, 179, 0.28);
+    overflow: hidden;
+  }
+  .v13-profile-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #58CC02 0%, #7AE62B 100%);
+    transition: width 0.25s ease;
+  }
+  .v13-profile-bar-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  .v13-music-modes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .v13-music-btn {
+    border: 1.5px solid var(--border);
+    background: var(--bg-elev);
+    color: var(--text);
+    border-radius: 12px;
+    padding: 10px 6px;
+    font-size: 12.5px;
+    font-weight: 800;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .v13-music-btn.active {
+    border-color: var(--green);
+    background: rgba(88, 204, 2, 0.16);
+    color: var(--green);
+  }
+  .v13-music-btn.stop {
+    color: var(--muted);
+  }
+  .v13-vol-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .v13-vol-row input[type="range"] {
+    flex: 1;
+    accent-color: #58CC02;
+  }
+  .v13-ext-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  .v13-ext-links a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text);
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 4px;
+  }
+  .view { padding-bottom: 108px !important; }
+
 </style>
 </head>
 <body>
@@ -3204,11 +3338,17 @@
 
   <!-- TAB 4: PROFILE -->
   <main id="view-profile" class="view">
-    <div class="card" style="display:flex; align-items:center; gap:14px;">
-      <img id="profile-mascot-img" alt="Linh vật" src="" style="width:76px; height:76px; object-fit:contain;">
-      <div>
-        <h3 id="profile-title" style="margin-bottom:4px; font-size:18px;">Chiến binh TOPIK II</h3>
-        <div id="profile-sub" style="font-size:12.5px; color:var(--muted); font-weight:700;"></div>
+    <div class="card v13-profile-hero" id="v13-profile-hero">
+      <div class="v13-avatar-wrap">
+        <img id="profile-mascot-img" alt="Linh vật" src="">
+      </div>
+      <div class="v13-profile-meta">
+        <div id="profile-title" class="v13-profile-username">Khách (Chưa đăng nhập)</div>
+        <div id="profile-sub" class="v13-profile-role">Chiến binh TOPIK II</div>
+        <div class="v13-profile-bar-track">
+          <div class="v13-profile-bar-fill" id="prof-progress-fill" style="width:0%"></div>
+        </div>
+        <div class="v13-profile-bar-label" id="prof-progress-label">0 / 7.238 từ · 0%</div>
       </div>
     </div>
 
@@ -3216,8 +3356,20 @@
       <h3>Cấu hình học tập</h3>
       <div class="profile-list">
         <button class="profile-item" id="btn-prof-auth" type="button">
-          <div>Tài khoản nhóm<span class="pi-sub">Đăng nhập / đổi nick &amp; PIN 4 số</span></div>
+          <div>Tài khoản nhóm<span class="pi-sub" id="prof-auth-sub">Đăng nhập / đổi nick &amp; PIN 4 số</span></div>
           <span class="pi-chev">›</span>
+        </button>
+        <button class="profile-item" id="btn-prof-logout" type="button" style="display:none;">
+          <div style="color:var(--red);">Đăng xuất<span class="pi-sub">Xoá phiên đăng nhập trên máy này</span></div>
+          <span class="pi-chev">›</span>
+        </button>
+        <button class="profile-item" id="btn-prof-theme" type="button">
+          <div>Giao diện Sáng / Tối<span class="pi-sub" id="prof-theme-sub">Đang dùng: Tối (Dark Mode)</span></div>
+          <span class="pi-chev" id="prof-theme-icon">🌙</span>
+        </button>
+        <button class="profile-item" id="btn-prof-music" type="button">
+          <div>Nhạc Lofi Chill / Động lực<span class="pi-sub" id="prof-music-sub">Đang tắt · Có chỉnh âm lượng</span></div>
+          <span class="pi-chev">🎧</span>
         </button>
         <button class="profile-item" id="btn-change-mascot" type="button">
           <div>Linh vật đồng hành<span class="pi-sub">Capybara Chill ↔ Sharky</span></div>
@@ -4591,25 +4743,6 @@
     const list = document.getElementById("path-list");
     list.innerHTML = "";
 
-    // v12: Prominent login banner at the very top when not signed in
-    const isLoggedIn = (typeof auth !== "undefined" && auth && auth.displayName);
-    if (!isLoggedIn) {
-      const loginHero = document.createElement("div");
-      loginHero.className = "v12-login-hero";
-      loginHero.id = "v12-login-hero";
-      loginHero.innerHTML = `
-        <div class="v12-login-hero-copy">
-          <strong>Đăng nhập để lưu tiến độ</strong>
-          <small>Đồng bộ chuỗi ngày học &amp; từ vựng giữa điện thoại và máy tính.</small>
-        </div>
-        <button type="button" class="v12-login-btn" id="v12-btn-login-top">Đăng nhập</button>
-      `;
-      loginHero.querySelector("#v12-btn-login-top").addEventListener("click", () => {
-        if (typeof openAuthModal === "function") openAuthModal();
-      });
-      list.appendChild(loginHero);
-    }
-
     // v7: 2-Track Switcher (1 tap)
     const switcher = document.createElement("div");
     if (window._syncGzHud) window._syncGzHud();
@@ -4845,9 +4978,26 @@
 
   function renderProfile() {
     document.getElementById("profile-mascot-img").src = getMascotImg(state.mode === "hell" ? "combo" : "idle");
-    document.getElementById("profile-title").textContent = (typeof auth !== "undefined" && auth && auth.displayName) ? auth.displayName : "Khách (Chưa đăng nhập)";
+    const _pLogged = (typeof auth !== "undefined" && auth && auth.displayName);
+    document.getElementById("profile-title").textContent = _pLogged ? auth.displayName : "Khách (Chưa đăng nhập)";
     document.getElementById("profile-sub").textContent =
-      `${state.track === "eps" ? "🦺 EPS-TOPIK" : "🎯 TOPIK II"} • ${SPRITES[state.mascot]?.name} • ${state.mode === "hell" ? "Địa Ngục (x2 XP)" : "Thường (Chill)"}`;
+      `${state.track === "eps" ? "Chiến binh EPS-TOPIK" : "Chiến binh TOPIK II"} · ${state.mode === "hell" ? "Địa Ngục" : "Chill"}`;
+    const _srsLearned = Object.keys(state.srs || {}).filter((k) => /^v\d{2}_/.test(k)).length;
+    const _totalVocab = 7238;
+    const _pct = Math.min(100, Math.round((_srsLearned / _totalVocab) * 100));
+    const _pFill = document.getElementById("prof-progress-fill");
+    const _pLbl = document.getElementById("prof-progress-label");
+    if (_pFill) _pFill.style.width = _pct + "%";
+    if (_pLbl) _pLbl.textContent = `${_srsLearned.toLocaleString("vi-VN")} / ${_totalVocab.toLocaleString("vi-VN")} từ · ${_pct}%`;
+    const _btnLogout = document.getElementById("btn-prof-logout");
+    const _authSub = document.getElementById("prof-auth-sub");
+    if (_btnLogout) _btnLogout.style.display = _pLogged ? "flex" : "none";
+    if (_authSub) _authSub.textContent = _pLogged ? `Đang dùng: ${auth.displayName} (Bấm để đổi nick)` : "Đăng nhập / tạo nick & PIN 4 số";
+    const _isLight = document.documentElement.getAttribute("data-theme") === "light";
+    const _tSub = document.getElementById("prof-theme-sub");
+    const _tIco = document.getElementById("prof-theme-icon");
+    if (_tSub) _tSub.textContent = _isLight ? "Đang dùng: Sáng (Light Mode)" : "Đang dùng: Tối (Dark Mode)";
+    if (_tIco) _tIco.textContent = _isLight ? "☀️" : "🌙";
     document.getElementById("prof-streak").textContent = state.streak;
     document.getElementById("prof-xp").textContent = state.xp;
     document.getElementById("prof-mistakes").textContent = state.mistakes.length;
@@ -6734,8 +6884,7 @@
         gBadge.textContent = "⚪ Chưa đồng bộ máy chủ";
       }
     }
-    const _topHero = document.getElementById("v12-login-hero");
-    if (_topHero) _topHero.style.display = (typeof auth !== "undefined" && auth && auth.displayName) ? "none" : "flex";
+    if (typeof window._v13OnAuthChange === "function") window._v13OnAuthChange();
     if (statusText) {
       statusText.innerHTML = auth
         ? `Đang đăng nhập: <strong>${escapeHtml(auth.displayName)}</strong> (PIN đã lưu an toàn trên máy).${lastSyncError ? `<br><span style="color:var(--yellow)">${escapeHtml(lastSyncError)}</span>` : ""}`
@@ -8262,6 +8411,7 @@
           <h3>Lộ trình TOPIK (Cấp 1–6)</h3>
           <div class="v12-head-actions">
             <span class="v12-total-pct">${totalDone}/${totalAll} · ${totalPct}%</span>
+            <button type="button" class="v12-theme-btn" id="v13-music-pill" title="Nhạc Lofi / Động lực">🎧</button>
             <button type="button" class="v12-theme-btn" id="v12-theme-toggle" title="Đổi giao diện sáng/tối">${isLight ? "🌙" : "☀️"}</button>
           </div>
         </div>
@@ -8279,6 +8429,8 @@
       `;
 
       wrap.querySelector("#v12-theme-toggle").addEventListener("click", () => window._v12ToggleTheme());
+      const _mPill = wrap.querySelector("#v13-music-pill");
+      if (_mPill) _mPill.addEventListener("click", () => window._v13OpenMusic && window._v13OpenMusic());
       wrap.querySelectorAll(".v12-lv-pill").forEach((btn) => {
         btn.addEventListener("click", () => {
           const lv = Number(btn.getAttribute("data-lv"));
@@ -8301,10 +8453,238 @@
 
       return wrap;
     };
+
+    // v13 FIX: Re-render Path immediately now that window._v12RenderRoadmap is defined!
+    if (typeof renderPath === "function") {
+      try { renderPath(); } catch (e) {}
+    }
+    if (typeof renderProfile === "function") {
+      try { renderProfile(); } catch (e) {}
+    }
+
+    // v13: Session Token persistence + Login Gate on launch + Logout in Profile
+    const TOKEN_KEY = "topik_session_token_v13";
+    const GUEST_KEY = "topik_guest_v13";
+    function genToken() {
+      try {
+        const arr = new Uint8Array(18);
+        crypto.getRandomValues(arr);
+        return Array.from(arr, (b) => b.toString(16).padStart(2, "0")).join("");
+      } catch (e) {
+        return "tok_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 10);
+      }
+    }
+    function saveSessionToken(a) {
+      if (!a || !a.displayName) return;
+      try {
+        const existing = JSON.parse(localStorage.getItem(TOKEN_KEY) || "null");
+        if (existing && existing.displayName === a.displayName && existing.token) return;
+        localStorage.setItem(TOKEN_KEY, JSON.stringify({
+          token: genToken(),
+          displayName: a.displayName,
+          savedAt: Date.now()
+        }));
+      } catch (e) {}
+    }
+    if (typeof auth !== "undefined" && auth && auth.displayName) {
+      saveSessionToken(auth);
+    }
+
+    window._v13OnAuthChange = function() {
+      if (typeof auth !== "undefined" && auth && auth.displayName) {
+        saveSessionToken(auth);
+        try { sessionStorage.removeItem(GUEST_KEY); } catch (e) {}
+      }
+      if (typeof renderProfile === "function") renderProfile();
+      if (typeof renderPath === "function") renderPath();
+    };
+    const _btnCancel = document.getElementById("btn-auth-cancel");
+    if (_btnCancel) {
+      _btnCancel.addEventListener("click", () => {
+        try { sessionStorage.setItem(GUEST_KEY, "1"); } catch (e) {}
+      });
+    }
+    const _btnLogoutProf = document.getElementById("btn-prof-logout");
+    if (_btnLogoutProf) {
+      _btnLogoutProf.addEventListener("click", () => {
+        try { localStorage.removeItem(TOKEN_KEY); } catch (e) {}
+        try { sessionStorage.removeItem(GUEST_KEY); } catch (e) {}
+        if (typeof auth !== "undefined") {
+          auth = null;
+          if (typeof saveAuth === "function") saveAuth();
+        }
+        if (typeof updateSyncBadges === "function") updateSyncBadges();
+        if (typeof renderProfile === "function") renderProfile();
+        if (typeof renderPath === "function") renderPath();
+        showToast("Đã đăng xuất và xoá phiên đăng nhập trên máy.", "ok");
+        if (typeof openAuthModal === "function") openAuthModal();
+      });
+    }
+    const _btnThemeProf = document.getElementById("btn-prof-theme");
+    if (_btnThemeProf) {
+      _btnThemeProf.addEventListener("click", () => {
+        if (window._v12ToggleTheme) window._v12ToggleTheme();
+        if (typeof renderProfile === "function") renderProfile();
+      });
+    }
+
+    // Auto-open login gate when visiting the link with no saved auth & not guest
+    setTimeout(() => {
+      const hasAuth = (typeof auth !== "undefined" && auth && auth.displayName);
+      let isGuest = false;
+      try { isGuest = sessionStorage.getItem(GUEST_KEY) === "1"; } catch (e) {}
+      if (!hasAuth && !isGuest) {
+        const obOpen = document.getElementById("onboard-modal")?.classList.contains("open");
+        if (obOpen) document.getElementById("onboard-modal").classList.remove("open");
+        if (typeof openAuthModal === "function") openAuthModal();
+      }
+    }, 180);
+
+    // v13: Offline Web Audio Ambient Lofi / Motivation Music Player
+    const VOL_KEY = "topik_music_vol_v13";
+    let mCtx = null, mGain = null, mTimer = null, mMode = "off";
+    let mVol = 35;
+    try {
+      const sv = Number(localStorage.getItem(VOL_KEY));
+      if (!Number.isNaN(sv) && sv >= 0 && sv <= 100) mVol = sv;
+    } catch (e) {}
+
+    function stopMusic() {
+      if (mTimer) { clearInterval(mTimer); mTimer = null; }
+      mMode = "off";
+      updateMusicUI();
+    }
+    function playChord(freqs, dur, type) {
+      if (!mCtx || !mGain) return;
+      const now = mCtx.currentTime;
+      freqs.forEach((f, idx) => {
+        const osc = mCtx.createOscillator();
+        const g = mCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(f, now);
+        g.gain.setValueAtTime(0.0001, now);
+        g.gain.linearRampToValueAtTime(0.14 / freqs.length, now + 0.18 + idx * 0.04);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+        osc.connect(g);
+        g.connect(mGain);
+        osc.start(now);
+        osc.stop(now + dur + 0.05);
+      });
+    }
+    function startMusic(mode) {
+      if (mode === "off") { stopMusic(); return; }
+      try {
+        if (!mCtx) {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          mCtx = new AC();
+          mGain = mCtx.createGain();
+          mGain.connect(mCtx.destination);
+        }
+        if (mCtx.state === "suspended") mCtx.resume();
+        mGain.gain.setValueAtTime((mVol / 100) * 0.55, mCtx.currentTime);
+      } catch (e) {
+        showToast("Trình duyệt không hỗ trợ phát nhạc nền.", "bad");
+        return;
+      }
+      if (mTimer) { clearInterval(mTimer); mTimer = null; }
+      mMode = mode;
+      let step = 0;
+      const lofiChords = [
+        [261.63, 329.63, 392.00, 493.88],
+        [220.00, 261.63, 329.63, 392.00],
+        [174.61, 220.00, 261.63, 349.23],
+        [196.00, 246.94, 293.66, 392.00],
+      ];
+      const hypeChords = [
+        [293.66, 440.00, 587.33],
+        [220.00, 329.63, 440.00],
+        [246.94, 369.99, 493.88],
+        [196.00, 293.66, 392.00],
+      ];
+      const tick = () => {
+        if (mMode === "lofi") {
+          playChord(lofiChords[step % lofiChords.length], 2.9, "sine");
+        } else if (mMode === "hype") {
+          playChord(hypeChords[step % hypeChords.length], 1.15, "triangle");
+        }
+        step += 1;
+      };
+      tick();
+      mTimer = setInterval(tick, mMode === "lofi" ? 3100 : 1200);
+      updateMusicUI();
+    }
+    function updateMusicUI() {
+      const ids = { lofi: "v13-m-lofi", hype: "v13-m-hype", off: "v13-m-off" };
+      Object.entries(ids).forEach(([k, id]) => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle("active", mMode === k);
+      });
+      const sub = document.getElementById("prof-music-sub");
+      if (sub) {
+        sub.textContent = mMode === "off"
+          ? "Đang tắt · Có chỉnh âm lượng"
+          : (mMode === "lofi" ? `Đang phát: Lofi Chill (${mVol}%)` : `Đang phát: Động lực (${mVol}%)`);
+      }
+      const volInput = document.getElementById("v13-music-vol");
+      const volVal = document.getElementById("v13-vol-val");
+      if (volInput) volInput.value = String(mVol);
+      if (volVal) volVal.textContent = mVol + "%";
+    }
+
+    const mBackdrop = document.getElementById("v13-music-backdrop");
+    window._v13OpenMusic = () => {
+      updateMusicUI();
+      if (mBackdrop) mBackdrop.classList.add("open");
+    };
+    const mClose = document.getElementById("v13-music-close");
+    if (mClose) mClose.addEventListener("click", () => mBackdrop && mBackdrop.classList.remove("open"));
+    if (mBackdrop) mBackdrop.addEventListener("click", (e) => { if (e.target === mBackdrop) mBackdrop.classList.remove("open"); });
+    document.querySelectorAll(".v13-music-btn").forEach((b) => {
+      b.addEventListener("click", () => startMusic(b.getAttribute("data-m")));
+    });
+    const volSlider = document.getElementById("v13-music-vol");
+    if (volSlider) {
+      volSlider.addEventListener("input", () => {
+        mVol = Math.max(0, Math.min(100, Number(volSlider.value) || 0));
+        try { localStorage.setItem(VOL_KEY, String(mVol)); } catch (e) {}
+        if (mGain && mCtx) mGain.gain.setValueAtTime((mVol / 100) * 0.55, mCtx.currentTime);
+        updateMusicUI();
+      });
+    }
+    const _btnProfMusic = document.getElementById("btn-prof-music");
+    if (_btnProfMusic) _btnProfMusic.addEventListener("click", () => window._v13OpenMusic());
+    updateMusicUI();
   })();
 
 </script>
 
+
+
+<!-- v13: Compact Lofi Chill / Motivation Music Drawer -->
+<div id="v13-music-backdrop" class="modal-backdrop">
+  <div class="modal-card v13-music-card">
+    <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+      <h2 style="margin:0; font-size:17px;">🎧 Nhạc nền ôn thi</h2>
+      <button type="button" class="icon-x" id="v13-music-close" aria-label="Đóng">✕</button>
+    </div>
+    <p style="font-size:12.5px; color:var(--muted); margin:0 0 12px;">Nhạc nền tạo trực tiếp trên máy (chạy offline, không ngắt giọng đọc tiếng Hàn trên iPhone).</p>
+    <div class="v13-music-modes">
+      <button type="button" class="v13-music-btn" data-m="lofi" id="v13-m-lofi">☕ Lofi Chill</button>
+      <button type="button" class="v13-music-btn" data-m="hype" id="v13-m-hype">🔥 Động lực</button>
+      <button type="button" class="v13-music-btn stop" data-m="off" id="v13-m-off">⏹ Tắt</button>
+    </div>
+    <div class="v13-vol-row">
+      <span>🔊 Âm lượng</span>
+      <input type="range" id="v13-music-vol" min="0" max="100" value="35">
+      <strong id="v13-vol-val">35%</strong>
+    </div>
+    <div class="v13-ext-links">
+      <a href="https://www.youtube.com/results?search_query=lofi+hip+hop+radio+beats+to+relax+study" target="_blank" rel="noopener">▶️ YouTube Lofi</a>
+      <a href="https://open.spotify.com/search/lofi%20study%20beats" target="_blank" rel="noopener">🟢 Spotify Chill</a>
+      <a href="https://soundcloud.com/search?q=lofi%20study%20beats" target="_blank" rel="noopener">🟠 SoundCloud</a>
+    </div>
+  </div>
+</div>
 
 </body>
 </html>
