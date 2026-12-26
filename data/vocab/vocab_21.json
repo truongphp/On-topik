@@ -13,7 +13,7 @@
       "vi": "sự báo trước, giới thiệu trước (trailer)",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -25,7 +25,7 @@
       "note": "명사 • VD: 저는 월급의 절반을 매달 은행에 예금해요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "(bank) deposit",
       "ex": "저는 월급의 절반을 매달 은행에 예금해요.",
       "viPending": false
@@ -39,7 +39,7 @@
       "note": "명사 • VD: 독감을 예방하기 위해 겨울이 오기 전에 주사를 맞았어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "prevention",
       "ex": "독감을 예방하기 위해 겨울이 오기 전에 주사를 맞았어요."
     },
@@ -52,7 +52,7 @@
       "note": "명사 • VD: 일기 예보에서 오후에 눈이 올 거라고 해서 우산을 챙겼어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "forecast",
       "ex": "일기 예보에서 오후에 눈이 올 거라고 해서 우산을 챙겼어요.",
       "viPending": false
@@ -66,7 +66,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -78,7 +78,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사"
+      "pos": "Danh từ"
     },
     {
       "id": "v21_007",
@@ -89,7 +89,7 @@
       "note": "명사 • VD: 오늘 시험은 예상보다 훨씬 쉬워서 기분이 좋아요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "expectation",
       "ex": "오늘 시험은 예상보다 훨씬 쉬워서 기분이 좋아요.",
       "viPending": false
@@ -103,7 +103,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -115,7 +115,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -126,7 +126,7 @@
       "vi": "mang tính nghệ thuật",
       "note": "관형사",
       "level": "TOPIK II (3-4)",
-      "pos": "관형사",
+      "pos": "Định từ",
       "viPending": false
     },
     {
@@ -138,7 +138,7 @@
       "note": "명사 • VD: 사촌 언니의 결혼식이 시내의 예식장에서 열려요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "wedding hall",
       "ex": "사촌 언니의 결혼식이 시내의 예식장에서 열려요.",
       "viPending": false
@@ -152,7 +152,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -164,7 +164,7 @@
       "note": "명사 • VD: 처음 만난 사람에게는 예의를 갖추어 인사해야 해요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "manner, etiquette",
       "ex": "처음 만난 사람에게는 예의를 갖추어 인사해야 해요.",
       "viPending": false
@@ -178,7 +178,7 @@
       "note": "명사 • VD: 어른과 식사할 때는 예절을 지켜서 먼저 수저를 들지 않아요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "manner, etiquette",
       "ex": "어른과 식사할 때는 예절을 지켜서 먼저 수저를 들지 않아요."
     },
@@ -191,7 +191,7 @@
       "note": "명사 • VD: 저는 다음 달에 한국에 갈 예정이라서 한국어를 공부해요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "plans",
       "ex": "저는 다음 달에 한국에 갈 예정이라서 한국어를 공부해요.",
       "viPending": false
@@ -204,7 +204,7 @@
       "vi": "sự dự đoán, tiên đoán",
       "note": "명사 • VD: 내일 일어날 일은 아무도 정확하게 예측하지 못해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "forecast",
       "ex": "내일 일어날 일은 아무도 정확하게 예측하지 못해요.",
       "viPending": false
@@ -218,7 +218,7 @@
       "note": "부사",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "부사",
+      "pos": "Phó từ",
       "viPending": false
     },
     {
@@ -229,7 +229,7 @@
       "vi": "chuyện xưa, chuyện cổ tích",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -240,7 +240,7 @@
       "vi": "năm (số 5); ồ, ôi",
       "note": "감탄사 • VD: 우리 집은 오 층에 있어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "감탄사",
+      "pos": "Thán từ",
       "en": "5",
       "ex": "우리 집은 오 층에 있어요.",
       "viPending": false
@@ -253,7 +253,7 @@
       "vi": "đi lại, qua lại",
       "note": "동사 • VD: 우리 집과 학교를 매일 걸어서 오가요.",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "en": "to come and go",
       "ex": "우리 집과 학교를 매일 걸어서 오가요.",
       "viPending": false
@@ -266,7 +266,7 @@
       "vi": "ngày nay, thời nay",
       "note": "명사 • VD: 오늘날의 아이들은 어릴 때부터 컴퓨터를 사용해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "today",
       "ex": "오늘날의 아이들은 어릴 때부터 컴퓨터를 사용해요.",
       "viPending": false
@@ -280,7 +280,7 @@
       "note": "명사 • VD: 주말에는 가족과 함께 오락실에 가서 게임을 해요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "entertainment",
       "ex": "주말에는 가족과 함께 오락실에 가서 게임을 해요.",
       "viPending": false
@@ -293,7 +293,7 @@
       "vi": "quán điện tử, khu trò chơi",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -304,7 +304,7 @@
       "vi": "trong thời gian dài, mãi mãi",
       "note": "부사",
       "level": "TOPIK II (3-4)",
-      "pos": "부사",
+      "pos": "Phó từ",
       "viPending": false
     },
     {
@@ -315,7 +315,7 @@
       "vi": "thật lâu, mãi mãi",
       "note": "부사",
       "level": "TOPIK II (3-4)",
-      "pos": "부사",
+      "pos": "Phó từ",
       "viPending": false
     },
     {
@@ -326,7 +326,7 @@
       "vi": "lâu, lâu dài",
       "note": "관형사 • VD: 저는 오랜 기다림 끝에 드디어 합격 소식을 들었어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "관형사",
+      "pos": "Định từ",
       "en": "long time",
       "ex": "저는 오랜 기다림 끝에 드디어 합격 소식을 들었어요.",
       "viPending": false
@@ -339,7 +339,7 @@
       "vi": "chỉ duy nhất, toàn tâm toàn ý",
       "note": "부사",
       "level": "TOPIK II (3-4)",
-      "pos": "부사",
+      "pos": "Phó từ",
       "viPending": false
     },
     {
@@ -350,7 +350,7 @@
       "vi": "lên xuống, đi lên đi xuống",
       "note": "동사 • VD: 엘리베이터가 고장 나서 계단을 오르내려야 했어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "en": "to go up and down",
       "ex": "엘리베이터가 고장 나서 계단을 오르내려야 했어요.",
       "viPending": false
@@ -363,7 +363,7 @@
       "vi": "chân phải",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -374,7 +374,7 @@
       "vi": "bên phải, phía phải",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -385,7 +385,7 @@
       "vi": "con vịt",
       "note": "명사 • VD: 공원에서 오리에게 빵을 주었어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "duck",
       "ex": "공원에서 오리에게 빵을 주었어요.",
       "viPending": false
@@ -399,7 +399,7 @@
       "note": "명사 • VD: 바다가 오염되면 물고기들도 살 수 없어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "pollution",
       "ex": "바다가 오염되면 물고기들도 살 수 없어요.",
       "viPending": false
@@ -412,7 +412,7 @@
       "vi": "chỉ, duy nhất",
       "note": "부사",
       "level": "TOPIK II (3-4)",
-      "pos": "부사",
+      "pos": "Phó từ",
       "viPending": false
     },
     {
@@ -423,7 +423,7 @@
       "vi": "con mực",
       "note": "명사 • VD: 바다에서 갓 잡은 오징어를 회로 먹었어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "squid",
       "ex": "바다에서 갓 잡은 오징어를 회로 먹었어요.",
       "viPending": false
@@ -436,7 +436,7 @@
       "vi": "xe máy, mô tô",
       "note": "명사 • VD: 아버지는 출근할 때 오토바이를 타고 가세요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "motorcycle",
       "ex": "아버지는 출근할 때 오토바이를 타고 가세요.",
       "viPending": false
@@ -449,7 +449,7 @@
       "vi": "nhạc kịch ô-pê-ra",
       "note": "명사 • VD: 저는 어제 처음으로 극장에서 오페라를 봤어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "opera",
       "ex": "저는 어제 처음으로 극장에서 오페라를 봤어요.",
       "viPending": false
@@ -462,7 +462,7 @@
       "vi": "căn hộ officetel (ở kết hợp văn phòng)",
       "note": "명사 • VD: 저는 회사 근처 오피스텔에서 혼자 지내고 있어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "officetel(office + hotel)",
       "ex": "저는 회사 근처 오피스텔에서 혼자 지내고 있어요.",
       "viPending": false
@@ -476,7 +476,7 @@
       "note": "명사 • VD: 작은 오해 때문에 친구와 싸웠지만 이야기를 하고 풀었어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "misunderstanding",
       "ex": "작은 오해 때문에 친구와 싸웠지만 이야기를 하고 풀었어요."
     },
@@ -488,7 +488,7 @@
       "vi": "Ngược lại / trái lại",
       "note": "부사 • VD: 비가 와서 오히려 시원하고 기분이 좋았어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "부사",
+      "pos": "Phó từ",
       "en": "rather",
       "ex": "비가 와서 오히려 시원하고 기분이 좋았어요."
     },
@@ -500,7 +500,7 @@
       "vi": "ngô, bắp",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -511,7 +511,7 @@
       "vi": "cả, toàn bộ, khắp",
       "note": "관형사 • VD: 오늘은 온 동네 사람들이 모여서 잔치를 했어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "관형사",
+      "pos": "Định từ",
       "en": "all~, entire",
       "ex": "오늘은 온 동네 사람들이 모여서 잔치를 했어요.",
       "viPending": false
@@ -524,7 +524,7 @@
       "vi": "đủ loại, đủ mọi thứ",
       "note": "관형사 • VD: 추석에는 온갖 맛있는 음식을 차려 놓고 가족이 모여요.",
       "level": "TOPIK II (3-4)",
-      "pos": "관형사",
+      "pos": "Định từ",
       "en": "various kinds of",
       "ex": "추석에는 온갖 맛있는 음식을 차려 놓고 가족이 모여요.",
       "viPending": false
@@ -537,7 +537,7 @@
       "vi": "trực tuyến (online)",
       "note": "명사 • VD: 저는 온라인으로 친구들과 자주 이야기해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "online",
       "ex": "저는 온라인으로 친구들과 자주 이야기해요.",
       "viPending": false
@@ -550,7 +550,7 @@
       "vi": "toàn thân, cả người",
       "note": "명사 • VD: 운동을 너무 많이 해서 온몸이 쑤시고 힘들어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "whole-body",
       "ex": "운동을 너무 많이 해서 온몸이 쑤시고 힘들어요.",
       "viPending": false
@@ -564,7 +564,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -575,7 +575,7 @@
       "vi": "suối nước nóng",
       "note": "명사 • VD: 겨울에 가족과 함께 온천에 가서 피로를 풀었어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "hot spring",
       "ex": "겨울에 가족과 함께 온천에 가서 피로를 풀었어요.",
       "viPending": false
@@ -588,7 +588,7 @@
       "vi": "toàn bộ, tất cả, đầy ắp",
       "note": "명사 • VD: 친구 생각이 나서 온통 머릿속이 복잡했어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "all, entire",
       "ex": "친구 생각이 나서 온통 머릿속이 복잡했어요.",
       "viPending": false
@@ -601,7 +601,7 @@
       "vi": "bước lên, leo lên",
       "note": "동사",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "viPending": false
     },
     {
@@ -612,7 +612,7 @@
       "vi": "lên xe/tàu, leo lên lưng",
       "note": "동사",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "viPending": false
     },
     {
@@ -623,7 +623,7 @@
       "vi": "đặt lên trên, để lên",
       "note": "동사 • VD: 짐을 선반 위에 올려놓으세요. 그러면 자리가 넓어져요.",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "en": "put on, place",
       "ex": "짐을 선반 위에 올려놓으세요. 그러면 자리가 넓어져요.",
       "viPending": false
@@ -636,7 +636,7 @@
       "vi": "ngước nhìn lên",
       "note": "동사",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "viPending": false
     },
     {
@@ -647,7 +647,7 @@
       "vi": "đúng đắn, ngay thẳng",
       "note": "형용사 • VD: 아이들에게 올바른 생활 습관을 가르치는 것이 중요해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "형용사",
+      "pos": "Tính từ",
       "en": "to be proper, to be honest",
       "ex": "아이들에게 올바른 생활 습관을 가르치는 것이 중요해요.",
       "viPending": false
@@ -660,7 +660,7 @@
       "vi": "mùa hè năm nay",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -671,7 +671,7 @@
       "vi": "di chuyển, chuyển (nhà/đồ); lây bệnh",
       "note": "동사 • VD: 이사할 때 친구들이 와서 짐을 같이 옮겨 줬어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "en": "move, transfer, translate",
       "ex": "이사할 때 친구들이 와서 짐을 같이 옮겨 줬어요.",
       "viPending": false
@@ -684,7 +684,7 @@
       "vi": "cách ăn mặc, trang phục",
       "note": "명사 • VD: 면접을 볼 때는 단정한 옷차림이 중요해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "dress, clothing",
       "ex": "면접을 볼 때는 단정한 옷차림이 중요해요.",
       "viPending": false
@@ -697,7 +697,7 @@
       "vi": "rượu vang",
       "note": "명사 • VD: 저녁에 스테이크와 함께 와인을 한 잔 마셨어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "wine",
       "ex": "저녁에 스테이크와 함께 와인을 한 잔 마셨어요.",
       "viPending": false
@@ -710,7 +710,7 @@
       "vi": "hoàn hảo",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -722,7 +722,7 @@
       "note": "명사 • VD: 저는 일 년 동안 준비한 작품을 드디어 완성했어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "completion",
       "ex": "저는 일 년 동안 준비한 작품을 드디어 완성했어요.",
       "viPending": false
@@ -736,7 +736,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -747,7 +747,7 @@
       "vi": "khứ hồi",
       "note": "명사 • VD: 부산까지 왕복 기차표를 미리 예매해 두었어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "round trip",
       "ex": "부산까지 왕복 기차표를 미리 예매해 두었어요.",
       "viPending": false
@@ -760,7 +760,7 @@
       "vi": "chẳng hiểu sao, tự dưng",
       "note": "부사 • VD: 오늘은 왠지 좋은 일이 생길 것 같아요.",
       "level": "TOPIK II (3-4)",
-      "pos": "부사",
+      "pos": "Phó từ",
       "en": "for some reason",
       "ex": "오늘은 왠지 좋은 일이 생길 것 같아요.",
       "viPending": false
@@ -773,7 +773,7 @@
       "vi": "ngoài, ngoại trừ",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -784,7 +784,7 @@
       "vi": "nhà ngoại",
       "note": "명사 • VD: 방학마다 외가에 가서 외할머니와 시간을 보내요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "maternal",
       "ex": "방학마다 외가에 가서 외할머니와 시간을 보내요.",
       "viPending": false
@@ -798,7 +798,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -810,7 +810,7 @@
       "note": "명사 • VD: 다리를 다쳐서 병원 외과에서 진료를 받았어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "surgery department",
       "ex": "다리를 다쳐서 병원 외과에서 진료를 받았어요.",
       "viPending": false
@@ -824,7 +824,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -836,7 +836,7 @@
       "note": "명사 • VD: 아버지가 외교관이라서 저는 여러 나라에서 살았어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "diplomat",
       "ex": "아버지가 외교관이라서 저는 여러 나라에서 살았어요.",
       "viPending": false
@@ -849,7 +849,7 @@
       "vi": "nỗi cô đơn",
       "note": "명사 • VD: 혼자 살면서 가끔 외로움을 느낄 때가 있어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "loneliness",
       "ex": "혼자 살면서 가끔 외로움을 느낄 때가 있어요.",
       "viPending": false
@@ -862,7 +862,7 @@
       "vi": "làm ngơ, phớt lờ; bề ngoài",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -874,7 +874,7 @@
       "note": "명사 • VD: 그는 외모는 평범하지만 성격이 좋아서 인기가 많아요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "appearance",
       "ex": "그는 외모는 평범하지만 성격이 좋아서 인기가 많아요.",
       "viPending": false
@@ -887,7 +887,7 @@
       "vi": "ngủ qua đêm ở ngoài",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -899,7 +899,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -911,7 +911,7 @@
       "note": "명사 • VD: 외삼촌이 저에게 선물을 사 주셨어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "maternal uncle",
       "ex": "외삼촌이 저에게 선물을 사 주셨어요.",
       "viPending": false
@@ -924,7 +924,7 @@
       "vi": "mợ (vợ của cậu)",
       "note": "명사 • VD: 외숙모가 만든 김치가 정말 맛있어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "maternal aunt",
       "ex": "외숙모가 만든 김치가 정말 맛있어요.",
       "viPending": false
@@ -937,7 +937,7 @@
       "vi": "ăn ngoài, đi ăn tiệm",
       "note": "명사 • VD: 주말에 가족과 함께 좋아하는 식당에서 외식을 했어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "eating out",
       "ex": "주말에 가족과 함께 좋아하는 식당에서 외식을 했어요.",
       "viPending": false
@@ -950,7 +950,7 @@
       "vi": "con trai duy nhất",
       "note": "명사 • VD: 외아들인 형은 부모님을 가까이에서 모시고 살아요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "only son",
       "ex": "외아들인 형은 부모님을 가까이에서 모시고 살아요.",
       "viPending": false
@@ -963,7 +963,7 @@
       "vi": "đồ mặc ra ngoài",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -974,7 +974,7 @@
       "vi": "la hét, hô to",
       "note": "동사 • VD: 응원단은 경기장에서 선수들의 이름을 크게 외쳤어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "en": "to scream, to shout",
       "ex": "응원단은 경기장에서 선수들의 이름을 크게 외쳤어요.",
       "viPending": false
@@ -987,7 +987,7 @@
       "vi": "áo khoác ngoài",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -999,7 +999,7 @@
       "note": "명사 • VD: 저는 방학마다 외할머니 댁에서 지내요.",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "maternal grandmother",
       "ex": "저는 방학마다 외할머니 댁에서 지내요.",
       "viPending": false
@@ -1013,7 +1013,7 @@
       "note": "명사 • VD: 외할아버지가 저에게 용돈을 주셨어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "maternal grandfather",
       "ex": "외할아버지가 저에게 용돈을 주셨어요.",
       "viPending": false
@@ -1026,7 +1026,7 @@
       "vi": "chân trái",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1037,7 +1037,7 @@
       "vi": "bên trái, phía trái",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1048,7 +1048,7 @@
       "vi": "nệm trải giường",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1059,7 +1059,7 @@
       "vi": "tập yoga",
       "note": "명사 • VD: 저는 아침마다 집에서 요가를 하면서 하루를 시작해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "yoga",
       "ex": "저는 아침마다 집에서 요가를 하면서 하루를 시작해요.",
       "viPending": false
@@ -1073,7 +1073,7 @@
       "note": "명사 • VD: 손님이 음식을 바꿔 달라고 요구해서 새로 만들어 줬어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "request",
       "ex": "손님이 음식을 바꿔 달라고 요구해서 새로 만들어 줬어요.",
       "viPending": false
@@ -1086,7 +1086,7 @@
       "vi": "sữa chua",
       "note": "명사 • VD: 저는 아침에 빵과 요구르트를 먹어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "yogurt",
       "ex": "저는 아침에 빵과 요구르트를 먹어요.",
       "viPending": false
@@ -1099,7 +1099,7 @@
       "vi": "công thức nấu ăn",
       "note": "명사 • VD: 할머니의 요리법을 배워서 김치찌개를 만들어 봤어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "recipe",
       "ex": "할머니의 요리법을 배워서 김치찌개를 만들어 봤어요.",
       "viPending": false
@@ -1112,7 +1112,7 @@
       "vi": "gần đây, dạo này",
       "note": "명사 • VD: 요새 저는 한국어 공부에 푹 빠져 있어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "recently, these days",
       "ex": "요새 저는 한국어 공부에 푹 빠져 있어요.",
       "viPending": false
@@ -1125,7 +1125,7 @@
       "vi": "yếu tố",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1136,7 +1136,7 @@
       "vi": "sự tóm tắt",
       "note": "명사 • VD: 선생님이 책의 내용을 세 줄로 요약해 보라고 하셨어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "summary",
       "ex": "선생님이 책의 내용을 세 줄로 요약해 보라고 하셨어요.",
       "viPending": false
@@ -1149,7 +1149,7 @@
       "vi": "nguyên nhân, nhân tố",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1160,7 +1160,7 @@
       "vi": "dạo này, thời gian gần đây",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1172,7 +1172,7 @@
       "note": "명사 • VD: 친구가 이사를 도와 달라고 요청해서 주말에 가기로 했어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "request",
       "ex": "친구가 이사를 도와 달라고 요청해서 주말에 가기로 했어요.",
       "viPending": false
@@ -1186,7 +1186,7 @@
       "note": "명사 • VD: 친구에게 욕을 해서 선생님께 혼났어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "abusive language",
       "ex": "친구에게 욕을 해서 선생님께 혼났어요.",
       "viPending": false
@@ -1199,7 +1199,7 @@
       "vi": "dục vọng, khát vọng",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1211,7 +1211,7 @@
       "note": "명사 • VD: 욕실 바닥이 미끄러워서 조심해야 해요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "bathroom",
       "ex": "욕실 바닥이 미끄러워서 조심해야 해요.",
       "viPending": false
@@ -1225,7 +1225,7 @@
       "note": "명사 • VD: 동생은 장난감에 욕심이 많아서 나눠 주지 않아요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "greed",
       "ex": "동생은 장난감에 욕심이 많아서 나눠 주지 않아요.",
       "viPending": false
@@ -1239,7 +1239,7 @@
       "note": "명사 • VD: 저는 용이 나오는 영화를 아주 좋아해요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "dragon",
       "ex": "저는 용이 나오는 영화를 아주 좋아해요.",
       "viPending": false
@@ -1253,7 +1253,7 @@
       "note": "형용사",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "형용사",
+      "pos": "Tính từ",
       "viPending": false
     },
     {
@@ -1264,7 +1264,7 @@
       "vi": "công việc, lý do (cần gặp/gọi)",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1276,7 +1276,7 @@
       "note": "명사 • VD: 저는 큰 용기를 내서 선생님께 질문했어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "courage",
       "ex": "저는 큰 용기를 내서 선생님께 질문했어요.",
       "viPending": false
@@ -1290,7 +1290,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1302,7 +1302,7 @@
       "note": "명사 • VD: 저는 매달 받는 용돈으로 책을 사요.",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "pocket money, allowance",
       "ex": "저는 매달 받는 용돈으로 책을 사요.",
       "viPending": false
@@ -1316,7 +1316,7 @@
       "note": "명사 • VD: 제가 잘못했으니 용서해 주시면 좋겠어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "forgiveness",
       "ex": "제가 잘못했으니 용서해 주시면 좋겠어요.",
       "viPending": false
@@ -1330,7 +1330,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1341,7 +1341,7 @@
       "vi": "đồ dùng, vật dụng",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1352,7 +1352,7 @@
       "vi": "khăng khăng, cố chấp cãi",
       "note": "동사",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "viPending": false
     },
     {
@@ -1364,7 +1364,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1375,7 +1375,7 @@
       "vi": "cái giếng",
       "note": "명사 • VD: 옛날에는 마을 사람들이 우물에서 물을 길어다 먹었어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "well",
       "ex": "옛날에는 마을 사람들이 우물에서 물을 길어다 먹었어요.",
       "viPending": false
@@ -1388,7 +1388,7 @@
       "vi": "ưu tú, xuất sắc",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1399,7 +1399,7 @@
       "vi": "buồn cười, nực cười",
       "note": "형용사",
       "level": "TOPIK II (3-4)",
-      "pos": "형용사",
+      "pos": "Tính từ",
       "viPending": false
     },
     {
@@ -1411,7 +1411,7 @@
       "note": "명사 • VD: 우리 학교 축구팀이 결승전에서 이겨 우승을 차지했어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "victory, championship",
       "ex": "우리 학교 축구팀이 결승전에서 이겨 우승을 차지했어요.",
       "viPending": false
@@ -1425,7 +1425,7 @@
       "note": "형용사 • VD: 발레리나의 춤이 정말 우아해서 눈을 뗄 수 없었어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "형용사",
+      "pos": "Tính từ",
       "en": "to be graceful",
       "ex": "발레리나의 춤이 정말 우아해서 눈을 뗄 수 없었어요.",
       "viPending": false
@@ -1438,7 +1438,7 @@
       "vi": "sự tình cờ, ngẫu nhiên",
       "note": "명사 • VD: 여행 중에 만난 사람이 알고 보니 같은 학교 선배였던 것은 놀라운 우연이에요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "chance, accident",
       "ex": "여행 중에 만난 사람이 알고 보니 같은 학교 선배였던 것은 놀라운 우연이에요.",
       "viPending": false
@@ -1452,7 +1452,7 @@
       "note": "부사 • VD: 길에서 우연히 옛 친구를 만나서 정말 반가웠어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "부사",
+      "pos": "Phó từ",
       "en": "coincidentally",
       "ex": "길에서 우연히 옛 친구를 만나서 정말 반가웠어요.",
       "viPending": false
@@ -1465,7 +1465,7 @@
       "vi": "u sầu, trầm cảm",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1477,7 +1477,7 @@
       "note": "명사 • VD: 저는 어릴 때부터 이어 온 우정을 소중히 생각해요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "friendship",
       "ex": "저는 어릴 때부터 이어 온 우정을 소중히 생각해요.",
       "viPending": false
@@ -1491,7 +1491,7 @@
       "note": "명사 • VD: 저는 어릴 때부터 우주에 가는 것이 꿈이었어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "space",
       "ex": "저는 어릴 때부터 우주에 가는 것이 꿈이었어요.",
       "viPending": false
@@ -1504,7 +1504,7 @@
       "vi": "thùng thư (ngoài đường)",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1515,7 +1515,7 @@
       "vi": "bên phải",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1527,7 +1527,7 @@
       "note": "명사 • VD: 저는 친구에게 우편으로 선물을 보냈어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "post",
       "ex": "저는 친구에게 우편으로 선물을 보냈어요.",
       "viPending": false
@@ -1540,7 +1540,7 @@
       "vi": "bưu phẩm, thư từ",
       "note": "명사 • VD: 아침마다 현관 앞에 놓인 우편물을 확인해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "post mail",
       "ex": "아침마다 현관 앞에 놓인 우편물을 확인해요.",
       "viPending": false
@@ -1553,7 +1553,7 @@
       "vi": "hòm thư (ở nhà/căn hộ)",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1564,7 +1564,7 @@
       "vi": "rẽ phải",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1576,7 +1576,7 @@
       "note": "명사 • VD: 저는 길에서 돈을 주워서 정말 운이 좋았어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "luck",
       "ex": "저는 길에서 돈을 주워서 정말 운이 좋았어요.",
       "viPending": false
@@ -1589,7 +1589,7 @@
       "vi": "lượng vận động, cường độ tập",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1600,7 +1600,7 @@
       "vi": "vận động viên",
       "note": "명사 • VD: 저는 어릴 때 운동선수가 되고 싶었어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "athlete",
       "ex": "저는 어릴 때 운동선수가 되고 싶었어요.",
       "viPending": false
@@ -1614,7 +1614,7 @@
       "note": "명사 • VD: 저는 그 사람과의 만남이 운명이라고 생각해요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "fate",
       "ex": "저는 그 사람과의 만남이 운명이라고 생각해요.",
       "viPending": false
@@ -1628,7 +1628,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1639,7 +1639,7 @@
       "vi": "sự vận hành, điều hành",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1651,7 +1651,7 @@
       "note": "명사 • VD: 버스 운전기사 아저씨께 인사를 했어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "driver",
       "ex": "버스 운전기사 아저씨께 인사를 했어요.",
       "viPending": false
@@ -1664,7 +1664,7 @@
       "vi": "bằng lái xe",
       "note": "명사 • VD: 저는 올해 운전면허를 따려고 학원에 다니고 있어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "driver's license",
       "ex": "저는 올해 운전면허를 따려고 학원에 다니고 있어요.",
       "viPending": false
@@ -1678,7 +1678,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1689,7 +1689,7 @@
       "vi": "làm khóc; reo/vang lên",
       "note": "동사 • VD: 저는 친구를 울려서 미안했어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "en": "make cry, chime",
       "ex": "저는 친구를 울려서 미안했어요.",
       "viPending": false
@@ -1702,7 +1702,7 @@
       "vi": "tiếng khóc",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1713,7 +1713,7 @@
       "vi": "sự chuyển động, động thái",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1724,7 +1724,7 @@
       "vi": "buồn cười, chọc cười",
       "note": "동사 • VD: 그 사람 이야기가 너무 웃겨서 모두 크게 웃었어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "동사",
+      "pos": "Động từ",
       "en": "funny, make someone laugh",
       "ex": "그 사람 이야기가 너무 웃겨서 모두 크게 웃었어요.",
       "viPending": false
@@ -1737,7 +1737,7 @@
       "vi": "người lớn tuổi, bậc trên",
       "note": "명사 • VD: 저는 웃어른을 만나면 두 손으로 공손히 인사해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "superior, senior",
       "ex": "저는 웃어른을 만나면 두 손으로 공손히 인사해요.",
       "viPending": false
@@ -1750,7 +1750,7 @@
       "vi": "tiếng cười",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1761,7 +1761,7 @@
       "vi": "vốn dĩ, quá mức, rất",
       "note": "부사 • VD: 동생이 워낙 부지런해서 아침 일찍 일어나요.",
       "level": "TOPIK II (3-4)",
-      "pos": "부사",
+      "pos": "Phó từ",
       "en": "very, basically",
       "ex": "동생이 워낙 부지런해서 아침 일찍 일어나요.",
       "viPending": false
@@ -1775,7 +1775,7 @@
       "note": "명사 • VD: 저는 원래 매운 음식을 못 먹었는데 요즘은 잘 먹어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "originally",
       "ex": "저는 원래 매운 음식을 못 먹었는데 요즘은 잘 먹어요.",
       "viPending": false
@@ -1788,7 +1788,7 @@
       "vi": "phòng trọ khép kín (one-room)",
       "note": "명사 • VD: 저는 대학교 근처 원룸에서 혼자 살고 있어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "studio apartment",
       "ex": "저는 대학교 근처 원룸에서 혼자 살고 있어요.",
       "viPending": false
@@ -1801,7 +1801,7 @@
       "vi": "nguyên lý",
       "note": "명사 • VD: 과학 시간에 비행기가 하늘을 나는 원리를 배웠어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "principle",
       "ex": "과학 시간에 비행기가 하늘을 나는 원리를 배웠어요.",
       "viPending": false
@@ -1814,7 +1814,7 @@
       "vi": "ôn hòa, suôn sẻ, hài hòa",
       "note": "형용사",
       "level": "TOPIK II (3-4)",
-      "pos": "형용사",
+      "pos": "Tính từ",
       "viPending": false
     },
     {
@@ -1826,7 +1826,7 @@
       "note": "명사 • VD: 저는 가고 싶은 회사에 입사 원서를 제출했어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "application",
       "ex": "저는 가고 싶은 회사에 입사 원서를 제출했어요.",
       "viPending": false
@@ -1839,7 +1839,7 @@
       "vi": "con khỉ",
       "note": "명사 • VD: 동물원에서 원숭이가 나무를 타는 모습을 구경했어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "monkey",
       "ex": "동물원에서 원숭이가 나무를 타는 모습을 구경했어요.",
       "viPending": false
@@ -1853,7 +1853,7 @@
       "note": "명사 • VD: 병원에서 아픈 원인을 알아보려고 검사를 받았어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "cause",
       "ex": "병원에서 아픈 원인을 알아보려고 검사를 받았어요.",
       "viPending": false
@@ -1866,7 +1866,7 @@
       "vi": "nguyên tắc",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1877,7 +1877,7 @@
       "vi": "World Cup, cúp thế giới",
       "note": "명사 • VD: 저는 월드컵 때 친구들과 함께 응원했어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "world cup",
       "ex": "저는 월드컵 때 친구들과 함께 응원했어요.",
       "viPending": false
@@ -1890,7 +1890,7 @@
       "vi": "cuối tháng",
       "note": "명사 • VD: 월말에는 회사에서 보고서를 쓰느라 정말 바빠요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "end of month",
       "ex": "월말에는 회사에서 보고서를 쓰느라 정말 바빠요.",
       "viPending": false
@@ -1904,7 +1904,7 @@
       "note": "명사 • VD: 월세가 너무 올라서 더 싼 집으로 이사하려고 해요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "monthly rent",
       "ex": "월세가 너무 올라서 더 싼 집으로 이사하려고 해요.",
       "viPending": false
@@ -1917,7 +1917,7 @@
       "vi": "sao lại, nào đó (dùng hỏi ngạc nhiên)",
       "note": "관형사",
       "level": "TOPIK II (3-4)",
-      "pos": "관형사",
+      "pos": "Định từ",
       "viPending": false
     },
     {
@@ -1928,7 +1928,7 @@
       "vi": "khá ổn, chấp nhận được, bình thường",
       "note": "형용사",
       "level": "TOPIK II (3-4)",
-      "pos": "형용사",
+      "pos": "Tính từ",
       "viPending": false
     },
     {
@@ -1939,7 +1939,7 @@
       "vi": "chuyện gì thế, sao hôm nay lạ vậy",
       "note": "명사 • VD: 오늘은 웬일로 비가 안 오네요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "for some reason, What was it?",
       "ex": "오늘은 웬일로 비가 안 오네요.",
       "viPending": false
@@ -1953,7 +1953,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -1965,7 +1965,7 @@
       "note": "형용사 • VD: 저는 위대한 과학자가 되는 것이 꿈이에요.",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "형용사",
+      "pos": "Tính từ",
       "en": "to be great",
       "ex": "저는 위대한 과학자가 되는 것이 꿈이에요.",
       "viPending": false
@@ -1979,7 +1979,7 @@
       "note": "명사 • VD: 힘들 때 친구의 따뜻한 말 한마디가 큰 위로가 됐어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "consolation, comfort",
       "ex": "힘들 때 친구의 따뜻한 말 한마디가 큰 위로가 됐어요.",
       "viPending": false
@@ -1993,7 +1993,7 @@
       "note": "명사 • VD: 신호를 위반해서 경찰에게 벌금을 내야 했어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "violation",
       "ex": "신호를 위반해서 경찰에게 벌금을 내야 했어요.",
       "viPending": false
@@ -2006,7 +2006,7 @@
       "vi": "trên dưới",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2017,7 +2017,7 @@
       "vi": "ủy ban",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2029,7 +2029,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2041,7 +2041,7 @@
       "note": "동사 • VD: 건강을 위해서 매일 아침 운동하고 있어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "-",
-      "pos": "동사",
+      "pos": "Động từ",
       "en": "for, in favor of, for the sake of",
       "ex": "건강을 위해서 매일 아침 운동하고 있어요.",
       "viPending": false
@@ -2055,7 +2055,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2067,7 +2067,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2078,7 +2078,7 @@
       "vi": "đoạn văn trên",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2089,7 +2089,7 @@
       "vi": "cấp trên, người bề trên",
       "note": "명사 • VD: 윗사람과 이야기할 때는 높임말을 써야 해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "superior, senior",
       "ex": "윗사람과 이야기할 때는 높임말을 써야 해요.",
       "viPending": false
@@ -2103,7 +2103,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2114,7 +2114,7 @@
       "vi": "đặc biệt, nổi bật, khác thường",
       "note": "부사 • VD: 올겨울은 유난히 눈이 많이 와서 길이 막혀요.",
       "level": "TOPIK II (3-4)",
-      "pos": "부사",
+      "pos": "Phó từ",
       "en": "outstandingly, especially",
       "ex": "올겨울은 유난히 눈이 많이 와서 길이 막혀요.",
       "viPending": false
@@ -2127,7 +2127,7 @@
       "vi": "có năng lực, tài giỏi",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2138,7 +2138,7 @@
       "vi": "môn võ Judo; sự dẫn dắt",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2149,7 +2149,7 @@
       "vi": "du thuyền, tàu du lịch",
       "note": "명사 • VD: 한강에서 유람선을 타고 야경을 구경했어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "cruise ship",
       "ex": "한강에서 유람선을 타고 야경을 구경했어요.",
       "viPending": false
@@ -2162,7 +2162,7 @@
       "vi": "có thu phí, trả tiền",
       "note": "명사 • VD: 이 박물관은 입장이 유료라서 표를 사야 해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "being paid, being charged",
       "ex": "이 박물관은 입장이 유료라서 표를 사야 해요.",
       "viPending": false
@@ -2175,7 +2175,7 @@
       "vi": "thủy tinh, kính",
       "note": "명사 • VD: 창문 유리가 깨져서 바람이 들어와요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "glass",
       "ex": "창문 유리가 깨져서 바람이 들어와요.",
       "viPending": false
@@ -2189,7 +2189,7 @@
       "note": "명사 • VD: 공이 날아가서 유리창이 깨졌어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "window glass",
       "ex": "공이 날아가서 유리창이 깨졌어요.",
       "viPending": false
@@ -2202,7 +2202,7 @@
       "vi": "sự hài hước",
       "note": "명사 • VD: 저는 유머가 많은 사람과 이야기하는 것이 즐거워요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "humor",
       "ex": "저는 유머가 많은 사람과 이야기하는 것이 즐거워요.",
       "viPending": false
@@ -2216,7 +2216,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2228,7 +2228,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사"
+      "pos": "Danh từ"
     },
     {
       "id": "v21_179",
@@ -2238,7 +2238,7 @@
       "vi": "duy nhất",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2250,7 +2250,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2262,7 +2262,7 @@
       "note": "명사 • VD: 여름 방학에 경주의 유적지를 둘러보았어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "historic site",
       "ex": "여름 방학에 경주의 유적지를 둘러보았어요.",
       "viPending": false
@@ -2275,7 +2275,7 @@
       "vi": "sự duy trì, giữ vững",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2286,7 +2286,7 @@
       "vi": "lưu loát, trôi chảy",
       "note": "형용사 • VD: 제 친구는 한국어를 아주 유창하게 말해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "형용사",
+      "pos": "Tính từ",
       "en": "to be fluent",
       "ex": "제 친구는 한국어를 아주 유창하게 말해요.",
       "viPending": false
@@ -2299,7 +2299,7 @@
       "vi": "trẻ con, ấu trĩ",
       "note": "형용사",
       "level": "TOPIK II (3-4)",
-      "pos": "형용사",
+      "pos": "Tính từ",
       "viPending": false
     },
     {
@@ -2310,7 +2310,7 @@
       "vi": "vui vẻ, sảng khoái",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2321,7 +2321,7 @@
       "vi": "Phân phối / lưu thông",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사"
+      "pos": "Danh từ"
     },
     {
       "id": "v21_187",
@@ -2332,7 +2332,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2343,7 +2343,7 @@
       "vi": "sự cám dỗ, dụ dỗ",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2355,7 +2355,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2366,7 +2366,7 @@
       "vi": "đất liền",
       "note": "명사",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2378,7 +2378,7 @@
       "note": "명사",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "viPending": false
     },
     {
@@ -2389,7 +2389,7 @@
       "vi": "thuộc về thể xác",
       "note": "관형사",
       "level": "TOPIK II (3-4)",
-      "pos": "관형사",
+      "pos": "Định từ",
       "viPending": false
     },
     {
@@ -2400,7 +2400,7 @@
       "vi": "á á, trời ơi (tiếng la hoảng)",
       "note": "감탄사",
       "level": "TOPIK II (3-4)",
-      "pos": "감탄사",
+      "pos": "Thán từ",
       "viPending": false
     },
     {
@@ -2412,7 +2412,7 @@
       "note": "명사 • VD: 올림픽에서 은메달을 따서 정말 기뻤어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "silver",
       "ex": "올림픽에서 은메달을 따서 정말 기뻤어요.",
       "viPending": false
@@ -2425,7 +2425,7 @@
       "vi": "ân huệ, công ơn",
       "note": "명사 • VD: 어려울 때 도와준 선생님의 은혜를 평생 잊지 못할 거예요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "favor, grace",
       "ex": "어려울 때 도와준 선생님의 은혜를 평생 잊지 못할 거예요.",
       "viPending": false
@@ -2439,7 +2439,7 @@
       "note": "명사 • VD: 할머니는 음력 날짜를 보고 제사 날짜를 정하세요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "lunar calendar",
       "ex": "할머니는 음력 날짜를 보고 제사 날짜를 정하세요.",
       "viPending": false
@@ -2453,7 +2453,7 @@
       "note": "명사 • VD: 그 가수의 새 음반이 나와서 사러 갔어요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "record",
       "ex": "그 가수의 새 음반이 나와서 사러 갔어요.",
       "viPending": false
@@ -2467,7 +2467,7 @@
       "note": "명사 • VD: 요즘은 문자 대신 음성 메시지를 자주 보내요.",
       "level": "TOPIK II (3-4)",
       "hanja": "",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "voice",
       "ex": "요즘은 문자 대신 음성 메시지를 자주 보내요.",
       "viPending": false
@@ -2480,7 +2480,7 @@
       "vi": "thực phẩm, đồ ăn thức uống",
       "note": "명사 • VD: 여름에는 음식물이 쉽게 상하니까 냉장고에 넣어야 해요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "food and drink",
       "ex": "여름에는 음식물이 쉽게 상하니까 냉장고에 넣어야 해요.",
       "viPending": false
@@ -2493,7 +2493,7 @@
       "vi": "buổi hòa nhạc",
       "note": "명사 • VD: 주말에 가족과 함께 공원에서 열리는 음악회를 보러 갔어요.",
       "level": "TOPIK II (3-4)",
-      "pos": "명사",
+      "pos": "Danh từ",
       "en": "musical concert",
       "ex": "주말에 가족과 함께 공원에서 열리는 음악회를 보러 갔어요.",
       "viPending": false
