@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0",
+  "version": "v12",
   "updatedAt": "2026-12-25",
   "packs": [
     {
@@ -9,7 +9,8 @@
       "kind": "grammar",
       "tier": 1,
       "track": "TOPIK_II",
-      "description": "21 câu ngữ pháp/từ vựng + 89 thẻ flashcard từ Bài 01–07 (Bai Tap GT Tieng Han Tong Hop - Trung Cap 3.pdf). Bài 08–15 chưa trích xuất."
+      "description": "21 câu ngữ pháp/từ vựng + 89 thẻ flashcard từ Bài 01–07 (Bai Tap GT Tieng Han Tong Hop - Trung Cap 3.pdf). Bài 08–15 chưa trích xuất.",
+      "level": 3
     },
     {
       "id": "pack_grammar_pdf1",
@@ -18,7 +19,8 @@
       "kind": "grammar",
       "tier": 1,
       "track": "TOPIK_II",
-      "description": "20 câu chuẩn format Đọc 1–4 từ PDF 200 câu (đã sửa typo & kèm giải thích từng bẫy)."
+      "description": "20 câu chuẩn format Đọc 1–4 từ PDF 200 câu (đã sửa typo & kèm giải thích từng bẫy).",
+      "level": 1
     },
     {
       "id": "pack_vocab_hanja",
@@ -27,7 +29,8 @@
       "kind": "vocab",
       "tier": 2,
       "track": "TOPIK_II",
-      "description": "32 gốc Hán–Hàn và collocation tần suất cao để suy nghĩa nhanh trong TOPIK II."
+      "description": "32 gốc Hán–Hàn và collocation tần suất cao để suy nghĩa nhanh trong TOPIK II.",
+      "level": 4
     },
     {
       "id": "pack_writing_53_54",
@@ -36,7 +39,8 @@
       "kind": "writing",
       "tier": 2,
       "track": "TOPIK_II",
-      "description": "Mẫu câu ăn điểm biểu đồ (30đ) và nghị luận (50đ) cho mục tiêu TOPIK 4–5."
+      "description": "Mẫu câu ăn điểm biểu đồ (30đ) và nghị luận (50đ) cho mục tiêu TOPIK 4–5.",
+      "level": 4
     },
     {
       "id": "pack_vocab_mega_200",
@@ -45,7 +49,8 @@
       "kind": "vocab",
       "tier": 2,
       "track": "TOPIK_II",
-      "description": "200 từ Hán–Hàn & collocation tần suất cao (Xã hội, Kinh tế, Công việc/GD, Môi trường/AI, Sức khỏe/VH, Văn viết)."
+      "description": "200 từ Hán–Hàn & collocation tần suất cao (Xã hội, Kinh tế, Công việc/GD, Môi trường/AI, Sức khỏe/VH, Văn viết).",
+      "level": 6
     },
     {
       "id": "pack_modern_exam_style",
@@ -54,7 +59,8 @@
       "kind": "grammar",
       "tier": 2,
       "track": "TOPIK_II",
-      "description": "30 câu format TOPIK II mới (Đọc 1–4, logic, thông báo, Writing 51–54) + 10 câu EPS an toàn & vòng 2."
+      "description": "30 câu format TOPIK II mới (Đọc 1–4, logic, thông báo, Writing 51–54) + 10 câu EPS an toàn & vòng 2.",
+      "level": 6
     },
     {
       "id": "topik_96_reading",
@@ -63,7 +69,8 @@
       "kind": "exam",
       "tier": 2,
       "track": "TOPIK_II",
-      "description": "50 câu Đọc chính thức kỳ 96 (đã đối chiếu 96_TOPIK_II_Dap_an.pdf; Q42–43 Mô phỏng bổ sung)."
+      "description": "50 câu Đọc chính thức kỳ 96 (đã đối chiếu 96_TOPIK_II_Dap_an.pdf; Q42–43 Mô phỏng bổ sung).",
+      "level": 5
     },
     {
       "id": "topik_83_listening",
@@ -72,7 +79,8 @@
       "kind": "exam",
       "tier": 2,
       "track": "TOPIK_II",
-      "description": "50 câu Nghe dạng đọc script kỳ 83 (đã đối chiếu 83_TOPIK_II_Dap_an.pdf; Q1–3 Chuyển thể text)."
+      "description": "50 câu Nghe dạng đọc script kỳ 83 (đã đối chiếu 83_TOPIK_II_Dap_an.pdf; Q1–3 Chuyển thể text).",
+      "level": 5
     },
     {
       "id": "pack_writing_official_4exams",
@@ -81,7 +89,8 @@
       "kind": "writing",
       "tier": 2,
       "track": "TOPIK_II",
-      "description": "16 đáp án mẫu chính thức Q51–54 từ cả 4 bộ Dap_an.pdf (kèm số ký tự & khung câu)."
+      "description": "16 đáp án mẫu chính thức Q51–54 từ cả 4 bộ Dap_an.pdf (kèm số ký tự & khung câu).",
+      "level": 6
     },
     {
       "id": "vocab_01",
@@ -93,7 +102,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 76.0,
-      "level": "TOPIK I (1-2)",
+      "level": 1,
       "description": "200 từ TOPIK I (1–2) (76.0 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -106,7 +115,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 75.9,
-      "level": "TOPIK I (1-2)",
+      "level": 1,
       "description": "200 từ TOPIK I (1–2) (75.9 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -119,7 +128,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 78.2,
-      "level": "TOPIK I (1-2)",
+      "level": 1,
       "description": "200 từ TOPIK I (1–2) (78.2 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -132,7 +141,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 80.0,
-      "level": "TOPIK I (1-2)",
+      "level": 1,
       "description": "200 từ TOPIK I (1–2) (80.0 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -145,7 +154,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 66.6,
-      "level": "TOPIK I (1-2)",
+      "level": 1,
       "description": "200 từ TOPIK I (1–2) (66.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -158,7 +167,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 66.0,
-      "level": "TOPIK I (1-2)",
+      "level": 1,
       "description": "200 từ TOPIK I (1–2) (66.0 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -171,7 +180,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 65.0,
-      "level": "TOPIK I (1-2)",
+      "level": 2,
       "description": "200 từ TOPIK I (1–2) (65.0 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -184,7 +193,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 66.3,
-      "level": "TOPIK I (1-2)",
+      "level": 2,
       "description": "200 từ TOPIK I (1–2) (66.3 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -197,7 +206,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 61.8,
-      "level": "TOPIK II (3-4)",
+      "level": 2,
       "description": "200 từ TOPIK II (3–4) (61.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -210,7 +219,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 58.6,
-      "level": "TOPIK II (3-4)",
+      "level": 2,
       "description": "200 từ TOPIK II (3–4) (58.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -223,7 +232,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 55.2,
-      "level": "TOPIK II (3-4)",
+      "level": 2,
       "description": "200 từ TOPIK II (3–4) (55.2 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -236,7 +245,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 60.3,
-      "level": "TOPIK II (3-4)",
+      "level": 2,
       "description": "200 từ TOPIK II (3–4) (60.3 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -249,7 +258,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 56.7,
-      "level": "TOPIK II (3-4)",
+      "level": 3,
       "description": "200 từ TOPIK II (3–4) (56.7 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -262,7 +271,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 56.2,
-      "level": "TOPIK II (3-4)",
+      "level": 3,
       "description": "200 từ TOPIK II (3–4) (56.2 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -275,7 +284,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 62.6,
-      "level": "TOPIK II (3-4)",
+      "level": 3,
       "description": "200 từ TOPIK II (3–4) (62.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -288,7 +297,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 54.6,
-      "level": "TOPIK II (3-4)",
+      "level": 3,
       "description": "200 từ TOPIK II (3–4) (54.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -301,7 +310,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 57.7,
-      "level": "TOPIK II (3-4)",
+      "level": 3,
       "description": "200 từ TOPIK II (3–4) (57.7 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -314,7 +323,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 56.7,
-      "level": "TOPIK II (3-4)",
+      "level": 3,
       "description": "200 từ TOPIK II (3–4) (56.7 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -327,7 +336,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 56.2,
-      "level": "TOPIK II (3-4)",
+      "level": 3,
       "description": "200 từ TOPIK II (3–4) (56.2 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -340,7 +349,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 52.4,
-      "level": "TOPIK II (3-4)",
+      "level": 3,
       "description": "200 từ TOPIK II (3–4) (52.4 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -353,7 +362,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 57.1,
-      "level": "TOPIK II (3-4)",
+      "level": 4,
       "description": "200 từ TOPIK II (3–4) (57.1 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -366,7 +375,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 57.4,
-      "level": "TOPIK II (3-4)",
+      "level": 4,
       "description": "200 từ TOPIK II (3–4) (57.4 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -379,7 +388,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 59.4,
-      "level": "TOPIK II (3-4)",
+      "level": 4,
       "description": "200 từ TOPIK II (3–4) (59.4 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -392,7 +401,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 57.8,
-      "level": "TOPIK II (3-4)",
+      "level": 4,
       "description": "200 từ TOPIK II (3–4) (57.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -405,7 +414,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 55.6,
-      "level": "TOPIK II (3-4)",
+      "level": 4,
       "description": "200 từ TOPIK II (3–4) (55.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -418,7 +427,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 58.8,
-      "level": "TOPIK II (3-4)",
+      "level": 4,
       "description": "200 từ TOPIK II (3–4) (58.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -431,7 +440,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 56.6,
-      "level": "TOPIK II (3-4)",
+      "level": 4,
       "description": "200 từ TOPIK II (3–4) (56.6 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -444,7 +453,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 56.8,
-      "level": "TOPIK II (5-6 cao cấp)",
+      "level": 4,
       "description": "200 từ TOPIK II (5–6 cao cấp) (56.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -457,7 +466,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 62.3,
-      "level": "TOPIK II (5-6 cao cấp)",
+      "level": 5,
       "description": "200 từ TOPIK II (5–6 cao cấp) (62.3 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -470,7 +479,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 62.4,
-      "level": "TOPIK II (5-6 cao cấp)",
+      "level": 5,
       "description": "200 từ TOPIK II (5–6 cao cấp) (62.4 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -483,7 +492,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 60.3,
-      "level": "TOPIK II (5-6 cao cấp)",
+      "level": 5,
       "description": "200 từ TOPIK II (5–6 cao cấp) (60.3 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -496,7 +505,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 56.9,
-      "level": "TOPIK II (5-6 cao cấp)",
+      "level": 5,
       "description": "200 từ TOPIK II (5–6 cao cấp) (56.9 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -509,7 +518,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 57.7,
-      "level": "TOPIK II (5-6 cao cấp)",
+      "level": 5,
       "description": "200 từ TOPIK II (5–6 cao cấp) (57.7 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -522,7 +531,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 57.5,
-      "level": "TOPIK II (5-6 cao cấp)",
+      "level": 5,
       "description": "200 từ TOPIK II (5–6 cao cấp) (57.5 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -535,7 +544,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 55.8,
-      "level": "TOPIK II (5-6 cao cấp)",
+      "level": 5,
       "description": "200 từ TOPIK II (5–6 cao cấp) (55.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -548,7 +557,7 @@
       "lazy": true,
       "count": 200,
       "sizeKb": 55.8,
-      "level": "TOPIK II (5-6 cao cấp)",
+      "level": 6,
       "description": "200 từ TOPIK II (5–6 cao cấp) (55.8 KB, tải khi chạm & lưu IndexedDB)."
     },
     {
@@ -561,7 +570,7 @@
       "lazy": true,
       "count": 38,
       "sizeKb": 10.7,
-      "level": "TOPIK II (5-6 cao cấp)",
+      "level": 6,
       "description": "38 từ TOPIK II (5–6 cao cấp) (10.7 KB, tải khi chạm & lưu IndexedDB)."
     }
   ]
