@@ -3,6 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#131F24" id="meta-theme-color">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TOPIK Thực Chiến">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <title>Hàn Ngữ Thực Chiến — TOPIK II &amp; Địa Ngục Mode</title>
 <style>
   :root {
@@ -37,7 +43,7 @@
     height: 100%;
     background: var(--bg);
     color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
     overflow-x: hidden;
   }
 
@@ -177,7 +183,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-size: 9px;
+    font-size: 11px;
   }
 
   /* Main Scroll Content */
@@ -333,7 +339,7 @@
     margin-top: 3px;
     padding: 2px 8px;
     border-radius: 999px;
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 900;
     background: var(--bg-elev);
     border: 1px solid var(--border);
@@ -890,7 +896,7 @@
     border-radius: 16px;
     padding: 10px 6px;
   }
-  .s-box small { display: block; font-size: 10px; font-weight: 900; color: var(--muted); }
+  .s-box small { display: block; font-size: 11px; font-weight: 900; color: var(--muted); }
   .s-box strong { display: block; font-size: 20px; font-weight: 900; margin-top: 2px; }
   .s-box.xp strong { color: var(--yellow); }
   .s-box.acc strong { color: var(--green); }
@@ -1017,7 +1023,7 @@
     border-style: dashed;
   }
   .tier-header .tier-pill {
-    font-size: 10px;
+    font-size: 11px;
     padding: 3px 8px;
     border-radius: 999px;
     background: rgba(88,204,2,0.18);
@@ -1279,7 +1285,7 @@
     gap: 2px;
   }
   .srs-rate-btn small {
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 800;
     opacity: 0.85;
   }
@@ -1366,7 +1372,7 @@
 
 
   /* v3: Cloud sync, Pack tracker & Group tab */
-  .bottom-nav .nav-btn { font-size: 10px; padding: 6px 1px; white-space: nowrap; }
+  .bottom-nav .nav-btn { font-size: 11px; padding: 6px 1px; white-space: nowrap; }
   .sync-pill {
     display: inline-flex;
     align-items: center;
@@ -1428,7 +1434,7 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 6px;
-    font-size: 10.5px;
+    font-size: 11px;
     color: var(--muted);
     font-weight: 800;
     text-align: center;
@@ -1461,7 +1467,7 @@
     color: var(--blue);
   }
   .phase-header .phase-time {
-    font-size: 10.5px;
+    font-size: 11px;
     color: var(--muted);
     white-space: nowrap;
     flex-shrink: 0;
@@ -2251,7 +2257,7 @@
     transition: background 0.15s, border-color 0.15s;
   }
   .topic-lv {
-    font-size: 9.5px;
+    font-size: 11px;
     font-weight: 900;
     padding: 2px 5px;
     border-radius: 6px;
@@ -2432,14 +2438,14 @@
     line-height: 1.25;
   }
   .sc-title-vi {
-    font-size: 10.5px;
+    font-size: 11px;
     font-weight: 700;
     color: #4b5a69;
     margin-top: 1px;
   }
   .sc-badge {
     flex-shrink: 0;
-    font-size: 9.5px;
+    font-size: 11px;
     font-weight: 900;
     color: #b42318;
     border: 1.5px solid #b42318;
@@ -2479,7 +2485,7 @@
   .sc-cell.total { background: #eef3f8; }
   .sc-cell small {
     display: block;
-    font-size: 9.5px;
+    font-size: 11px;
     font-weight: 800;
     color: #4b5a69;
     margin-bottom: 2px;
@@ -2492,7 +2498,7 @@
     color: #1b365d;
   }
   .sc-cell .sc-denom {
-    font-size: 9.5px;
+    font-size: 11px;
     color: #6b7885;
     font-weight: 700;
   }
@@ -2740,6 +2746,248 @@
     touch-action: manipulation;
   }
   .v11-freeze-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+
+  /* === v12: Light Mode, Prominent Login Banner, 6-Level TOPIK Roadmap, exVi === */
+  html[data-theme="light"] {
+    --bg: #F4F7FA;
+    --bg-card: #FFFFFF;
+    --bg-elev: #EAF0F6;
+    --border: #D2DCE6;
+    --text: #13222B;
+    --muted: #526877;
+  }
+  html[data-theme="light"] body { background: var(--bg); color: var(--text); }
+  html[data-theme="light"] .unit-banner { color: #FFFFFF; }
+  html[data-theme="light"] .v12-login-hero {
+    background: linear-gradient(135deg, #E6F4FE 0%, #EDF9E3 100%);
+    border-color: #9AD2F9;
+  }
+  html[data-theme="light"] .v12-login-hero strong { color: #13222B; }
+  html[data-theme="light"] .v12-roadmap { background: #FFFFFF; border-color: #D2DCE6; }
+  html[data-theme="light"] .v12-lv-pill { background: #F0F5F9; color: #364B58; border-color: #D2DCE6; }
+  html[data-theme="light"] .v12-stage-chip { background: #F4F7FA; border-color: #D2DCE6; color: #243946; }
+  html[data-theme="light"] .v12-ex-block { background: #F0F5F9; border-color: #D2DCE6; color: #1D313D; }
+  html[data-theme="light"] { --surface: #FFFFFF; }
+  html[data-theme="light"] .srs-face { background: #FFFFFF; border-color: #D2DCE6; color: #13222B; }
+  html[data-theme="light"] .srs-back { background: #F4F9FD; border-color: #1CB0F6; color: #13222B; }
+  html[data-theme="light"] .srs-word,
+  html[data-theme="light"] .srs-meaning,
+  html[data-theme="light"] .qz-prompt-vi,
+  html[data-theme="light"] .plan-slots strong { color: #13222B; }
+  html[data-theme="light"] .srs-note { color: #364B58; }
+  html[data-theme="light"] .qz-opt { background: #FFFFFF; color: #13222B; border-color: #C7D5E2; }
+  html[data-theme="light"] .v9-audio-row input[type="url"] { background: #FFFFFF; color: #13222B; border-color: #C7D5E2; }
+  html[data-theme="light"] .qz-prompt-card { background: #FFFFFF; border-color: #D2DCE6; }
+  html[data-theme="light"] .plan-strip { background: #FFFFFF; border-color: #D2DCE6; }
+  html[data-theme="light"] .timer-pill { background: #FDECEE; color: #A61C24; border-color: #F5B8BC; }
+  html[data-theme="light"] .feedback-sheet.ok { background: #EAF9DF; color: #1E5600; border-color: #96DA66; }
+  html[data-theme="light"] .feedback-sheet.bad { background: #FEEBEC; color: #8E1A22; border-color: #F3A5AA; }
+  html[data-theme="light"] #gloss-pop { background: #FFFFFF; color: #13222B; border-color: #1CB0F6; box-shadow: 0 8px 24px rgba(19,34,43,0.16); }
+  html[data-theme="light"] .pack-bar { background: #EAF0F6; color: #13222B; border-color: #D2DCE6; }
+  .srs-back { overflow-y: auto; -webkit-overflow-scrolling: touch; padding-bottom: 44px; justify-content: flex-start; padding-top: 48px; }
+
+  .v12-login-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 14px;
+    margin: 0 0 12px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(28,176,246,0.18) 0%, rgba(88,204,2,0.14) 100%);
+    border: 1.5px solid rgba(28,176,246,0.48);
+  }
+  .v12-login-hero-copy { flex: 1; min-width: 0; }
+  .v12-login-hero strong {
+    display: block;
+    font-size: 14px;
+    line-height: 1.25;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+  .v12-login-hero small {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.3;
+  }
+  .v12-login-btn {
+    flex-shrink: 0;
+    background: #1CB0F6;
+    color: #FFFFFF;
+    border: none;
+    border-bottom: 3px solid #1899D6;
+    border-radius: 12px;
+    padding: 9px 14px;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .v12-login-btn:active { transform: translateY(1px); border-bottom-width: 2px; }
+
+  .v12-roadmap {
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: 18px;
+    padding: 14px;
+    margin: 0 0 12px;
+  }
+  .v12-roadmap-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .v12-roadmap-head h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--text);
+  }
+  .v12-head-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .v12-theme-btn {
+    background: var(--bg-elev);
+    color: var(--text);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 4px 8px;
+    font-size: 13px;
+    cursor: pointer;
+    line-height: 1;
+  }
+  .v12-total-pct {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--green);
+    background: rgba(88,204,2,0.14);
+    border: 1px solid rgba(88,204,2,0.35);
+    border-radius: 999px;
+    padding: 3px 9px;
+  }
+  .v12-lv-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 5px;
+    margin-bottom: 10px;
+  }
+  .v12-lv-pill {
+    background: var(--bg-elev);
+    border: 1.5px solid var(--border);
+    border-radius: 11px;
+    padding: 6px 3px;
+    text-align: center;
+    cursor: pointer;
+    color: var(--muted);
+    transition: border-color 0.15s ease, transform 0.12s ease;
+  }
+  .v12-lv-pill.active {
+    border-color: var(--blue);
+    color: var(--text);
+    background: rgba(28,176,246,0.14);
+  }
+  .v12-lv-pill strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+  }
+  .v12-lv-pill span {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    margin-top: 1px;
+  }
+  .v12-lv-bar {
+    height: 4px;
+    border-radius: 99px;
+    background: rgba(147,168,179,0.28);
+    overflow: hidden;
+    margin-top: 4px;
+  }
+  .v12-lv-bar > i {
+    display: block;
+    height: 100%;
+    background: var(--green);
+    border-radius: 99px;
+  }
+  .v12-lv-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 9px;
+    border-top: 1px solid var(--border);
+  }
+  .v12-lv-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .v12-lv-summary strong { color: var(--text); }
+  .v12-stage-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+  }
+  .v12-stage-chip {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 6px 4px;
+    text-align: center;
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.25;
+  }
+  .v12-stage-chip strong {
+    display: block;
+    font-size: 11.5px;
+    color: var(--text);
+  }
+  .v12-stage-chip.done {
+    border-color: rgba(88,204,2,0.55);
+    background: rgba(88,204,2,0.12);
+  }
+  .v12-cta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .v12-cta-btn {
+    flex: 1;
+    background: var(--green);
+    color: #FFFFFF;
+    border: none;
+    border-bottom: 3px solid var(--green-d);
+    border-radius: 12px;
+    padding: 9px 12px;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .v12-cta-btn:active { transform: translateY(1px); border-bottom-width: 2px; }
+
+  .v12-ex-block {
+    margin-top: 8px;
+    padding: 8px 10px;
+    border-radius: 11px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid var(--border);
+    text-align: left;
+    font-size: 12.5px;
+    line-height: 1.4;
+  }
+  .v12-ex-block .v12-ex-kr { color: var(--text); font-weight: 600; word-break: keep-all; }
+  .v12-ex-block .v12-ex-vi { color: var(--muted); font-size: 12px; margin-top: 3px; }
 
 </style>
 </head>
@@ -3833,6 +4081,7 @@
     peekedQs: {},        // question IDs
     customStages: [],    // { id, title, icon, color, items: [...] }
     unlockedTier: 1,     // 1 = TOPIK 3, 2 = TOPIK 4, 3 = TOPIK 5
+    targetLevel: 4,      // 1..6 (v12 roadmap)
     unlockAllDebug: false,
     srs: {},             // { [cardId]: { interval, ease, reps, due } }
     updatedAt: 0,
@@ -3852,6 +4101,7 @@
         if (parsed && typeof parsed === "object") {
           const merged = { ...DEFAULT_STATE, ...parsed };
           merged.unlockedTier = Math.max(1, Math.min(3, Number(merged.unlockedTier) || 1));
+          merged.targetLevel = Math.max(1, Math.min(6, Number(merged.targetLevel) || 4));
           merged.unlockAllDebug = Boolean(merged.unlockAllDebug);
           if (merged.track !== "topik" && merged.track !== "eps") merged.track = "topik";
           merged.srs = (merged.srs && typeof parsed.srs === "object" && !Array.isArray(parsed.srs)) ? parsed.srs : {};
@@ -4341,6 +4591,25 @@
     const list = document.getElementById("path-list");
     list.innerHTML = "";
 
+    // v12: Prominent login banner at the very top when not signed in
+    const isLoggedIn = (typeof auth !== "undefined" && auth && auth.displayName);
+    if (!isLoggedIn) {
+      const loginHero = document.createElement("div");
+      loginHero.className = "v12-login-hero";
+      loginHero.id = "v12-login-hero";
+      loginHero.innerHTML = `
+        <div class="v12-login-hero-copy">
+          <strong>Đăng nhập để lưu tiến độ</strong>
+          <small>Đồng bộ chuỗi ngày học &amp; từ vựng giữa điện thoại và máy tính.</small>
+        </div>
+        <button type="button" class="v12-login-btn" id="v12-btn-login-top">Đăng nhập</button>
+      `;
+      loginHero.querySelector("#v12-btn-login-top").addEventListener("click", () => {
+        if (typeof openAuthModal === "function") openAuthModal();
+      });
+      list.appendChild(loginHero);
+    }
+
     // v7: 2-Track Switcher (1 tap)
     const switcher = document.createElement("div");
     if (window._syncGzHud) window._syncGzHud();
@@ -4392,6 +4661,13 @@
       `;
     }
     list.appendChild(strip);
+
+    // v12: Center-style 6-level TOPIK progress roadmap
+    if (typeof window._v12RenderRoadmap === "function") {
+      const rmEl = window._v12RenderRoadmap(activeTrack);
+      if (rmEl) list.appendChild(rmEl);
+    }
+
     if (activeTrack === "topik") {
       const qbar = document.createElement("div");
       qbar.className = "v9-quick-bar";
@@ -4668,7 +4944,8 @@
             <small>Cá mập mập, lầy lội năng động</small>
           </button>
         </div>
-        <button class="btn btn-blue btn-full" id="ob-next" type="button">Tiếp theo →</button>
+        <button class="btn btn-blue btn-full" id="ob-next-1" type="button">Tiếp theo →</button>
+        <button class="btn btn-full btn-sm" id="ob-login-now" type="button" style="margin-top:8px;">Đã có tài khoản? Đăng nhập ngay</button>
       `;
       onboardContent.querySelectorAll("[data-mascot]").forEach((b) => {
         b.addEventListener("click", () => {
@@ -4677,7 +4954,12 @@
           renderOnboarding();
         });
       });
-      document.getElementById("ob-next").addEventListener("click", () => { obStep = 2; renderOnboarding(); });
+      document.getElementById("ob-next-1").addEventListener("click", () => { obStep = 2; renderOnboarding(); });
+      const obLoginBtn = document.getElementById("ob-login-now");
+      if (obLoginBtn) obLoginBtn.addEventListener("click", () => {
+        onboardModal.classList.remove("open");
+        if (typeof openAuthModal === "function") openAuthModal();
+      });
     } else if (obStep === 2) {
       onboardContent.innerHTML = `
         ${dots}
@@ -4696,8 +4978,8 @@
           </button>
         </div>
         <div style="display:flex; gap:8px;">
-          <button class="btn" id="ob-back" type="button">←</button>
-          <button class="btn btn-blue" id="ob-next" type="button" style="flex:1;">Tiếp theo →</button>
+          <button class="btn" id="ob-back-2" type="button">←</button>
+          <button class="btn btn-blue" id="ob-next-2" type="button" style="flex:1;">Tiếp theo →</button>
         </div>
       `;
       onboardContent.querySelectorAll("[data-track]").forEach((b) => {
@@ -4706,8 +4988,8 @@
           renderOnboarding();
         });
       });
-      document.getElementById("ob-back").addEventListener("click", () => { obStep = 1; renderOnboarding(); });
-      document.getElementById("ob-next").addEventListener("click", () => { obStep = 3; renderOnboarding(); });
+      document.getElementById("ob-back-2").addEventListener("click", () => { obStep = 1; renderOnboarding(); });
+      document.getElementById("ob-next-2").addEventListener("click", () => { obStep = 3; renderOnboarding(); });
     } else {
       onboardContent.innerHTML = `
         ${dots}
@@ -4725,9 +5007,9 @@
             <small>3 tim, 20s/câu, cà khịa gắt, thưởng x2 XP</small>
           </button>
         </div>
-        <button class="btn btn-full btn-sm" id="ob-back" type="button">← Quay lại</button>
+        <button class="btn btn-full btn-sm" id="ob-back-3" type="button">← Quay lại</button>
       `;
-      document.getElementById("ob-back").addEventListener("click", () => { obStep = 2; renderOnboarding(); });
+      document.getElementById("ob-back-3").addEventListener("click", () => { obStep = 2; renderOnboarding(); });
       document.getElementById("pick-hell").addEventListener("click", () => {
         ensureAudio();
         applyOnboarding("hell");
@@ -5703,6 +5985,7 @@
             <span class="srs-tag">NGHĨA &amp; MẸO</span>
             <div class="srs-meaning">${escapeHtml(stripHanja(card.vi))}</div>
             <div class="srs-note">${escapeHtml(stripHanja(card.note || ""))}</div>
+            ${(card.ex || card.exVi) ? `<div class="v12-ex-block">${card.ex ? `<div class="v12-ex-kr">${escapeHtml(stripHanja(card.ex))}</div>` : ""}${card.exVi ? `<div class="v12-ex-vi">${escapeHtml(card.exVi)}</div>` : ""}</div>` : ""}
             <span class="srs-hint-tap">Chọn mức nhớ bên dưới hoặc vuốt</span>
           </div>
         </div>
@@ -6008,7 +6291,7 @@
       <div class="qz-prompt-card">
         <small>CHỌN TIẾNG HÀN ĐÚNG • ${escapeHtml(item.topic || "TẦNG " + (item.tier || 1))}</small>
         <div class="qz-prompt-vi">${escapeHtml(stripHanja(item.vi))}</div>
-        <div class="qz-prompt-note v10-hidden" id="qz-note-after">${escapeHtml(stripHanja(item.note || ""))}</div>
+        <div class="qz-prompt-note v10-hidden" id="qz-note-after">${escapeHtml(stripHanja(item.note || ""))}${(item.ex || item.exVi) ? `<div class="v12-ex-block">${item.ex ? `<div class="v12-ex-kr">${escapeHtml(stripHanja(item.ex))}</div>` : ""}${item.exVi ? `<div class="v12-ex-vi">${escapeHtml(item.exVi)}</div>` : ""}</div>` : ""}</div>
       </div>
       <div class="qz-opts">
         ${options.map((opt) => `<button class="qz-opt" data-oid="${escapeHtml(opt.id)}" type="button">${escapeHtml(stripHanja(opt.kr))}</button>`).join("")}
@@ -6040,7 +6323,7 @@
         qzTimer = setTimeout(() => {
           qzIndex += 1;
           renderQzQuestion();
-        }, hasNote ? 900 : 550);
+        }, (noteEl && noteEl.querySelector(".v12-ex-block")) ? 1800 : (hasNote ? 1050 : 550));
       });
     });
   }
@@ -6451,6 +6734,8 @@
         gBadge.textContent = "⚪ Chưa đồng bộ máy chủ";
       }
     }
+    const _topHero = document.getElementById("v12-login-hero");
+    if (_topHero) _topHero.style.display = (typeof auth !== "undefined" && auth && auth.displayName) ? "none" : "flex";
     if (statusText) {
       statusText.innerHTML = auth
         ? `Đang đăng nhập: <strong>${escapeHtml(auth.displayName)}</strong> (PIN đã lưu an toàn trên máy).${lastSyncError ? `<br><span style="color:var(--yellow)">${escapeHtml(lastSyncError)}</span>` : ""}`
@@ -6833,7 +7118,7 @@
         <div style="font-size:12px;font-weight:900;color:var(--orange);margin:10px 0 4px;">Sửa từng lỗi</div>
         ${fixesHtml}
         ${result.improved ? `<div style="font-size:12px;font-weight:900;color:var(--green);margin:10px 0 4px;">Bản mẫu nâng band</div><div class="feed-body">${escapeHtml(result.improved)}</div>` : ""}
-        <div style="font-size:10.5px;color:var(--muted);margin-top:6px;">Nguồn AI: ${escapeHtml(provider || "AI")}</div>
+        <div style="font-size: 11px;color:var(--muted);margin-top:6px;">Nguồn AI: ${escapeHtml(provider || "AI")}</div>
       </div>`;
   }
 
@@ -7894,6 +8179,128 @@
         }
       });
     }
+  })();
+
+
+  /* === v12: Theme Toggle (Dark/Light) & 6-Level TOPIK Roadmap === */
+  (function initV12() {
+    const THEME_KEY = "topik_theme_v12";
+    function applyTheme(t) {
+      const theme = t === "light" ? "light" : "dark";
+      if (theme === "light") document.documentElement.setAttribute("data-theme", "light");
+      else document.documentElement.removeAttribute("data-theme");
+      const meta = document.getElementById("meta-theme-color");
+      if (meta) meta.setAttribute("content", theme === "light" ? "#F4F7FA" : "#131F24");
+      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+    }
+    try { applyTheme(localStorage.getItem(THEME_KEY) || "dark"); } catch (e) {}
+
+    window._v12ToggleTheme = function() {
+      const cur = document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
+      applyTheme(cur === "light" ? "dark" : "light");
+      renderPath();
+    };
+
+    const LV_META = {
+      1: { label: "1급", name: "TOPIK I · Nền tảng", total: 1200, minV: 1, maxV: 6, stages: ["Từ 1–6", "Ngữ pháp 1", "Đọc ngắn", "Test cấp 1"] },
+      2: { label: "2급", name: "TOPIK I · Sơ cấp", total: 1200, minV: 7, maxV: 12, stages: ["Từ 7–12", "Câu giao tiếp", "Nghe ngắn", "Test cấp 2"] },
+      3: { label: "3급", name: "TOPIK II · Trung cấp", total: 1600, minV: 13, maxV: 20, stages: ["Từ 13–20", "Trung cấp 3", "Đọc hiểu", "Q51–52"] },
+      4: { label: "4급", name: "TOPIK II · Đích 4급", total: 1600, minV: 21, maxV: 28, stages: ["Từ 21–28", "Gốc Hán–Hàn", "Đọc + Nghe", "Viết Q53"] },
+      5: { label: "5급", name: "TOPIK II · Cao cấp", total: 1400, minV: 29, maxV: 35, stages: ["Từ 29–35", "Đề Kỳ 96", "Nghe Kỳ 83", "Viết Q54"] },
+      6: { label: "6급", name: "TOPIK II · Thành thạo", total: 238, minV: 36, maxV: 37, stages: ["Từ 36–37", "Mega 200", "Đề mới", "Tổng duyệt"] },
+    };
+
+    function calcLevelCounts() {
+      const done = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0 };
+      const srsObj = (typeof state !== "undefined" && state.srs) ? state.srs : {};
+      Object.keys(srsObj).forEach((id) => {
+        const m = /^v(\d{2})_/.exec(id);
+        if (!m) return;
+        const n = Number(m[1]);
+        const lv = n <= 6 ? 1 : n <= 12 ? 2 : n <= 20 ? 3 : n <= 28 ? 4 : n <= 35 ? 5 : 6;
+        done[lv] += 1;
+      });
+      return done;
+    }
+
+    window._v12RenderRoadmap = function(activeTrack) {
+      if (activeTrack === "eps") return null;
+      const doneMap = calcLevelCounts();
+      const target = Math.min(6, Math.max(1, Number((typeof state !== "undefined" && state.targetLevel) || 4)));
+      const totalDone = Object.values(doneMap).reduce((a, b) => a + b, 0);
+      const totalAll = 7238;
+      const totalPct = Math.round((totalDone / totalAll) * 100);
+      const isLight = document.documentElement.getAttribute("data-theme") === "light";
+
+      const wrap = document.createElement("div");
+      wrap.className = "v12-roadmap";
+      wrap.id = "v12-roadmap";
+
+      const pillsHtml = [1, 2, 3, 4, 5, 6].map((lv) => {
+        const meta = LV_META[lv];
+        const pct = Math.min(100, Math.round(((doneMap[lv] || 0) / meta.total) * 100));
+        return `
+          <button type="button" class="v12-lv-pill ${lv === target ? "active" : ""}" data-lv="${lv}">
+            <strong>${meta.label}</strong>
+            <span>${pct}%</span>
+            <div class="v12-lv-bar"><i style="width:${pct}%"></i></div>
+          </button>
+        `;
+      }).join("");
+
+      const cur = LV_META[target];
+      const curDone = doneMap[target] || 0;
+      const curPct = Math.min(100, Math.round((curDone / cur.total) * 100));
+      const stageHtml = cur.stages.map((label, i) => {
+        const threshold = (i + 1) * 25;
+        const cls = curPct >= threshold ? "v12-stage-chip done" : "v12-stage-chip";
+        return `<div class="${cls}"><strong>${i + 1}</strong>${escapeHtml(label)}</div>`;
+      }).join("");
+
+      wrap.innerHTML = `
+        <div class="v12-roadmap-head">
+          <h3>Lộ trình TOPIK (Cấp 1–6)</h3>
+          <div class="v12-head-actions">
+            <span class="v12-total-pct">${totalDone}/${totalAll} · ${totalPct}%</span>
+            <button type="button" class="v12-theme-btn" id="v12-theme-toggle" title="Đổi giao diện sáng/tối">${isLight ? "🌙" : "☀️"}</button>
+          </div>
+        </div>
+        <div class="v12-lv-grid">${pillsHtml}</div>
+        <div class="v12-lv-detail">
+          <div class="v12-lv-summary">
+            <span><strong>${cur.name}</strong> · ${curDone}/${cur.total} từ đã học</span>
+            <strong>${curPct}%</strong>
+          </div>
+          <div class="v12-stage-strip">${stageHtml}</div>
+          <div class="v12-cta-row">
+            <button type="button" class="v12-cta-btn" id="v12-cta-study">Học tiếp ${cur.label} →</button>
+          </div>
+        </div>
+      `;
+
+      wrap.querySelector("#v12-theme-toggle").addEventListener("click", () => window._v12ToggleTheme());
+      wrap.querySelectorAll(".v12-lv-pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const lv = Number(btn.getAttribute("data-lv"));
+          if (lv >= 1 && lv <= 6) {
+            state.targetLevel = lv;
+            saveState();
+            renderPath();
+          }
+        });
+      });
+      wrap.querySelector("#v12-cta-study").addEventListener("click", () => {
+        const nextBtn = document.querySelector(".node-ring.current .node-btn, .node-btn:not(.locked)");
+        if (nextBtn) {
+          nextBtn.scrollIntoView({ behavior: "smooth", block: "center" });
+          nextBtn.click();
+        } else {
+          showToast("Mở tab Luyện để bắt đầu ôn tập nhé!", "ok");
+        }
+      });
+
+      return wrap;
+    };
   })();
 
 </script>

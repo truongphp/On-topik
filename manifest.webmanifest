@@ -1,0 +1,24 @@
+{
+  "name": "Hàn Ngữ Thực Chiến — TOPIK II & EPS",
+  "short_name": "TOPIK Thực Chiến",
+  "description": "Ôn luyện TOPIK II & EPS-TOPIK: 7.238 từ vựng, SRS, Phản xạ 3 giây, Luyện viết AI.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#131F24",
+  "theme_color": "#131F24",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
