@@ -8174,12 +8174,7 @@
     loadSocialFeed();
   }
 
-  // Init
-  renderAll();
-  if (!state.onboarded) {
-    openOnboarding(1);
-  }
-})();
+  // v13-fix: deferred initial renderAll() & IIFE close moved after v9/v10/v12/v13 init
 
   // =========================================================================
   // v9: 원고지 WRITING COUNTER MODAL & PENDING-VI FILTER TOGGLE
@@ -8698,6 +8693,13 @@
     window.addEventListener("pagehide", stopMusic);
     updateMusicUI();
   })();
+
+  // v13-fix: Initial render AFTER v9/v10/v12/v13 are all initialized inside the main IIFE scope
+  renderAll();
+  if (!state.onboarded) {
+    openOnboarding(1);
+  }
+})();
 
 </script>
 
